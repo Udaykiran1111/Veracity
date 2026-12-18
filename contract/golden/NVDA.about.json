@@ -1,0 +1,72 @@
+{
+ "path": "/api/stocks/NVDA/about",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "symbol": "NVDA",
+   "name": "NVIDIA Corporation",
+   "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.",
+   "sector": "Technology",
+   "industry": "Semiconductors",
+   "website": "https://www.nvidia.com",
+   "country": "United States",
+   "city": "Santa Clara",
+   "state": "CA",
+   "address": "2788 San Tomas Expressway, Santa Clara, CA, 95051, United States",
+   "phone": "408 486 2000",
+   "employees": 42000,
+   "ceo": "Mr. Jen-Hsun  Huang",
+   "officers": [
+    {
+     "name": "Mr. Jen-Hsun  Huang",
+     "title": "Co-Founder, President, CEO & Director",
+     "age": 62
+    },
+    {
+     "name": "Ms. Colette M. Kress",
+     "title": "Executive VP & CFO",
+     "age": 58
+    },
+    {
+     "name": "Ms. Debora  Shoquist",
+     "title": "Executive Vice President of Operations",
+     "age": 70
+    },
+    {
+     "name": "Mr. Timothy S. Teter J.D.",
+     "title": "Executive VP, General Counsel & Secretary",
+     "age": 58
+    },
+    {
+     "name": "Mr. Chris A. Malachowsky",
+     "title": "Co-Founder",
+     "age": null
+    },
+    {
+     "name": "Mr. Scott C. Gawel",
+     "title": "Chief Accounting Officer",
+     "age": 54
+    },
+    {
+     "name": "Prof. William J. Dally Ph.D.",
+     "title": "Chief Scientist & Senior VP of Research",
+     "age": 64
+    },
+    {
+     "name": "Mr. Toshiya  Hari",
+     "title": "Vice President of Investor Relations & Strategic Finance",
+     "age": null
+    }
+   ],
+   "exchange": "NasdaqGS",
+   "currency": "USD",
+   "quoteType": "EQUITY",
+   "marketCap": 3060719943680
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T03:27:43.362Z",
+  "asOf": null
+ }
+}

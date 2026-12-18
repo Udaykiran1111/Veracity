@@ -1,0 +1,200 @@
+{
+ "path": "/api/stocks/TMPV.NS/news",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "symbol": "TMPV.NS",
+   "items": [
+    {
+     "title": "TMPV Share Price, TMPV Stock Price, Tata Motors Passenger Vehicles Ltd. Stock Price, Share Price, Live BSE/NSE, Tata Motors Passenger Vehicles Ltd. Bids Offers. Buy/Sell Tata Motors Passenger Vehicles Ltd. news & tips, & F&O Quotes, NSE/BSE Forecas",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONElITjVnYUxNRnFoWE1OSHVmVzY0MmpHbWN6RlN5RngwQTBTQkR6T3BVRk91M2tjaVhfUXZOTmFSdjVLQzNhSXkzQ3hjUmwzbUprajFDYW1idVNjekVPWFJEV0ZOWDAzMS04RF9NV1FObjJjRHU5bWh5bThuTExRdjFDR19oQVdrbHcyRzh3cTJjSzNVVmdSRVNCUUhOWkRYc2NJd3FzTzRFLWh6dGc?oc=5",
+     "publisher": "Moneycontrol.com",
+     "publishedAt": "2026-12-12T04:18:17.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "S Naren-managed ICICI Prudential Contra Fund increases exposure in Tata Motors PV, Swiggy and 13 others",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPaWpKdUtZU0FsWnJTNXVTYUFiRE52bW0zRjd3b3R0ODhDMkdGdVFLNU5nN1hYdVJfa1JQVmV3RnZ6U1NwTG1QUS1HVHNaOWt5eXl4S3dSdTRTdjBFSXh0UWRWeFVKazUyZGNqSDZfNmswTHp3SzVXVXJWMC1UTFJtNTYwNThUQ1c2MHpVSFZYbXZGRjdSbE94U25COTN5V3dwdk01d0hKMTZLdnJQa090R3k1elBKNGRuVG1VZG5SWVdkbHl4RDg2dTJ1cmplcUpfVndTR2dGandvMVRCWmlDRWV5bWg3VDlPa01GTVZVWFJ5dFgtZU96MV81QdIBgAJBVV95cUxPdTg0b2JpQmZBZmt6Qm05LWRtUkZvNDNpaldJMWJ3UFhEVkpvelNiNm44OFNPNDdTb2NGQkNJY1NCYkJDS3h4UmZwUUxKMnRIS1A2YnhYb2dOQndpa1RjLTVzNnRfYjlmZmgwa0h1M0lGV2l1d0hRRlpnTWdtbEdFYXU5X1VSUkhTYy12ZjFkT0NycGZEWEg1S1FVTXhfSXl6WXhnSjFGQVNTZlpHWHpyZnFJa21YUmFEcEk2WDRtRVY1ZlBfMWJrLUNndTF5Q0RVRWNyQzlZUU0tUVBENmh2QWUzWjN1c3lZWUJFc0V5bDdYeUFzcS1oeG5ZUlkzYUJF?oc=5",
+     "publisher": "The Economic Times",
+     "publishedAt": "2026-12-11T10:17:13.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Tata Motors announces fourth price hike of 2026, commercial vehicles to cost more",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRHF3NnA2VzN0RGppMXAtWGN2UHUwZ1N1dE5OWUJGY3d6TGMyWXc1YkIwa1FiWllGQmJMc2FTQVkxRlQzS0tteE5qOFJ6VjFWdl9zZ3JwemRJLTFRVHUzX0s0VHNPYkxnMVF2MWZhbmRFUnV5a0FwaUhGLU91SXl5UHpJeHgweVliVjExems4ZWs4QTFmYkZ5aW54aVQ4Y1hMZzRmaNIBqgFBVV95cUxObUR5QkJSZU9Ua2doT1oyMGVFendkTmVFTGhjS0N6VFZMMHpUQk0xazFTRjRISi1YY3U4enEwOEtqWXJ5TndBcEk0WGFXOHU4czlhU29ZNTdqRnRPVVZZZEI0TXF1SE5VMzQ4bE9PTEpwX2dDR05VajFGYzAzU2Z0SlhHOGl2N0tXV19WVU5jUk9Heng3OVg2SWs0SjI0azZoNVA5cmQ0d1lGdw?oc=5",
+     "publisher": "Firstpost",
+     "publishedAt": "2026-12-11T07:10:14.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Tata Motors Stock Analysis: How to Read Volume, Support and Resistance Levels",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYWIzOEZXUDlwaTZGOXRZckpCcUNyTktST0xpWnBXS0ZjZHVqS2EzVU9UUXE5c2dJZzFmeHUyNHZCR0piN2xfV2FINGxzTFN5TFdET1RISnA0VkdEOEVRY1MzcDZPeDJaSkpfZTZ0UWJvUnhBWHhCVlAxTmJoNkhZanB5dTI1VGdIdXI3ZFJlanZUbllpeUY3bXRqVFhFdmhQWk90M2RR?oc=5",
+     "publisher": "The Indian Awaaz",
+     "publishedAt": "2026-12-10T09:10:10.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Tata Motors PV shares erase gains despite US move to ban Chinese cars, a potential boost for JLR",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMGVYZGowOHYtOXl3YkJ2bmxKc2lfbHQxeUxIRW9RMlVHSkQteEhrX094dFVLbFY0Wmo1RUUxQVJUMzEwQXJNdDFKekJhdC1ReVlNM1FmcElJaVYxRXRYOC1MY0VJbXFDTUh4V0k2NUQzNjlhMzFIQXNlUlBXWUVPck9QWTNGYTdSaEcxRVg4bjZWUVJPYkNPVzhwRDdVcDJ3UjlaYXFyMXlKaVNHZVBreFFFRzk4RkppUW5YNDY1LUhPUdIBxwFBVV95cUxQSWxWWWQxcGpGcEdMUGpxaElPNXZ5bTdxSXZYNFRLUWRPRmp6M25kdWQxV0p4eklyU2VNeE9aZDg2ZUNMRnpLNUx5RlVmQnVZU010dWZ0X0FBYnlmLWZCREx3NXhfZHdUX2ZzSjRvMHkzQzNoWXhzQnNfT2NEVjFTQnY4MVpzMFBCQzkzU2VkWU1MVTZJUHZFUGRiT190OWkxSlM3YzFraU9TSDdXZEVmckRTNnhwanl4bHpjV2lQMmJ3X2l5VzZr?oc=5",
+     "publisher": "CNBC TV18",
+     "publishedAt": "2026-12-10T08:41:34.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Tata Motors PV Shares Slide Over 8% As Company Slips To Loss In Q2",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcVNwdFBwX2Jpc0ZjRjEtbnRMTnBudVpORUE0TUFraVFoTWt3eDBOM1VqQlFxUjJpSlJuU1R4MjRaalBSbzRjQmExRkdQN0JGYUdZbUd0OElHdE81RzBPOUhSSGVTc0QwVm5RRWM0UjVNMjBOUnFWdkpMNzhOTmVjMUk0cGxwc3hCaGZqZWxkSm9OSW5jLXFJXzBaUlg0by16UGd5VnJ1WHNsMzhfS1HSAbYBQVVfeXFMT2RBdmZtaEYyM2QtQzlNZXFKQ0tjRGVyQXAxazU5MnNvSnhsSWhJOXFmeXZFMU1uRktXcEQzRF9tblNCcXVJOHVFTWVuWWktOWVxVDc4OVgzLVctZzh2dnN3NFhLSVpCSFE2Y1VUamRTcGxROHBMcTljUmtqeUYtRDBGdllIWWpzeTZlSGJRbG1ldE1mLVJfYXBGTDhqRG55TlQyRzJrMWtDMjF6c3VWeUFONldaS0E?oc=5",
+     "publisher": "NDTV Profit",
+     "publishedAt": "2026-12-08T20:33:38.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Buy, Sell Or Hold: Paras Defence, Tata Motors PV, Tata Steel, Hyundai And Shriram Finance — Ask Profit",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQTh5Tk91eTVEZGdidE9RYjJDVGJNSlhsdkVyUVFndkI3MVpGcWxjaGZEN3dwR3BkbVE1MDBhbGRKM1VZRkZUZy1SekNCaEJCelNRamVlOTh2c2dSQkxEeG9qRlJiSlVDYk5iOWpyS2lfUHN1N2VpdG9JMzJyTHpuVVlxdk1nMThzLUhZQ1M2OV93LWZKa0pwVHZKaWdQamRZN2NoeVJIanl6UFJwVTlURzdVbkxsNTlvTWtvREVHZW44ZjM3WXAzazY2MU1IOUVMd1dmMmFR0gHeAUFVX3lxTE5RbE5aQmJGcHRnTGlOY0tKSVZ0eV9tQ3pIRVN2T2g0Umh5aE9ZUF90MzRDcmp1MVA1VGl2dTh5YUp5YTJ3VEN3clRxZG52dXlnRUlxSE8xMjlSQ1lZcTZ2MVctek8wUGQtUmoxdWNXMGZqaEV4Yk1sUHdranNXeUZycU1PRXhzM3NYMnZvaDRkc0REcFBVdVhNRUs3aExlSy00QU5PQllMYllIcWJrblRRdm5GQ0luQ3N4Yl8yVm5JcmtfeFdVRnBRdmx2cTdSZ3plOW1rdzc3RnFKSkk5UQ?oc=5",
+     "publisher": "NDTV Profit",
+     "publishedAt": "2026-12-07T16:13:49.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Tata Sons IPO May Include Stake Sales by Tata Steel, Tata Motors, Tata Power and Indian Hotels as Talks Begin",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2t5QUwtLUl4NE5DZ1hTUFFWOTVPLTBDczdSbTV4NVZvQ0pXVXF3TS1IcVJFZWNZdUpzYW5tZVZSVUxBbHBpbmc2YlBGam00NkJBMThBbFlWNURWbHotMmlGdzhkVExhR2FQdmVKejMwaWd3cGk1TkkwZmhEV0dod25mMTYwRmdWbEJvVFBiS0I3Sm9fSTNXQkhOakhYT1JmNkhyWnpBNUNMd3ZVNVpSSFFsb2VBU25CdVVzaWdXWWMxbW9PNldaenBOUmpuY1hIREI1bGZR?oc=5",
+     "publisher": "Kotak Neo",
+     "publishedAt": "2026-12-07T15:21:58.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Tata Sons IPO: Report reveals Tata Steel, Tata Motors, Tata Power among group firms that could cash in on listing",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPd2RzNVJfS2taSm5PZ3ZlSnBxYVktRVdJUUROcVJoZi1VZG4xcE5ZbU8wQVdmTThORWt5b0p1eHdUeHB6cWNkeEtmWjljTk8tdGh4T2h4am9PUXFfTW9OTS1UekZ4bVk1MFNJR2paNUl6SFJUZWF0cGJVd3JkVkUyWFd3MFN3UkNBV0tzT2otNVNaamtWTmlyQk9haWtnWjNvY2tTTkhGdFl4SERpTnVkczVGamhIZ0tGUmVaejRkRzM2WDh6dHRZYUdLTHJhWGYtU1FmUDRPbC1CV3ZhaXVmQk9lQ1dlNUVSTG5CUlhQcmhHTkUxNFHSAfsBQVVfeXFMTnNMLV91Sk1yQnFTYWpFQW9ZQW9MS3dPQnV3cFRYbFVwSGl2Wm0zei1VcnZkc0pfejAzTzM4OWRwUzVXamk4OHpmTDNXWnFSUC1ubldDdFEzQ3lNYzl1VDV6Mzc3YXBXOFU0VXpTTDZLb0daLUNiY0hQZWNYV3FfSldTTjJrd2NWdExZU1hlY19ONm5lclptdmRucW5mOEhKbzRDam9hcDZRSEhqTnotZS1ldk82UldZekhKMVMxM3Q3cHE1aWdUZGs0eHNqWlF0clhNRno0Mzk5VnpHekFHUTRmN3I3NkNtUVpEWXBVb21DLUd0SGRrZUxkWTA?oc=5",
+     "publisher": "Livemint",
+     "publishedAt": "2026-12-07T12:38:13.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Tata Motors PV sales up 5% in Nov; EV volumes double to 15,892 units",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHhfUjBiM2EyZzdvaDlWY1RtME5OZ1BaZTdPMGZveVo3NjhLbHl0LUI4czNBdDl3VDNDeDNrclViYzQ2MDZZRUgyQVhkcU5weTRPS2tVMEgwT1ZzdEFkSXNiWW9kU3NRQTMzUENPU3EyLWN1WWt4dmNhaW93cFYyeE9lbjIwTHlDMDBNRzBZd0RCZmlBeW1LUHJJdUtEVFdsa0tfcTA5YjBMMDNKM3VGTW5QNzEtUQ?oc=5",
+     "publisher": "scanx.trade",
+     "publishedAt": "2026-12-01T09:37:06.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Tata Motors Passenger Vehicles Ltd. Share Price Today: Live updates",
+     "url": "https://zerodha.com/markets/stocks/NSE/TMPV",
+     "publisher": "zerodha.com",
+     "publishedAt": "2026-12-01T09:00:00.000Z",
+     "source": "tavily",
+     "snippet": "# Tata MotorsPassenger\n## Recent events\nThe stock was down 4.8% at 332.85 rupees as of 1:37 PM IST, its biggest one-day percentage decline since June 17. It was the top loser on the auto .NIFTYAUTO and Nifty 50 indexes .NSEI.\n\nDuring a post-earnings call on Thursday, Tata Motors ",
+     "text": "# Tata MotorsPassenger\n## Recent events\nThe stock was down 4.8% at 332.85 rupees as of 1:37 PM IST, its biggest one-day percentage decline since June 17. It was the top loser on the auto .NIFTYAUTO and Nifty 50 indexes .NSEI.\n\nDuring a post-earnings call on Thursday, Tata Motors PV said commodity-related cost pressures were expected to persist into the July-September quarter.\n\n\"The second quarter is going to hit us badly. Not just us, but the whole industry will get hit,\" CEO Shailesh Chandra said.\n\nFirst-quarter margins at luxury unit Jaguar Land Rover (JLR), which makes up about 80% of Tata Motors PV's revenue, and at its domestic passenger vehicle business both came in below analysts' expectations. [...] ((Saikeerthi@thomsonreuters.com; (+91) 8296756080))\n\nUpdates share move, adds details throughout\n\nAug 14 (Reuters) - Shares of India's Tata Motors Passenger Vehicles TAMO.NS fell as much as 6% on Friday after the automaker posted an 80% plunge in quarterly profit and warned that margin pressures would persist into the second quarter.\n\nThe stock was down 4.8% at 332.85 rupees as of 1:37 PM IST, its biggest one-day percentage decline since June 17. It was the top loser on the auto .NIFTYAUTO and Nifty 50 indexes .NSEI.\n\nDuring a post-earnings call on Thursday, Tata Motors PV said commodity-related cost pressures were expected to persist into the July-September quarter. [...] \"The second quarter is going to hit us badly. Not just us, but the whole industry will get hit,\" CEO Shailesh Chandra said.\n\nFirst-quarter margins at luxury unit Jaguar Land Rover (JLR), which makes up about 80% of Tata Motors PV's revenue, and at its domestic passenger vehicle business both came in below analysts' expectations.\n\nTata Motors PV is facing multiple headwinds at JLR, including increas"
+    },
+    {
+     "title": "Auto Sales November 2026: Tata Motors PV sales rise 5%, CV sales jump 18%; EV sales double",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWE1LZkpIMUN1WmpFWWpNVTRTRkF6bEw0WERnNHc4b1RXVTdCTGx0ZExWcHhWTW5rM2FCUjd3Ym5sNllXblF6SkUyaVRiRVV3dXlyWVNDV09UTFRRQ3A5OXlhdGtJaVZmbU1SMGFxYXZFdXo5aDVGektpSFVaSTlsZlFqTTRFaTB4VVVIbmNtaGMzZmtZWWwxVVlhVlZ3Z210LWx6eHdzLXhIMkloNG9razBaSFVpdFVMZk1zbDhIS2dpbnh1b21tc2luN2RiRUVBMEE?oc=5",
+     "publisher": "Zee Business",
+     "publishedAt": "2026-12-01T08:33:50.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Tata Investment, Tata Chemicals, Tata Motors shares rally up to 13% as Tata Sons board approves listing pl",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOOFduWVdnRDBJU1lDcjVkbC1UV2twN1N0YW5HVTZpbmE2dlJCWC1wVEd3U09JSW1YV2VIbjM0MWdfN1gzR2JPVHRZclRHeUhVSU42Z0RGQXNUSmd6UkNNbDF0S2V5Wko4eEFoUkUxSXNQbWN1U28ycktuMkUxcDdPb1Z1U1NvZ09OZ3ByV1FiWGRyeW03SmdUTVlYMFAtTUIwcHlILUlfWHJvUm9MbmR4OXd0SjZUYVNwb1c1Q3RGMUdWTkJBbDVoY1lnalBZa2Nsb05mTW9NSGFjTDVidHhZWFcwOG9LdUJQWnk2X0ttaXlRM040RnItVFJKdmpiX1lNc0xfQTdodloxVE3SAZACQVVfeXFMTndPSDhfTHVYQndheThmZm5YM3pIUjNLNW1ESGNYNERKdkg3dTdPX19yQmc2em9jTTZuWGZsbHQwWThnX2JwYVJYMkJ1SldWZl9lZmY3ZW9jSVRBLVA0am9MZ1pOblZjVFlxUlMyRmxPR2thcFpxeUkyY0pFLUh0clNwR2h6TU1QajFzWTF4Wm83Y0RtdHh4cWZoRVRaLUllUmFTMkRZcXh2SmJueTRVNXVMLUd5a0tSVWZ3RU9vRXUzbmlBYzlMTWRJSnIwMUFxUS1hRW9yZTZWbW40bG16T3A1TGZFdFRFdkpCYzFfc2UzdE5aN1g2SGNzYk8xaVJSRzNSWm9LQ1RtczNyUjU3dXE?oc=5",
+     "publisher": "The Economic Times",
+     "publishedAt": "2026-12-01T08:00:00.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Tata Investment, Tata Chemicals, Tata Motors Shares Rally as Tata Sons Approves ₹30,000 Crore Group Investments",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdFVwY3JHcDFpMDJIQU1rY0p3bWM5NXUtVGRPUnZQQ1pVbFBCcFJSMG1FeW1GSk5JYjUtYzhPRDRDWDExZFRpOVQ5MFE3MzVrQm52OXl2b0V5ZV9Cd0ZMT1pISjBMR0JDM2QyckJpeFhFQXB4dC05VXZNNW05NHFET2hxX3VER3l2NmtjZ1Bwbi1XanYyY1h2djdLYW9UeVZ0ekdYVllrVjFBM2pweFl3RU1HblBaWVJoRFN1amxicGJRQkxsMlFlXy0tTVIzb3pjTld1TEdsZkZrdDFQbEE?oc=5",
+     "publisher": "Kotak Neo",
+     "publishedAt": "2026-12-01T05:55:24.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Goldman Sachs Adjusts Tata Motors Passenger Vehicles' Price Target to 270 Indian Rupees",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWi1DRnBMaVl2YW5hUlRyTGVxMU5KZWRMQ2NJVUZWQkQ2SkVXaEpiRFFQb01uZjlacVVrRFdXdDRQZHZsaUliSF9XSUVZTElqRGM3enpVaThRdkJtTnptbVVlTmtKMHNzc21yMzAyTDJ3MnRmZWF0NVB0eHJxdk5ZaUYzUGgyM1lxc1Y3SzdONHFUYWpqdXhLcmNXLXUyLTBMdzA0cU5RcVQ4UnA2OS1CYlFNenJMMmlkbUJOQlk4MjdmMGpXX0Qtc1d1WmRUQTVva1NXY2p3?oc=5",
+     "publisher": "www.marketscreener.com",
+     "publishedAt": "2026-11-30T04:47:18.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Tata Motors PV seeks approval for ₹1.3 lakh crore RPTs and new ESOP",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUJja2RRNmgzU2E3ZVlUbkZvM2V3Y29ILTI2MFF5b2VDUHdwMzJEUUZwc3hscFd0clR2ZjQ0T2N0eWZNZFlOMzNROUk5RVNZTkpmejhHYjFjZ0F0M0pvdkJ6b0FkWllCWkdOS2dZSldiZHdlLUxpaEh1a1czRUoxT1pITlJRekVSc0JsT3JUVUtDTUlTZWdRcTBOSTRLUnp4bTFNOVlFeWNzeVFJRGdZeHZjVXUxMFZUX0E?oc=5",
+     "publisher": "scanx.trade",
+     "publishedAt": "2026-11-28T08:00:00.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Tata Motors PV News, Corporate filings and Earnings/Conference Calls",
+     "url": "https://trendlyne.com/latest-news/1362/TMPV/tata-motors-passenger-vehicles-ltd",
+     "publisher": "trendlyne.com",
+     "publishedAt": "2026-11-27T06:00:00.000Z",
+     "source": "tavily",
+     "snippet": "Markets MarketMind AI Baskets Alerts F&O MF Reports Screeners Subscribe Superstars Portfolio Watchlist Insider Trades Results Data Downloader Events Calendar What's New Explore FAQs All Features Widgets More Search Stock, IPO, MF Open in App IND USA IND IND × Close IND USA Overvi",
+     "text": "Markets MarketMind AI Baskets Alerts F&O MF Reports Screeners Subscribe Superstars Portfolio Watchlist Insider Trades Results Data Downloader Events Calendar What's New Explore FAQs All Features Widgets More Search Stock, IPO, MF Open in App IND USA IND IND × Close IND USA Overview Buy Sell Zone F&O Financials Charts & Report Charts and Graphs Stock Report Pdf News All News Earnings Calls Corporate Announcements Research Reports Reports Technicals Technicals Price History/Seasonality Delivery Shareholding Shareholding Monthly MF Holdings Bulk Block Deals Insider Trading & SAST Deals Bulk Block Deals Insider Trading & SAST Corporate Actions All Dividend Bonus Split Rights Board Meetings Alerts About MARKETS SECTOR : AUTOMOBILES & AUTO COMPONENTS INDUSTRY : CARS & UTILITY VEHICLES TATA [...] MOTORS PASSENGER VEHICLES LTD. Tata Motors Passenger Vehicles Ltd. NSE: TMPV | BSE: 500570 Slowing Down Stock In 8 Baskets Download real time Monthly Dispatches Market Share 262.85 -7.00 ( -2.59 %) Near 52W Low of ₹251.50 7.8M NSE+BSE Volume NSE 02 Dec, 2026 3:31 PM (IST) Watchlist Portfolio Alert My Notes Rising Sales TMPV's total sales jump 5% YoY to 62,158 units in November, led by higher EV and domestic sales See details Tata Motors PV News, Corporate filings and Earnings/Conference Calls Keep track of all breaking news and updates on Tata Motors PV from all sources in a single place. All News Earnings Calls Corporate Announcements Research Reports Is Tata Motors Ltd. [...] worth buying? 5595 Votes: Buy 77.78% Sell 11.24% Hold 10.97% BUY SELL HOLD RESEARCH REPORTS Hold SEE REPORTS &gt; 16 Nov 2026 pdf Tata Motors Passenge.. by ICICI Direct | Target: 275 | Upside: 4.62% Sell SEE REPORTS &gt; 13 Aug 2026 pdf Tata Motors Passenge.. by Motilal Oswal | Target: 310 Target met All report"
+    },
+    {
+     "title": "Tata Motors Stock Crash: From ₹1,179 to ₹262 – What Went Wrong?",
+     "url": "https://www.youtube.com/watch?v=CJZUKXltBao",
+     "publisher": "youtube.com",
+     "publishedAt": "2026-11-27T00:00:00.000Z",
+     "source": "tavily",
+     "snippet": "# Tata Motors Stock Crash: From ₹1,179 to ₹262 – What Went Wrong?\n- Author: Dr. Mukul Agrawal : Stock Market Coach\n- Channel: \n- Published: 2026-11-27\n- View count: 135,443 views\n- Chapters: Tata Motors Share Mein Itni Badi गिरावट Kyun?, Tata Motors Demerger: TMPV vs TMCV, 1,179 ",
+     "text": "# Tata Motors Stock Crash: From ₹1,179 to ₹262 – What Went Wrong?\n- Author: Dr. Mukul Agrawal : Stock Market Coach\n- Channel: \n- Published: 2026-11-27\n- View count: 135,443 views\n- Chapters: Tata Motors Share Mein Itni Badi गिरावट Kyun?, Tata Motors Demerger: TMPV vs TMCV, 1,179 Se ₹262 Tak Ka Safar, JLR Par Itni Dependency Kyun?, JLR Ka £2.5 Billion Se £14 Million Tak Ka Fall, JLR Crisis Ke Peeche 5 Bade Reasons, FY26 Results: Profit, Margins & Debt, FY27 Guidance Mein Bada Cut, Wholesale vs Retail Sales Ka Reality Check, BMW Aur Luxury Car Market Se Comparison, JLR Ka Turnaround Plan & Future Capex, Tata Motors Ka Debt Aur Financial Position, India Business Ki Performance, Tata Motors Valuation: Share Sasta Hai Ya Mehenga?, Margin Recovery Se Share Price Par Kitna Impact?, Turnaround Ke 5 Factors Aur Kya Track Karein?, Final Analysis & Conclusion [...] \n## Transcript\nबेची थी। बिल्कुल इस लाइन के ऊपर मतलब अभी जेलर ब्रेक इवन के किनारे पर चल रहा है। [गला साफ़ करने की आवाज़] इससे ऊपर हर गाड़ी मुनाफा जोड़ेगी। इससे नीचे हर गाड़ी नुकसान। अब आते हैं Tata की अपनी इंडियन कार बिनेस में क्योंकि यहां की कहानी बिल्कुल उल्टी है। सितंबर 20 25 में जीएसटी घटा। छोटी कार, एसयूवी सस्ते हुए। Tata ने इसका पूरा फायदा उठाया। 2026 में Tata ने 6.4 लाख से ज्यादा गाड़ियां बेची। कंपनी का रिकॉर्ड और 2027 के जुलाई सितंबर क्वार्टर में 21723 गाड़ियां पिछले साल से 40% ज्यादा कंपनी का सबसे बड़ा क्वार्टर ईवी 90% बढ़कर 47150 हो गया। पch इंडिया की सबसे ज्यादा बिकने वाली एसयूवी बनी और अक्टूबर 2026 की रिटेल बिक्री में Tata का शेयर 13.52% से बढ़कर 14.47% हो गया। Maruti के बाद दूसरा नंबर यानी Mahindra और Hyundai से आगे और यह तब हुआ जब अक्टूबर में पूरे मार्केट की रिटेल बिक्री पिछले साल से कम थी। [...] जा रहा है डिस्काउंट कितने आ दिया जा रहा है और रॉ मटेरियल का दाम क्या कर रहा है अब एक नजर ऑटो सेक्टर पे भी डाल लो"
+    },
+    {
+     "title": "What Should Investors Do About The Stock of Tata Motors Passenger Vehicles? - The HinduBusinessLine",
+     "url": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/what-should-investors-do-about-the-stock-of-tata-motors-passenger-vehicles/article71723945.ece",
+     "publisher": "thehindubusinessline.com",
+     "publishedAt": "2026-11-21T16:00:17.000Z",
+     "source": "tavily",
+     "snippet": "The stock of Tata Motors Passenger Vehicles (TMPV) fell 8.7 per cent last Monday, reacting to weak Q2 FY27 results. The stock ended the week with losses of 7.3 per cent. The underperformance is not limited to last week, and the stock has been weak for a while now. It is down 63 p",
+     "text": "The stock of Tata Motors Passenger Vehicles (TMPV) fell 8.7 per cent last Monday, reacting to weak Q2 FY27 results. The stock ended the week with losses of 7.3 per cent. The underperformance is not limited to last week, and the stock has been weak for a while now. It is down 63 per cent from its all-time high of ₹714, hit in late-July 2024, and down about 33 per cent since we last wrote on it in October 2025, following the demerger of the commercial vehicles business. This is in contrast to other listed PV OEMs such as Maruti Suzuki, Hyundai and Mahindra & Mahindra, who have recorded fresh all-time highs in the second half of FY26 — an effect of the Street cheering growth prospects by virtue of GST rationalisation. [...] With this in mind, our SOTP (sum of the parts) price of TMPV ascribes a 1.5x-multiple to a conservative estimate of JLR’s FY28 EBITDA. This multiple is found towards the lower end of the range used by sell-side research and factors in the low growth potential, given JLR operates in the niche, luxury segment. For Tata PV business, we ascribe a 10x multiple to a conservative estimate of FY28 EBITDA. This is at a discount of about 50 per cent to the EV/EBITDA multiples of peers Maruti Suzuki and Hyundai, who have EBITDA margins close to 10 per cent, while Tata PV’s is lower at around 4 per cent. There is no meaningful upside at this SOTP price, making it unattractive to take fresh positions. Long-term investors who already hold the stock may continue to do so. [...] This apart, demand weakness due to tariffs in the US, a 10-per cent luxury tax in China, now applicable on vehicles costing RMB 900,000 (~$135,000) from the earlier threshold of RMB 1,300,000 (~$195,000) and the planned wind-down of the existing Jaguar models (before the brand’s rebirth) are ot"
+    },
+    {
+     "title": "Tata Motors (NSEI:TMCV) Stock Forecast & Analyst Predictions - Simply Wall St",
+     "url": "https://simplywall.st/stocks/in/capital-goods/nse-tmcv/tata-motors-shares/future",
+     "publisher": "simplywall.st",
+     "publishedAt": "2026-11-19T00:00:00.000Z",
+     "source": "tavily",
+     "snippet": "# Tata Motors Future Growth\n## Future Criteria Checks 2/6\nTata Motors is forecast to grow earnings and revenue by 16.6% and 6.8% per annum respectively. EPS is expected to grow by 15.3% per annum. Return on equity is forecast to be 34.3% in 3 years.\n\nFuture Score 2/6\n- Earnings v",
+     "text": "# Tata Motors Future Growth\n## Future Criteria Checks 2/6\nTata Motors is forecast to grow earnings and revenue by 16.6% and 6.8% per annum respectively. EPS is expected to grow by 15.3% per annum. Return on equity is forecast to be 34.3% in 3 years.\n\nFuture Score 2/6\n- Earnings vs Savings Rate\n- Earnings vs Market\n- High Growth Earnings\n- Revenue vs Market\n- High Growth Revenue\n- Future ROE\n## Key Information\n\n16.6%\n\nEarnings Growth Rate\n\n15.26% [...] \n## Analyst Future Growth Forecasts\n### Forecast Annual Revenue Growth\n### Forecast Annual Earnings Growth\n\n> Earnings vs Savings Rate: TMCV's forecast earnings growth (16.6% per year) is above the savings rate (6.9%).\n\n> Earnings vs Market: TMCV's earnings (16.6% per year) are forecast to grow slower than the Indian market (17.6% per year).\n\n> High Growth Earnings: TMCV's earnings are forecast to grow, but not significantly.\n\n> Revenue vs Market: TMCV's revenue (6.8% per year) is forecast to grow slower than the Indian market (11.2% per year).\n\n> High Growth Revenue: TMCV's revenue (6.8% per year) is forecast to grow slower than 20% per year. [...] \n\n## Future Return on Equity\n## Earnings per Share Growth Forecasts\n\n> Future ROE: TMCV's Return on Equity is forecast to be high in 3 years time (34.3%)"
+    }
+   ],
+   "sources": [
+    {
+     "source": "google-news",
+     "ok": true,
+     "count": 15,
+     "ms": 489
+    },
+    {
+     "source": "tavily",
+     "ok": true,
+     "count": 8,
+     "ms": 7741
+    }
+   ],
+   "aliases": [
+    "Tata Motors Passenger Vehicles",
+    "Tata Motors",
+    "TMPV"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:46:03.344Z",
+  "asOf": "2026-12-12T04:18:17.000Z"
+ }
+}

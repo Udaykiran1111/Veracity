@@ -1,0 +1,113 @@
+{
+ "path": "/api/stocks/TMPV.NS/statements?type=balance&period=quarterly",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "kind": "balance",
+   "period": "quarterly",
+   "currency": "INR",
+   "priceCurrency": "INR",
+   "rows": [
+    {
+     "periodEnd": "2026-09-30",
+     "fiscalYear": "2026",
+     "values": {
+      "cashAndCashEquivalents": 109250000000,
+      "cashAndShortTermInvestments": 475160000000,
+      "netReceivables": 121760000000,
+      "inventory": 567550000000,
+      "totalCurrentAssets": 1324060000000,
+      "totalAssets": 3933310000000,
+      "accountPayables": 938670000000,
+      "shortTermDebt": 51790000000,
+      "longTermDebt": 743140000000,
+      "totalDebt": 887720000000,
+      "totalLiabilities": 2814690000000,
+      "totalEquity": 1051260000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "fiscalYear": "2026",
+     "values": {
+      "cashAndCashEquivalents": 228800000000,
+      "cashAndShortTermInvestments": 478280000000,
+      "netReceivables": 126190000000,
+      "inventory": 501260000000,
+      "totalCurrentAssets": 1387480000000,
+      "totalAssets": 3819220000000,
+      "accountPayables": 929460000000,
+      "shortTermDebt": 257050000000,
+      "longTermDebt": 465340000000,
+      "totalDebt": 813950000000,
+      "totalLiabilities": 2630800000000,
+      "totalEquity": 1120680000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-09-30",
+     "fiscalYear": "2025",
+     "values": {
+      "cashAndCashEquivalents": 234240000000,
+      "cashAndShortTermInvestments": 579330000000,
+      "netReceivables": 74100000000,
+      "inventory": 402300000000,
+      "totalCurrentAssets": 1193090000000,
+      "totalAssets": 3442640000000,
+      "accountPayables": 718650000000,
+      "shortTermDebt": 135140000000,
+      "longTermDebt": 449870000000,
+      "totalDebt": 672580000000,
+      "totalLiabilities": 2269170000000,
+      "totalEquity": 1107460000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-03-31",
+     "fiscalYear": "2025",
+     "values": {
+      "cashAndCashEquivalents": 343490000000,
+      "cashAndShortTermInvestments": 676290000000,
+      "netReceivables": 132480000000,
+      "inventory": 472690000000,
+      "totalCurrentAssets": 1603250000000,
+      "totalAssets": 3786420000000,
+      "accountPayables": 980490000000,
+      "shortTermDebt": 222820000000,
+      "longTermDebt": 426810000000,
+      "totalDebt": 740040000000,
+      "totalLiabilities": 2558880000000,
+      "totalEquity": 1161440000000
+     },
+     "meta": {},
+     "flags": {}
+    }
+   ],
+   "fields": [
+    "cashAndCashEquivalents",
+    "cashAndShortTermInvestments",
+    "netReceivables",
+    "inventory",
+    "totalCurrentAssets",
+    "totalAssets",
+    "accountPayables",
+    "shortTermDebt",
+    "longTermDebt",
+    "totalDebt",
+    "totalLiabilities",
+    "totalEquity"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:46:04.385Z",
+  "asOf": "2026-09-30"
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "path": "/api/stocks/NVDA/statements?type=income&period=annual",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "kind": "income",
+   "period": "annual",
+   "currency": "USD",
+   "priceCurrency": "USD",
+   "rows": [
+    {
+     "periodEnd": "2026-01-31",
+     "fiscalYear": "2026",
+     "values": {
+      "revenue": 215938000000,
+      "costOfRevenue": 62475000000,
+      "grossProfit": 153463000000,
+      "researchAndDevelopmentExpenses": 18497000000,
+      "sellingGeneralAndAdministrativeExpenses": 4579000000,
+      "operatingIncome": 130387000000,
+      "ebitda": 144552000000,
+      "interestExpense": 259000000,
+      "netIncome": 120067000000,
+      "eps": 4.94021560236998
+     },
+     "meta": {
+      "ebitda": {
+       "source": "yahoo.normalizedEBITDA",
+       "note": "normalized: adjusted for unusual items"
+      },
+      "eps": {
+       "source": "derived",
+       "derived": true,
+       "approximate": true,
+       "currency": "USD",
+       "formula": "netIncomeCommonStockholders / ordinarySharesNumber (period end)",
+       "inputs": {
+        "netIncomeCommonStockholders": 120067000000,
+        "ordinarySharesNumber": 24304000000
+       },
+       "note": "approximation: period-end shares, not weighted average"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    },
+    {
+     "periodEnd": "2025-01-31",
+     "fiscalYear": "2025",
+     "values": {
+      "revenue": 130497000000,
+      "costOfRevenue": 32639000000,
+      "grossProfit": 97858000000,
+      "researchAndDevelopmentExpenses": 12914000000,
+      "sellingGeneralAndAdministrativeExpenses": 3491000000,
+      "operatingIncome": 81453000000,
+      "ebitda": 86137000000,
+      "interestExpense": 247000000,
+      "netIncome": 72880000000,
+      "eps": 2.977489071373126
+     },
+     "meta": {
+      "ebitda": {
+       "source": "yahoo.normalizedEBITDA",
+       "note": "normalized: adjusted for unusual items"
+      },
+      "eps": {
+       "source": "derived",
+       "derived": true,
+       "approximate": true,
+       "currency": "USD",
+       "formula": "netIncomeCommonStockholders / ordinarySharesNumber (period end)",
+       "inputs": {
+        "netIncomeCommonStockholders": 72880000000,
+        "ordinarySharesNumber": 24477000000
+       },
+       "note": "approximation: period-end shares, not weighted average"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    },
+    {
+     "periodEnd": "2024-01-31",
+     "fiscalYear": "2024",
+     "values": {
+      "revenue": 60922000000,
+      "costOfRevenue": 16621000000,
+      "grossProfit": 44301000000,
+      "researchAndDevelopmentExpenses": 8675000000,
+      "sellingGeneralAndAdministrativeExpenses": 2654000000,
+      "operatingIncome": 32972000000,
+      "ebitda": 35583000000,
+      "interestExpense": 257000000,
+      "netIncome": 29760000000,
+      "eps": 1.2077922077922079
+     },
+     "meta": {
+      "ebitda": {
+       "source": "yahoo.normalizedEBITDA",
+       "note": "normalized: adjusted for unusual items"
+      },
+      "eps": {
+       "source": "derived",
+       "derived": true,
+       "approximate": true,
+       "currency": "USD",
+       "formula": "netIncomeCommonStockholders / ordinarySharesNumber (period end)",
+       "inputs": {
+        "netIncomeCommonStockholders": 29760000000,
+        "ordinarySharesNumber": 24640000000
+       },
+       "note": "approximation: period-end shares, not weighted average"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    },
+    {
+     "periodEnd": "2023-01-31",
+     "fiscalYear": "2023",
+     "values": {
+      "revenue": 26974000000,
+      "costOfRevenue": 11618000000,
+      "grossProfit": 15356000000,
+      "researchAndDevelopmentExpenses": 7339000000,
+      "sellingGeneralAndAdministrativeExpenses": 2440000000,
+      "operatingIncome": 5577000000,
+      "ebitda": 7339000000,
+      "interestExpense": 262000000,
+      "netIncome": 4368000000,
+      "eps": 0.1771191445596874
+     },
+     "meta": {
+      "ebitda": {
+       "source": "yahoo.normalizedEBITDA",
+       "note": "normalized: adjusted for unusual items"
+      },
+      "eps": {
+       "source": "derived",
+       "derived": true,
+       "approximate": true,
+       "currency": "USD",
+       "formula": "netIncomeCommonStockholders / ordinarySharesNumber (period end)",
+       "inputs": {
+        "netIncomeCommonStockholders": 4368000000,
+        "ordinarySharesNumber": 24661365720
+       },
+       "note": "approximation: period-end shares, not weighted average"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    }
+   ],
+   "fields": [
+    "revenue",
+    "costOfRevenue",
+    "grossProfit",
+    "researchAndDevelopmentExpenses",
+    "sellingGeneralAndAdministrativeExpenses",
+    "operatingIncome",
+    "ebitda",
+    "interestExpense",
+    "netIncome",
+    "eps"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T03:27:47.169Z",
+  "asOf": "2026-01-31"
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "path": "/api/stocks/JPM/statements?type=income&period=annual",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "kind": "income",
+   "period": "annual",
+   "currency": "USD",
+   "priceCurrency": "USD",
+   "rows": [
+    {
+     "periodEnd": "2025-12-31",
+     "fiscalYear": "2025",
+     "values": {
+      "revenue": 181847000000,
+      "costOfRevenue": null,
+      "grossProfit": null,
+      "researchAndDevelopmentExpenses": null,
+      "sellingGeneralAndAdministrativeExpenses": 60018000000,
+      "operatingIncome": null,
+      "ebitda": null,
+      "interestExpense": 97898000000,
+      "netIncome": 57048000000,
+      "eps": 20.651102004903528
+     },
+     "meta": {
+      "ebitda": {
+       "unavailable": "Yahoo provides no EBITDA and the inputs for deriving it are missing"
+      },
+      "eps": {
+       "source": "derived",
+       "derived": true,
+       "approximate": true,
+       "currency": "USD",
+       "formula": "netIncomeCommonStockholders / ordinarySharesNumber (period end)",
+       "inputs": {
+        "netIncomeCommonStockholders": 55681000000,
+        "ordinarySharesNumber": 2696272576
+       },
+       "note": "approximation: period-end shares, not weighted average"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    },
+    {
+     "periodEnd": "2024-12-31",
+     "fiscalYear": "2024",
+     "values": {
+      "revenue": 169439000000,
+      "costOfRevenue": null,
+      "grossProfit": null,
+      "researchAndDevelopmentExpenses": null,
+      "sellingGeneralAndAdministrativeExpenses": 56331000000,
+      "operatingIncome": null,
+      "ebitda": null,
+      "interestExpense": 101350000000,
+      "netIncome": 58471000000,
+      "eps": 20.327275272825695
+     },
+     "meta": {
+      "ebitda": {
+       "unavailable": "Yahoo provides no EBITDA and the inputs for deriving it are missing"
+      },
+      "eps": {
+       "source": "derived",
+       "derived": true,
+       "approximate": true,
+       "currency": "USD",
+       "formula": "netIncomeCommonStockholders / ordinarySharesNumber (period end)",
+       "inputs": {
+        "netIncomeCommonStockholders": 56868000000,
+        "ordinarySharesNumber": 2797620401
+       },
+       "note": "approximation: period-end shares, not weighted average"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    },
+    {
+     "periodEnd": "2023-12-31",
+     "fiscalYear": "2023",
+     "values": {
+      "revenue": 154952000000,
+      "costOfRevenue": null,
+      "grossProfit": null,
+      "researchAndDevelopmentExpenses": null,
+      "sellingGeneralAndAdministrativeExpenses": 51056000000,
+      "operatingIncome": null,
+      "ebitda": null,
+      "interestExpense": 81321000000,
+      "netIncome": 49552000000,
+      "eps": 16.602595837968252
+     },
+     "meta": {
+      "ebitda": {
+       "unavailable": "Yahoo provides no EBITDA and the inputs for deriving it are missing"
+      },
+      "eps": {
+       "source": "derived",
+       "derived": true,
+       "approximate": true,
+       "currency": "USD",
+       "formula": "netIncomeCommonStockholders / ordinarySharesNumber (period end)",
+       "inputs": {
+        "netIncomeCommonStockholders": 47760000000,
+        "ordinarySharesNumber": 2876658594
+       },
+       "note": "approximation: period-end shares, not weighted average"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    },
+    {
+     "periodEnd": "2022-12-31",
+     "fiscalYear": "2022",
+     "values": {
+      "revenue": 127727000000,
+      "costOfRevenue": null,
+      "grossProfit": null,
+      "researchAndDevelopmentExpenses": null,
+      "sellingGeneralAndAdministrativeExpenses": 45547000000,
+      "operatingIncome": null,
+      "ebitda": null,
+      "interestExpense": 26097000000,
+      "netIncome": 37676000000,
+      "eps": 12.232054043706707
+     },
+     "meta": {
+      "ebitda": {
+       "unavailable": "Yahoo provides no EBITDA and the inputs for deriving it are missing"
+      },
+      "eps": {
+       "source": "derived",
+       "derived": true,
+       "approximate": true,
+       "currency": "USD",
+       "formula": "netIncomeCommonStockholders / ordinarySharesNumber (period end)",
+       "inputs": {
+        "netIncomeCommonStockholders": 35892000000,
+        "ordinarySharesNumber": 2934257801
+       },
+       "note": "approximation: period-end shares, not weighted average"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    },
+    {
+     "periodEnd": "2021-12-31",
+     "fiscalYear": "2021",
+     "values": {
+      "revenue": null,
+      "costOfRevenue": null,
+      "grossProfit": null,
+      "researchAndDevelopmentExpenses": null,
+      "sellingGeneralAndAdministrativeExpenses": null,
+      "operatingIncome": null,
+      "ebitda": null,
+      "interestExpense": null,
+      "netIncome": null,
+      "eps": null
+     },
+     "meta": {
+      "ebitda": {
+       "unavailable": "Yahoo provides no EBITDA and the inputs for deriving it are missing"
+      },
+      "eps": {
+       "unavailable": "Net income or share count missing"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    }
+   ],
+   "fields": [
+    "revenue",
+    "costOfRevenue",
+    "grossProfit",
+    "researchAndDevelopmentExpenses",
+    "sellingGeneralAndAdministrativeExpenses",
+    "operatingIncome",
+    "ebitda",
+    "interestExpense",
+    "netIncome",
+    "eps"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:45:53.052Z",
+  "asOf": "2025-12-31"
+ }
+}

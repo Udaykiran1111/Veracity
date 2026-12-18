@@ -1,0 +1,53 @@
+{"ts":"2026-12-11T20:25:54.917Z","level":"warn","event":"universe.list_fallback","message":"nifty50.csv: file not found; using the bundled best-effort nifty50 list","file":"nifty50.csv"}
+{"ts":"2026-12-11T20:25:54.918Z","level":"warn","event":"universe.list_fallback","message":"niftynext50.csv: file not found; using the bundled best-effort niftynext50 list","file":"niftynext50.csv"}
+{"ts":"2026-12-11T20:25:54.918Z","level":"warn","event":"universe.list_fallback","message":"sp500.csv: file not found; using the bundled best-effort sp500 list","file":"sp500.csv"}
+    LOG {"ts":"2026-12-11T20:25:59.469Z","level":"info","event":"llm.attempt","tier":"gemini","model":"gemini-2.5-flash","attempt":1,"outcome":"ok","ms":2815}
+
+====================================================================================================
+NVDA  (83 evidence items: 83 ok, 0 unavailable, 0 n/m|n/a|n/c; isBank=false; 4477 ms)
+inputs: {"stats":"ok","about":"ok","fundamentals":"ok","income":"ok","balance":"ok","cashflow":"ok","chart":"ok","peers":"ok","news":"ok"}
+SECTIONS: profile=ok(5/5)  quote=ok(9/9)  valuation=ok(9/9)  profitability=ok(12/12)  growth=ok(5/5)  leverage=ok(5/5)  liquidity=ok(4/4)  cashflow=ok(6/6)  dividends=ok(3/3)  ownership=ok(3/3)  momentum=ok(7/7)  peers=ok(4/4)  news=ok(11/11)
+
+RULES (DRAFT)
+  ID  rule                                               value        signal  eff.w   evidence id
+  V1  P/E relative to industry peers                           0.376            +1  0.080  valuation.pe_vs_peers
+  V2  P/E (absolute, wide band)                               13.734            +1  0.040  valuation.pe_ttm
+  V3  Free-cash-flow yield (TTM FCF / market cap)                3.2             0  0.080  valuation.fcf_yield
+  P0  Trailing earnings per share is positive                   9.31             0  0.057  valuation.eps_ttm
+  P1  Net profit margin (TTM)                                 62.535            +1  0.057  profitability.net_margin
+  P2  Return on equity (TTM)                                 117.364            +1  0.057  profitability.roe
+  P3  Operating margin change vs previous fiscal year          -2.04            -1  0.029  profitability.operating_margin_change_pp
+  G1  Revenue growth, latest fiscal year vs previous           65.47            +1  0.060  growth.revenue_yoy
+  G2  Net income growth, latest fiscal year vs previous        64.75            +1  0.060  growth.net_income_yoy
+  G3  Revenue CAGR over 3 fiscal years                        100.05            +1  0.030  growth.revenue_cagr_3y
+  L1  Net debt / EBITDA                                       -0.356            +1  0.040  leverage.net_debt_to_ebitda
+  L2  Debt / equity                                             0.07            +1  0.020  leverage.debt_to_equity
+  L3  Interest coverage (operating income / interest exp      503.42            +1  0.040  leverage.interest_coverage
+  Q1  Current ratio                                            4.084            +1  0.033  liquidity.current_ratio
+  Q2  Cash / total debt                                        5.666            +1  0.017  liquidity.cash_to_debt
+  C1  Free-cash-flow margin                                    44.77            +1  0.075  cashflow.fcf_margin
+  C2  Cash conversion (operating cash flow / net income)       0.856             0  0.075  cashflow.cash_conversion
+  M1  Price vs 200-day average                                -36.15            -1  0.067  momentum.price_vs_sma200_pct
+  M2  Price return, last 12 months                            -29.33            -1  0.033  momentum.return_12m
+  N1  Headline tone                                                0             0  0.050  news.tone
+CATEGORY SCORES: valuation=0.6  profitability=0.43  growth=1  leverage=1  liquidity=1  cashflow=0.5  momentum=-1  news=0
+
+DRAFT VERDICT: BUY   score=0.48   confidence=0.65 (High) = completeness 1 x agreement 0.65
+
+NARRATIVE: status=ok  answered by gemini:gemini-2.5-flash  generations=1  claims=8 rejected=0
+  1. Nvidia operates in the technology sector within the semiconductors industry, headquartered in the United States and listed on NasdaqGS with 42,000 full-time employees.
+     evidence: profile.sector, profile.industry, profile.country, profile.exchange, profile.employees
+  2. The company trades at a share price of USD 127.86 with a market capitalisation of USD 3.07 trillion and a trailing twelve-month P/E ratio of 13.734x.
+     evidence: quote.price, quote.market_cap, valuation.pe_ttm
+  3. Profitability metrics for the trailing twelve months include a gross margin of 74.92%, an operating margin of 66.08%, and a net profit margin of 62.53%.
+     evidence: profitability.gross_margin, profitability.operating_margin, profitability.net_margin
+  4. In the fiscal year ending 2026-01-31, Nvidia reported revenue of USD 215.94 billion and net income of USD 120.07 billion.
+     evidence: profitability.revenue_fy, profitability.net_income_fy
+  5. The balance sheet as of the fiscal year ending 2026-01-31 shows total debt of USD 11.04 billion against cash and short-term investments of USD 62.56 billion.
+     evidence: leverage.total_debt, liquidity.cash
+  6. Free cash flow for the fiscal year ending 2026-01-31 reached USD 96.68 billion, resulting in a free cash flow margin of 44.77%.
+     evidence: cashflow.fcf_fy, cashflow.fcf_margin
+  7. Over the last 12 months, the stock has experienced a price return of -29.33% and trades 47.46% below its 52-week high.
+     evidence: momentum.return_12m, momentum.pct_from_52w_high
+  8. A headline from 24/7 Wall St. reported that AMD Is Down 19% in a Month as NVIDIA’s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?
+     evidence: news.headline_3

@@ -1,0 +1,190 @@
+{
+ "path": "/api/stocks/AAPL/stats",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "symbol": "AAPL",
+   "name": "Apple Inc.",
+   "currency": "USD",
+   "financialCurrency": "USD",
+   "exchange": "NasdaqGS",
+   "quoteType": "EQUITY",
+   "marketState": "POSTPOST",
+   "quoteTime": "2026-12-11T21:00:01.000Z",
+   "timezone": "America/New_York",
+   "timezoneShort": "EST",
+   "freshness": {
+    "state": "closed",
+    "freshness": "closed",
+    "delayMinutes": 15,
+    "label": "Closed",
+    "ageSec": 27941,
+    "stale": false
+   },
+   "metrics": {
+    "price": {
+     "value": 338.65,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T21:00:01.000Z",
+     "currency": "USD"
+    },
+    "change": {
+     "value": -2.7799988,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T21:00:01.000Z",
+     "currency": "USD"
+    },
+    "changePercent": {
+     "value": -0.81422216,
+     "unit": "percent",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T21:00:01.000Z"
+    },
+    "previousClose": {
+     "value": 341.43,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T21:00:01.000Z",
+     "currency": "USD"
+    },
+    "open": {
+     "value": 341.13,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T21:00:01.000Z",
+     "currency": "USD"
+    },
+    "dayHigh": {
+     "value": 342.3525,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T21:00:01.000Z",
+     "currency": "USD"
+    },
+    "dayLow": {
+     "value": 338.17,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T21:00:01.000Z",
+     "currency": "USD"
+    },
+    "volume": {
+     "value": 41328814,
+     "unit": "shares",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T21:00:01.000Z"
+    },
+    "averageVolume": {
+     "value": 42446746,
+     "unit": "shares",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T21:00:01.000Z",
+     "note": "3-month average"
+    },
+    "marketCap": {
+     "value": 4921323159552,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T21:00:01.000Z",
+     "currency": "USD"
+    },
+    "yearHigh": {
+     "value": 360.83,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T21:00:01.000Z",
+     "currency": "USD"
+    },
+    "yearLow": {
+     "value": 243.42,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T21:00:01.000Z",
+     "currency": "USD"
+    },
+    "peTTM": {
+     "value": 38.007854,
+     "unit": "ratio",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T21:00:01.000Z",
+     "note": "trailing twelve months"
+    },
+    "forwardPE": {
+     "value": 32.02988,
+     "unit": "ratio",
+     "source": "yahoo.summaryDetail",
+     "asOf": "2026-12-12T04:45:42.203Z"
+    },
+    "epsTTM": {
+     "value": 8.91,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T21:00:01.000Z",
+     "currency": "USD",
+     "note": "trailing twelve months"
+    },
+    "dividendYield": {
+     "value": 0.32,
+     "unit": "percent",
+     "source": "yahoo.summaryDetail",
+     "asOf": "2026-12-12T04:45:42.203Z"
+    },
+    "dividendRate": {
+     "value": 1.08,
+     "unit": "currency",
+     "source": "yahoo.summaryDetail",
+     "asOf": "2026-12-12T04:45:42.203Z",
+     "currency": "USD"
+    },
+    "exDividendDate": {
+     "value": null,
+     "unit": "date",
+     "source": "yahoo.summaryDetail",
+     "asOf": "2026-12-12T04:45:42.203Z",
+     "date": "2026-11-12"
+    },
+    "beta": {
+     "value": 1.071,
+     "unit": "number",
+     "source": "yahoo.summaryDetail",
+     "asOf": "2026-12-12T04:45:42.203Z"
+    },
+    "sharesOutstanding": {
+     "value": 14532182000,
+     "unit": "shares",
+     "source": "yahoo.defaultKeyStatistics",
+     "asOf": "2026-12-12T04:45:42.203Z"
+    },
+    "priceToBook": {
+     "value": 43.90639,
+     "unit": "ratio",
+     "source": "yahoo.defaultKeyStatistics",
+     "asOf": "2026-12-12T04:45:42.203Z"
+    },
+    "ebitdaTTM": {
+     "value": 171486003200,
+     "unit": "currency",
+     "source": "yahoo.financialData",
+     "asOf": "2026-12-12T04:45:42.203Z",
+     "currency": "USD",
+     "note": "trailing twelve months; banks have none"
+    },
+    "revenueTTM": {
+     "value": 478833999872,
+     "unit": "currency",
+     "source": "yahoo.financialData",
+     "asOf": "2026-12-12T04:45:42.203Z",
+     "currency": "USD",
+     "note": "trailing twelve months"
+    }
+   }
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:45:42.203Z",
+  "asOf": "2026-12-11T21:00:01.000Z"
+ }
+}

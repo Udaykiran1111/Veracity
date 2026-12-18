@@ -1,0 +1,289 @@
+{
+  "version": "1.0",
+  "status": "v1.0 approved by owner (decisions below); thresholds are changeable in the config",
+  "notice": "Rule-based score on historical data. Decision support, not financial advice. No price predictions.",
+  "bands": {
+    "higher_is_better": "signal +1 if value >= positive; -1 if value < negative; otherwise 0",
+    "lower_is_better": "signal +1 if value <= positive; -1 if value > negative; otherwise 0",
+    "null_threshold": "a null threshold disables that side (e.g. positive:null means the rule can never score +1)"
+  },
+  "categoryWeights": {
+    "valuation": 0.25,
+    "profitability": 0.2,
+    "growth": 0.15,
+    "cashflow": 0.15,
+    "leverage": 0.1,
+    "liquidity": 0.05,
+    "momentum": 0.05,
+    "news": 0.05
+  },
+  "verdict": {
+    "buyAtLeast": 0.35,
+    "avoidAtMost": -0.25,
+    "minCompleteness": 0.5,
+    "minCategories": 4,
+    "buyMinCompleteness": 0.6,
+    "buyVeto": {
+      "categories": [
+        "profitability",
+        "cashflow",
+        "leverage"
+      ],
+      "categoryScoreAtMost": -0.5
+    },
+    "confidenceLabels": {
+      "high": 0.65,
+      "medium": 0.4,
+      "highMinCompleteness": 0.8
+    }
+  },
+  "rules": [
+    {
+      "id": "V1",
+      "category": "valuation",
+      "label": "P/E relative to industry peers",
+      "evidenceId": "valuation.pe_vs_peers",
+      "direction": "lower_is_better",
+      "positive": 0.8,
+      "negative": 1.25,
+      "weight": 1.0,
+      "unit": "ratio (1.0 = peer median)",
+      "why": "Same-industry comparison removes sector effects. 20% below the median is a meaningful discount; 25% above is a meaningful premium. Only used when peers match at industry level."
+    },
+    {
+      "id": "V2",
+      "category": "valuation",
+      "label": "P/E (absolute, wide band)",
+      "evidenceId": "valuation.pe_ttm",
+      "direction": "lower_is_better",
+      "positive": 15,
+      "negative": 35,
+      "weight": 0.5,
+      "unit": "ratio",
+      "why": "A coarse sanity check independent of peers. Wide band because acceptable P/E differs by sector and rates; half weight so it cannot dominate. Negative earnings make P/E not meaningful, so the rule is skipped (profitability rules cover losses)."
+    },
+    {
+      "id": "V3",
+      "category": "valuation",
+      "label": "Free-cash-flow yield (TTM FCF / market cap)",
+      "evidenceId": "valuation.fcf_yield",
+      "direction": "higher_is_better",
+      "positive": 5,
+      "negative": 2,
+      "weight": 1.0,
+      "unit": "percent",
+      "why": "Cash the business generates per unit of price. 5% beats long-run bond-like yields comfortably; below 2% (or negative) leaves little cash return for the price paid."
+    },
+    {
+      "id": "P0",
+      "category": "profitability",
+      "label": "Trailing earnings per share is positive",
+      "evidenceId": "valuation.eps_ttm",
+      "direction": "higher_is_better",
+      "positive": null,
+      "negative": 0,
+      "weight": 1.0,
+      "unit": "sign test (EPS < 0)",
+      "why": "A sign test, not an amount: a loss-making company scores -1 here regardless of currency. Cannot score +1 (being profitable is the baseline, rewarded by margin and ROE rules)."
+    },
+    {
+      "id": "P1",
+      "category": "profitability",
+      "label": "Net profit margin (TTM)",
+      "evidenceId": "profitability.net_margin",
+      "direction": "higher_is_better",
+      "positive": 15,
+      "negative": 5,
+      "weight": 1.0,
+      "unit": "percent",
+      "why": "15%+ net margin is high among listed companies in most sectors; below 5% leaves little buffer against cost shocks."
+    },
+    {
+      "id": "P2",
+      "category": "profitability",
+      "label": "Return on equity (TTM)",
+      "evidenceId": "profitability.roe",
+      "direction": "higher_is_better",
+      "positive": 15,
+      "negative": 8,
+      "weight": 1.0,
+      "unit": "percent",
+      "why": "15% is the common 'quality' line; below 8% is roughly a cost-of-equity level, i.e. not clearly creating value."
+    },
+    {
+      "id": "P3",
+      "category": "profitability",
+      "label": "Operating margin change vs previous fiscal year",
+      "evidenceId": "profitability.operating_margin_change_pp",
+      "direction": "higher_is_better",
+      "positive": 1,
+      "negative": -2,
+      "weight": 0.5,
+      "unit": "percentage points",
+      "why": "Direction of profitability. +1 pp is a real improvement; losing 2 pp is a clear deterioration (asymmetric: erosion is penalised faster)."
+    },
+    {
+      "id": "G1",
+      "category": "growth",
+      "label": "Revenue growth, latest fiscal year vs previous",
+      "evidenceId": "growth.revenue_yoy",
+      "direction": "higher_is_better",
+      "positive": 8,
+      "negative": 0,
+      "weight": 1.0,
+      "unit": "percent",
+      "why": "8%+ beats typical nominal GDP growth; shrinking revenue is negative."
+    },
+    {
+      "id": "G2",
+      "category": "growth",
+      "label": "Net income growth, latest fiscal year vs previous",
+      "evidenceId": "growth.net_income_yoy",
+      "direction": "higher_is_better",
+      "positive": 10,
+      "negative": -10,
+      "weight": 1.0,
+      "unit": "percent",
+      "why": "Earnings are noisier than revenue, so the neutral band is wider (+/-10%)."
+    },
+    {
+      "id": "G3",
+      "category": "growth",
+      "label": "Revenue CAGR over 3 fiscal years",
+      "evidenceId": "growth.revenue_cagr_3y",
+      "direction": "higher_is_better",
+      "positive": 8,
+      "negative": 0,
+      "weight": 0.5,
+      "unit": "percent",
+      "why": "Smooths one-off years; half weight because it overlaps G1."
+    },
+    {
+      "id": "L1",
+      "category": "leverage",
+      "label": "Net debt / EBITDA",
+      "evidenceId": "leverage.net_debt_to_ebitda",
+      "direction": "lower_is_better",
+      "positive": 1,
+      "negative": 3,
+      "weight": 1.0,
+      "unit": "ratio",
+      "why": "Years of EBITDA needed to repay net debt. At or below 1x is comfortable (net cash scores here too); above 3x is the usual lenders' caution line. Not applicable to banks/insurers; EBITDA <= 0 is not_meaningful and skipped."
+    },
+    {
+      "id": "L2",
+      "category": "leverage",
+      "label": "Debt / equity",
+      "evidenceId": "leverage.debt_to_equity",
+      "direction": "lower_is_better",
+      "positive": 0.5,
+      "negative": 1.5,
+      "weight": 0.5,
+      "unit": "ratio",
+      "why": "Balance-sheet gearing. Half weight: buybacks can shrink equity and distort the ratio for strong companies."
+    },
+    {
+      "id": "L3",
+      "category": "leverage",
+      "label": "Interest coverage (operating income / interest expense)",
+      "evidenceId": "leverage.interest_coverage",
+      "direction": "higher_is_better",
+      "positive": 5,
+      "negative": 2,
+      "weight": 1.0,
+      "unit": "ratio",
+      "why": "5x covers interest comfortably; below 2x leaves little room if earnings dip."
+    },
+    {
+      "id": "Q1",
+      "category": "liquidity",
+      "label": "Current ratio",
+      "evidenceId": "liquidity.current_ratio",
+      "direction": "higher_is_better",
+      "positive": 1.5,
+      "negative": 0.8,
+      "weight": 1.0,
+      "unit": "ratio",
+      "why": "1.0 is the textbook line, but cash-rich large caps routinely run below 1.0 by design, so concern starts at 0.8."
+    },
+    {
+      "id": "Q2",
+      "category": "liquidity",
+      "label": "Cash / total debt",
+      "evidenceId": "liquidity.cash_to_debt",
+      "direction": "higher_is_better",
+      "positive": 1,
+      "negative": 0.3,
+      "weight": 0.5,
+      "unit": "ratio",
+      "why": "Cash covering all debt (>=1.0) is a strong position; under 0.3 relies on refinancing."
+    },
+    {
+      "id": "C1",
+      "category": "cashflow",
+      "label": "Free-cash-flow margin",
+      "evidenceId": "cashflow.fcf_margin",
+      "direction": "higher_is_better",
+      "positive": 10,
+      "negative": 0,
+      "weight": 1.0,
+      "unit": "percent",
+      "why": "Share of revenue left as free cash. 10%+ is strong; negative means the business consumes cash after investment."
+    },
+    {
+      "id": "C2",
+      "category": "cashflow",
+      "label": "Cash conversion (operating cash flow / net income)",
+      "evidenceId": "cashflow.cash_conversion",
+      "direction": "higher_is_better",
+      "positive": 1,
+      "negative": 0.7,
+      "weight": 1.0,
+      "unit": "ratio",
+      "why": "Profits that arrive as cash (>=1.0) are higher quality; below 0.7 suggests accruals or working-capital drag."
+    },
+    {
+      "id": "M1",
+      "category": "momentum",
+      "label": "Price vs 200-day average",
+      "evidenceId": "momentum.price_vs_sma200_pct",
+      "direction": "higher_is_better",
+      "positive": 5,
+      "negative": -5,
+      "weight": 1.0,
+      "unit": "percent",
+      "why": "Describes the past trend only (not a forecast). +/-5% band avoids flipping on noise."
+    },
+    {
+      "id": "M2",
+      "category": "momentum",
+      "label": "Price return, last 12 months",
+      "evidenceId": "momentum.return_12m",
+      "direction": "higher_is_better",
+      "positive": 10,
+      "negative": -10,
+      "weight": 0.5,
+      "unit": "percent",
+      "why": "Longer trend context, half weight. Excludes dividends."
+    },
+    {
+      "id": "N1",
+      "category": "news",
+      "label": "Headline tone",
+      "evidenceId": "news.tone",
+      "direction": "higher_is_better",
+      "positive": 0.25,
+      "negative": -0.25,
+      "weight": 1.0,
+      "unit": "score -1..+1",
+      "why": "Crude keyword count of recent headlines (needs >= 5). The whole news category carries only 5% of the total weight."
+    }
+  ],
+  "subtitle": "Rule-based score on historical data",
+  "categoryLabels": {
+    "momentum": "Price trend (descriptive)"
+  },
+  "categoryNotes": {
+    "momentum": "Describes the past trend, not a forecast."
+  }
+}

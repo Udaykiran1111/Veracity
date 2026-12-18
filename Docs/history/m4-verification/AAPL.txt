@@ -1,0 +1,55 @@
+{"ts":"2026-12-11T20:25:46.118Z","level":"warn","event":"universe.list_fallback","message":"nifty50.csv: file not found; using the bundled best-effort nifty50 list","file":"nifty50.csv"}
+{"ts":"2026-12-11T20:25:46.120Z","level":"warn","event":"universe.list_fallback","message":"niftynext50.csv: file not found; using the bundled best-effort niftynext50 list","file":"niftynext50.csv"}
+{"ts":"2026-12-11T20:25:46.120Z","level":"warn","event":"universe.list_fallback","message":"sp500.csv: file not found; using the bundled best-effort sp500 list","file":"sp500.csv"}
+    LOG {"ts":"2026-12-11T20:25:54.541Z","level":"info","event":"llm.attempt","tier":"gemini","model":"gemini-2.5-flash","attempt":1,"outcome":"ok","ms":6560}
+
+====================================================================================================
+AAPL  (83 evidence items: 81 ok, 1 unavailable, 1 n/m|n/a|n/c; isBank=false; 8344 ms)
+inputs: {"stats":"ok","about":"ok","fundamentals":"ok","income":"ok","balance":"ok","cashflow":"ok","chart":"ok","peers":"ok","news":"ok"}
+SECTIONS: profile=ok(5/5)  quote=ok(9/9)  valuation=partial(8/9)  profitability=ok(12/12)  growth=ok(5/5)  leverage=partial(4/5)  liquidity=ok(4/4)  cashflow=ok(6/6)  dividends=ok(3/3)  ownership=ok(3/3)  momentum=ok(7/7)  peers=ok(4/4)  news=ok(11/11)
+
+RULES (DRAFT)
+  ID  rule                                               value        signal  eff.w   evidence id
+  V1  P/E relative to industry peers                               -  not comparable  0.080  valuation.pe_vs_peers
+  V2  P/E (absolute, wide band)                                37.82            -1  0.040  valuation.pe_ttm
+  V3  Free-cash-flow yield (TTM FCF / market cap)               2.14             0  0.080  valuation.fcf_yield
+  P0  Trailing earnings per share is positive                   8.98             0  0.057  valuation.eps_ttm
+  P1  Net profit margin (TTM)                                 27.604            +1  0.057  profitability.net_margin
+  P2  Return on equity (TTM)                                 142.257            +1  0.057  profitability.roe
+  P3  Operating margin change vs previous fiscal year           1.04            +1  0.029  profitability.operating_margin_change_pp
+  G1  Revenue growth, latest fiscal year vs previous           15.06            +1  0.060  growth.revenue_yoy
+  G2  Net income growth, latest fiscal year vs previous           18            +1  0.060  growth.net_income_yoy
+  G3  Revenue CAGR over 3 fiscal years                           7.7             0  0.030  growth.revenue_cagr_3y
+  L1  Net debt / EBITDA                                        0.136            +1  0.040  leverage.net_debt_to_ebitda
+  L2  Debt / equity                                            0.715             0  0.020  leverage.debt_to_equity
+  L3  Interest coverage (operating income / interest exp           -   unavailable  0.040  leverage.interest_coverage
+  Q1  Current ratio                                            1.023             0  0.033  liquidity.current_ratio
+  Q2  Cash / total debt                                        0.708             0  0.017  liquidity.cash_to_debt
+  C1  Free-cash-flow margin                                    28.41            +1  0.075  cashflow.fcf_margin
+  C2  Cash conversion (operating cash flow / net income)       1.098            +1  0.075  cashflow.cash_conversion
+  M1  Price vs 200-day average                                  9.92            +1  0.067  momentum.price_vs_sma200_pct
+  M2  Price return, last 12 months                             22.15            +1  0.033  momentum.return_12m
+  N1  Headline tone                                           -0.067             0  0.050  news.tone
+CATEGORY SCORES: valuation=-0.33  profitability=0.71  growth=0.8  leverage=0.67  liquidity=0  cashflow=1  momentum=1  news=0
+
+DRAFT VERDICT: BUY   score=0.51   confidence=0.76 (High) = completeness 0.88 x agreement 0.87
+
+NARRATIVE: status=ok  answered by gemini:gemini-2.5-flash  generations=1  claims=9 rejected=0
+  1. Apple Inc. operates in the Technology sector within the Consumer Electronics industry in the United States and employs 167,000 full-time workers.
+     evidence: profile.sector, profile.industry, profile.country, profile.employees
+  2. The trailing twelve month price-to-earnings ratio is 37.82x while the forward P/E is 32.122x.
+     evidence: valuation.pe_ttm, valuation.forward_pe
+  3. The P/E relative to peer median is not comparable because peers are matched only at the sector level rather than the industry level.
+     evidence: valuation.pe_vs_peers
+  4. For the fiscal year, revenue reached USD 478.83 billion with a net income of USD 132.18 billion.
+     evidence: profitability.revenue_fy, profitability.net_income_fy
+  5. Interest coverage is unavailable because the necessary operating income or interest expense figures are not provided.
+     evidence: leverage.interest_coverage
+  6. Free cash flow for the fiscal year was USD 136.06 billion, yielding a free cash flow margin of 28.41%.
+     evidence: cashflow.fcf_fy, cashflow.fcf_margin
+  7. The stock price closed at USD 339.62, representing a 22.15% price return over the last 12 months.
+     evidence: quote.price, momentum.return_12m
+  8. A headline from Zacks reported that Apple Inc. is a trending stock with facts to know before betting on it.
+     evidence: news.headline_1
+  9. A headline from Stocktwits reported that stock futures fell after a Fed decision with AAPL, ADBE, and AVGO in focus.
+     evidence: news.headline_2

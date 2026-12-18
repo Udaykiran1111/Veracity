@@ -1,0 +1,83 @@
+{
+ "path": "/api/stocks/JPM/statements?type=cashflow&period=annual",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "kind": "cashflow",
+   "period": "annual",
+   "currency": "USD",
+   "priceCurrency": "USD",
+   "rows": [
+    {
+     "periodEnd": "2025-12-31",
+     "fiscalYear": "2025",
+     "values": {
+      "operatingCashFlow": -147782000000,
+      "capitalExpenditure": null,
+      "freeCashFlow": -147782000000,
+      "dividendsPaid": 16625000000,
+      "commonStockRepurchased": 31591000000,
+      "repaymentOfDebt": 108100000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2024-12-31",
+     "fiscalYear": "2024",
+     "values": {
+      "operatingCashFlow": -42012000000,
+      "capitalExpenditure": null,
+      "freeCashFlow": -42012000000,
+      "dividendsPaid": 14783000000,
+      "commonStockRepurchased": 18830000000,
+      "repaymentOfDebt": 96605000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2023-12-31",
+     "fiscalYear": "2023",
+     "values": {
+      "operatingCashFlow": 12974000000,
+      "capitalExpenditure": null,
+      "freeCashFlow": 12974000000,
+      "dividendsPaid": 13463000000,
+      "commonStockRepurchased": 9824000000,
+      "repaymentOfDebt": 64880000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2022-12-31",
+     "fiscalYear": "2022",
+     "values": {
+      "operatingCashFlow": 107119000000,
+      "capitalExpenditure": null,
+      "freeCashFlow": 107119000000,
+      "dividendsPaid": 13562000000,
+      "commonStockRepurchased": 3162000000,
+      "repaymentOfDebt": 45556000000
+     },
+     "meta": {},
+     "flags": {}
+    }
+   ],
+   "fields": [
+    "operatingCashFlow",
+    "capitalExpenditure",
+    "freeCashFlow",
+    "dividendsPaid",
+    "commonStockRepurchased",
+    "repaymentOfDebt"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:45:53.256Z",
+  "asOf": "2025-12-31"
+ }
+}

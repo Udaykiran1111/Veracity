@@ -1,0 +1,72 @@
+{
+ "path": "/api/stocks/TMPV.NS/about",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "symbol": "TMPV.NS",
+   "name": "Tata Motors Passenger Vehicles Limited",
+   "description": "Tata Motors Passenger Vehicles Limited designs, develops, manufactures, and sells various automotive vehicles. The company offers passenger and electric vehicles, as well as related spare parts and accessories. It also manufactures engines for industrial applications. In addition, the company provides information technology and vehicle financing services. Further, it engages in the design, production, marketing, sale, servicing, and financing of trucks, commercial vehicles, buses, specialty vehicles, combustion engines, alternative propulsion systems, transmissions, axles, and engines. It operates in India, China, the United States, the United Kingdom, rest of Europe, and internationally. The company was formerly known as Tata Motors Limited and changed its name to Tata Motors Passenger Vehicles Limited in October 2025. Tata Motors Passenger Vehicles Limited was incorporated in 1945 and is headquartered in Mumbai, India.",
+   "sector": "Consumer Cyclical",
+   "industry": "Auto Manufacturers",
+   "website": "https://www.tatamotors.com",
+   "country": "India",
+   "city": "Mumbai",
+   "state": null,
+   "address": "Ahura Centre, Mumbai, 400 093, India",
+   "phone": "91 22 6240 7101",
+   "employees": 60332,
+   "ceo": "Mr. Shailesh  Chandra",
+   "officers": [
+    {
+     "name": "Mr. Shailesh  Chandra",
+     "title": "MD, CEO & Director",
+     "age": 52
+    },
+    {
+     "name": "Mr. Dhiman  Gupta",
+     "title": "Chief Financial Officer",
+     "age": null
+    },
+    {
+     "name": "Mr. Maloy Kumar Gupta",
+     "title": "Chief Legal Officer, Compliance Officer & Company Secretary",
+     "age": 54
+    },
+    {
+     "name": "Mr. Gopal Venkata Ramanan",
+     "title": "CFO & Compliance Officer of Tata Motors Limited",
+     "age": 56
+    },
+    {
+     "name": "Mr. Petkar M. Rajendra Be, M Tech",
+     "title": "President",
+     "age": 58
+    },
+    {
+     "name": "Mr. Rajesh  Kannan",
+     "title": "President and Chief Digital & Information Officer",
+     "age": null
+    },
+    {
+     "name": "Mr. Pramod  Choudhary",
+     "title": "Vice President of Operations",
+     "age": null
+    },
+    {
+     "name": "Mr. Sven  Patuschka",
+     "title": "VP & CTO",
+     "age": null
+    }
+   ],
+   "exchange": "NSE",
+   "currency": "INR",
+   "quoteType": "EQUITY",
+   "marketCap": 982083895296
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T03:28:03.003Z",
+  "asOf": null
+ }
+}

@@ -1,0 +1,233 @@
+{
+ "path": "/api/stocks/TMPV.NS/statements?type=income&period=quarterly",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "kind": "income",
+   "period": "quarterly",
+   "currency": "INR",
+   "priceCurrency": "INR",
+   "rows": [
+    {
+     "periodEnd": "2026-09-30",
+     "fiscalYear": "2026",
+     "values": {
+      "revenue": 963400000000,
+      "costOfRevenue": 650220000000,
+      "grossProfit": 313180000000,
+      "researchAndDevelopmentExpenses": 28710000000,
+      "sellingGeneralAndAdministrativeExpenses": null,
+      "operatingIncome": -86030000000,
+      "ebitda": 62170000000,
+      "interestExpense": 8010000000,
+      "netIncome": -55310000000,
+      "eps": 0.7244
+     },
+     "meta": {
+      "ebitda": {
+       "source": "yahoo.normalizedEBITDA",
+       "note": "normalized: adjusted for unusual items"
+      },
+      "eps": {
+       "source": "yahoo.earningsHistory",
+       "reported": true,
+       "currency": "INR"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "fiscalYear": "2026",
+     "values": {
+      "revenue": 948270000000,
+      "costOfRevenue": 602450000000,
+      "grossProfit": 345820000000,
+      "researchAndDevelopmentExpenses": 24040000000,
+      "sellingGeneralAndAdministrativeExpenses": null,
+      "operatingIncome": -71500000000,
+      "ebitda": 74710000000,
+      "interestExpense": 8350000000,
+      "netIncome": 7750000000,
+      "eps": 2.1473
+     },
+     "meta": {
+      "ebitda": {
+       "source": "yahoo.normalizedEBITDA",
+       "note": "normalized: adjusted for unusual items"
+      },
+      "eps": {
+       "source": "yahoo.earningsHistory",
+       "reported": true,
+       "currency": "INR"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "fiscalYear": "2026",
+     "values": {
+      "revenue": 1049230000000,
+      "costOfRevenue": 665780000000,
+      "grossProfit": 383450000000,
+      "researchAndDevelopmentExpenses": 26370000000,
+      "sellingGeneralAndAdministrativeExpenses": null,
+      "operatingIncome": -13750000000,
+      "ebitda": 128420000000,
+      "interestExpense": 7670000000,
+      "netIncome": 57830000000,
+      "eps": 15.4522
+     },
+     "meta": {
+      "ebitda": {
+       "source": "yahoo.normalizedEBITDA",
+       "note": "normalized: adjusted for unusual items"
+      },
+      "eps": {
+       "source": "yahoo.earningsHistory",
+       "reported": true,
+       "currency": "INR"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "fiscalYear": "2025",
+     "values": {
+      "revenue": 696050000000,
+      "costOfRevenue": 438230000000,
+      "grossProfit": 257820000000,
+      "researchAndDevelopmentExpenses": 32400000000,
+      "sellingGeneralAndAdministrativeExpenses": null,
+      "operatingIncome": -118690000000,
+      "ebitda": 10480000000,
+      "interestExpense": 6820000000,
+      "netIncome": -34860000000,
+      "eps": -6.2708
+     },
+     "meta": {
+      "ebitda": {
+       "source": "yahoo.normalizedEBITDA",
+       "note": "normalized: adjusted for unusual items"
+      },
+      "eps": {
+       "source": "yahoo.earningsHistory",
+       "reported": true,
+       "currency": "INR"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    },
+    {
+     "periodEnd": "2025-09-30",
+     "fiscalYear": "2025",
+     "values": {
+      "revenue": 717140000000,
+      "costOfRevenue": 479460000000,
+      "grossProfit": 237680000000,
+      "researchAndDevelopmentExpenses": 35390000000,
+      "sellingGeneralAndAdministrativeExpenses": null,
+      "operatingIncome": -135980000000,
+      "ebitda": 1010000000,
+      "interestExpense": 6860000000,
+      "netIncome": 761700000000,
+      "eps": null
+     },
+     "meta": {
+      "ebitda": {
+       "source": "yahoo.normalizedEBITDA",
+       "note": "normalized: adjusted for unusual items"
+      },
+      "eps": {
+       "unavailable": "Reported EPS exists only for the last 4 quarters"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": true
+     }
+    },
+    {
+     "periodEnd": "2025-06-30",
+     "fiscalYear": "2025",
+     "values": {
+      "revenue": null,
+      "costOfRevenue": null,
+      "grossProfit": null,
+      "researchAndDevelopmentExpenses": null,
+      "sellingGeneralAndAdministrativeExpenses": null,
+      "operatingIncome": null,
+      "ebitda": null,
+      "interestExpense": null,
+      "netIncome": null,
+      "eps": null
+     },
+     "meta": {
+      "ebitda": {
+       "unavailable": "Yahoo provides no EBITDA and the inputs for deriving it are missing"
+      },
+      "eps": {
+       "unavailable": "Reported EPS exists only for the last 4 quarters"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    },
+    {
+     "periodEnd": "2025-03-31",
+     "fiscalYear": "2025",
+     "values": {
+      "revenue": null,
+      "costOfRevenue": null,
+      "grossProfit": null,
+      "researchAndDevelopmentExpenses": null,
+      "sellingGeneralAndAdministrativeExpenses": null,
+      "operatingIncome": null,
+      "ebitda": null,
+      "interestExpense": null,
+      "netIncome": null,
+      "eps": null
+     },
+     "meta": {
+      "ebitda": {
+       "unavailable": "Yahoo provides no EBITDA and the inputs for deriving it are missing"
+      },
+      "eps": {
+       "unavailable": "Reported EPS exists only for the last 4 quarters"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    }
+   ],
+   "fields": [
+    "revenue",
+    "costOfRevenue",
+    "grossProfit",
+    "researchAndDevelopmentExpenses",
+    "sellingGeneralAndAdministrativeExpenses",
+    "operatingIncome",
+    "ebitda",
+    "interestExpense",
+    "netIncome",
+    "eps"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:46:04.110Z",
+  "asOf": "2026-09-30"
+ }
+}

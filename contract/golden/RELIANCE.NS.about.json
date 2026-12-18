@@ -1,0 +1,72 @@
+{
+ "path": "/api/stocks/RELIANCE.NS/about",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "symbol": "RELIANCE.NS",
+   "name": "Reliance Industries Limited",
+   "description": "Reliance Industries Limited engages in hydrocarbon exploration and production, petroleum refining and marketing, petrochemicals, advanced materials and composites, renewable, financial services, retail, and digital services worldwide. It operates through the Oil to Chemicals, Oil and Gas, Retail, Digital Services, and Others segments. The company is involved in refining and marketing products, including liquefied petroleum gas, propylene, naphtha, gasoline, jet/aviation turbine fuel, kerosine oil, diesel, sulfur, and petroleum coke. It also provides polymers comprising high-density and low-density polyethylene (PE), linear low-density PE, homopolymer, random and impact copolymer, and polyvinyl chloride; fiber intermediates that include purified terephthalic acid, and ethylene glycols and oxide; aromatics, such as paraxylene, ortho xylene, benzene, and linear alkyl benzene and paraffin; and textiles that consist of fabrics, apparel, and auto furnishings. In addition, the company offers elastomers, such as polybutadiene rubber, styrene butadiene rubber, and butyl rubber; fiber and yarn polyesters; and bioenergy solutions, including compressed biogas, and pellets and briquettes. Further, it engages in oil and gas exploration and production activities; operation of various stores comprising supermarkets, hypermarket, wholesale cash and carry, specialty, and online stores; operation of media and entertainment platforms, and Network18 and television channels; and publishing of magazines. Additionally, the company provides highway hospitality and fleet management services, as well as digital services, such as connectivity, fiber, mobile devices, apps, business, and other digital solutions. Reliance Industries Limited was founded in 1957 and is based in Mumbai, India.",
+   "sector": "Energy",
+   "industry": "Oil & Gas Refining & Marketing",
+   "website": "https://www.ril.com",
+   "country": "India",
+   "city": "Mumbai",
+   "state": null,
+   "address": "Maker Chambers IV, Mumbai, 400021, India",
+   "phone": "91 22 3555 5000",
+   "employees": 419911,
+   "ceo": null,
+   "officers": [
+    {
+     "name": "Mr. Mukesh Dhirubhai Ambani",
+     "title": "Chairman & MD",
+     "age": 68
+    },
+    {
+     "name": "Mr. Nikhil Rasiklal Meswani",
+     "title": "Executive Director",
+     "age": 59
+    },
+    {
+     "name": "Mr. Hital Rasiklal Meswani",
+     "title": "Executive Director",
+     "age": 57
+    },
+    {
+     "name": "Mr. Panda Madhusudana Siva Prasad",
+     "title": "Executive Director",
+     "age": 73
+    },
+    {
+     "name": "Mr. Anant Mukesh Ambani",
+     "title": "Whole-Time Director",
+     "age": 30
+    },
+    {
+     "name": "Ms. Parul  Sharma",
+     "title": "Group President",
+     "age": null
+    },
+    {
+     "name": "Mr. Srikanth  Venkatachari",
+     "title": "Chief Financial Officer",
+     "age": 59
+    },
+    {
+     "name": "Mr. Mahesh  Marve",
+     "title": "Head of Research & Technology",
+     "age": null
+    }
+   ],
+   "exchange": "NSE",
+   "currency": "INR",
+   "quoteType": "EQUITY",
+   "marketCap": 17385166733312
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T03:28:31.385Z",
+  "asOf": null
+ }
+}

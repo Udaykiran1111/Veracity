@@ -1,0 +1,190 @@
+{
+ "path": "/api/stocks/TMPV.NS/stats",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "symbol": "TMPV.NS",
+   "name": "TATA MOTORS PASS VEH LTD",
+   "currency": "INR",
+   "financialCurrency": "INR",
+   "exchange": "NSE",
+   "quoteType": "EQUITY",
+   "marketState": "CLOSED",
+   "quoteTime": "2026-12-11T10:09:06.000Z",
+   "timezone": "Asia/Kolkata",
+   "timezoneShort": "IST",
+   "freshness": {
+    "state": "closed",
+    "freshness": "closed",
+    "delayMinutes": 15,
+    "label": "Closed",
+    "ageSec": 67010,
+    "stale": false
+   },
+   "metrics": {
+    "price": {
+     "value": 266.65,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T10:09:06.000Z",
+     "currency": "INR"
+    },
+    "change": {
+     "value": 8.649994,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T10:09:06.000Z",
+     "currency": "INR"
+    },
+    "changePercent": {
+     "value": 3.352711,
+     "unit": "percent",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T10:09:06.000Z"
+    },
+    "previousClose": {
+     "value": 258,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T10:09:06.000Z",
+     "currency": "INR"
+    },
+    "open": {
+     "value": 257,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T10:09:06.000Z",
+     "currency": "INR"
+    },
+    "dayHigh": {
+     "value": 269.9,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T10:09:06.000Z",
+     "currency": "INR"
+    },
+    "dayLow": {
+     "value": 253.85,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T10:09:06.000Z",
+     "currency": "INR"
+    },
+    "volume": {
+     "value": 25494975,
+     "unit": "shares",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T10:09:06.000Z"
+    },
+    "averageVolume": {
+     "value": 10921960,
+     "unit": "shares",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T10:09:06.000Z",
+     "note": "3-month average"
+    },
+    "marketCap": {
+     "value": 982083895296,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T10:09:06.000Z",
+     "currency": "INR"
+    },
+    "yearHigh": {
+     "value": 408,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T10:09:06.000Z",
+     "currency": "INR"
+    },
+    "yearLow": {
+     "value": 251.5,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T10:09:06.000Z",
+     "currency": "INR"
+    },
+    "peTTM": {
+     "value": null,
+     "unit": "ratio",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T10:09:06.000Z",
+     "note": "trailing twelve months"
+    },
+    "forwardPE": {
+     "value": 7.14842,
+     "unit": "ratio",
+     "source": "yahoo.summaryDetail",
+     "asOf": "2026-12-12T04:45:55.590Z"
+    },
+    "epsTTM": {
+     "value": -6.68,
+     "unit": "currency",
+     "source": "yahoo.quote",
+     "asOf": "2026-12-11T10:09:06.000Z",
+     "currency": "INR",
+     "note": "trailing twelve months"
+    },
+    "dividendYield": {
+     "value": 1.13,
+     "unit": "percent",
+     "source": "yahoo.summaryDetail",
+     "asOf": "2026-12-12T04:45:55.590Z"
+    },
+    "dividendRate": {
+     "value": 3,
+     "unit": "currency",
+     "source": "yahoo.summaryDetail",
+     "asOf": "2026-12-12T04:45:55.590Z",
+     "currency": "INR"
+    },
+    "exDividendDate": {
+     "value": null,
+     "unit": "date",
+     "source": "yahoo.summaryDetail",
+     "asOf": "2026-12-12T04:45:55.590Z",
+     "date": "2026-06-19"
+    },
+    "beta": {
+     "value": 0.825,
+     "unit": "number",
+     "source": "yahoo.summaryDetail",
+     "asOf": "2026-12-12T04:45:55.590Z"
+    },
+    "sharesOutstanding": {
+     "value": 3683044911,
+     "unit": "shares",
+     "source": "yahoo.defaultKeyStatistics",
+     "asOf": "2026-12-12T04:45:55.590Z"
+    },
+    "priceToBook": {
+     "value": 0.93404084,
+     "unit": "ratio",
+     "source": "yahoo.defaultKeyStatistics",
+     "asOf": "2026-12-12T04:45:55.590Z"
+    },
+    "ebitdaTTM": {
+     "value": 173300006912,
+     "unit": "currency",
+     "source": "yahoo.financialData",
+     "asOf": "2026-12-12T04:45:55.590Z",
+     "currency": "INR",
+     "note": "trailing twelve months; banks have none"
+    },
+    "revenueTTM": {
+     "value": 3719100104704,
+     "unit": "currency",
+     "source": "yahoo.financialData",
+     "asOf": "2026-12-12T04:45:55.590Z",
+     "currency": "INR",
+     "note": "trailing twelve months"
+    }
+   }
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:45:55.590Z",
+  "asOf": "2026-12-11T10:09:06.000Z"
+ }
+}

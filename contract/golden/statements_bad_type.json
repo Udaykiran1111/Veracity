@@ -1,0 +1,9 @@
+{
+ "path": "/api/stocks/AAPL/statements?type=foo",
+ "status": 400,
+ "body": {
+  "success": false,
+  "code": "BAD_REQUEST",
+  "message": "type must be income|balance|cashflow and period annual|quarterly"
+ }
+}

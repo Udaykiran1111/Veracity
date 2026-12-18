@@ -1,0 +1,173 @@
+{
+ "path": "/api/stocks/MSFT/statements?type=balance&period=quarterly",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "kind": "balance",
+   "period": "quarterly",
+   "currency": "USD",
+   "priceCurrency": "USD",
+   "rows": [
+    {
+     "periodEnd": "2026-09-30",
+     "fiscalYear": "2026",
+     "values": {
+      "cashAndCashEquivalents": 20281000000,
+      "cashAndShortTermInvestments": 64294000000,
+      "netReceivables": 62084000000,
+      "inventory": 1835000000,
+      "totalCurrentAssets": 186137000000,
+      "totalAssets": 779403000000,
+      "accountPayables": 42625000000,
+      "shortTermDebt": 4391000000,
+      "longTermDebt": 31090000000,
+      "totalDebt": 57200000000,
+      "totalLiabilities": 308894000000,
+      "totalEquity": 470509000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "fiscalYear": "2026",
+     "values": {
+      "cashAndCashEquivalents": 20935000000,
+      "cashAndShortTermInvestments": 76651000000,
+      "netReceivables": 80876000000,
+      "inventory": 1397000000,
+      "totalCurrentAssets": 207710000000,
+      "totalAssets": 758376000000,
+      "accountPayables": 42416000000,
+      "shortTermDebt": 9227000000,
+      "longTermDebt": 31067000000,
+      "totalDebt": 56826000000,
+      "totalLiabilities": 315989000000,
+      "totalEquity": 442387000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "fiscalYear": "2026",
+     "values": {
+      "cashAndCashEquivalents": 32105000000,
+      "cashAndShortTermInvestments": 78228000000,
+      "netReceivables": 60041000000,
+      "inventory": 1219000000,
+      "totalCurrentAssets": 175329000000,
+      "totalAssets": 694228000000,
+      "accountPayables": 37513000000,
+      "shortTermDebt": 8839000000,
+      "longTermDebt": 31423000000,
+      "totalDebt": 56965000000,
+      "totalLiabilities": 279861000000,
+      "totalEquity": 414367000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "fiscalYear": "2025",
+     "values": {
+      "cashAndCashEquivalents": 24296000000,
+      "cashAndShortTermInvestments": 89456000000,
+      "netReceivables": 56535000000,
+      "inventory": 1059000000,
+      "totalCurrentAssets": 180190000000,
+      "totalAssets": 665302000000,
+      "accountPayables": 37328000000,
+      "shortTermDebt": 4837000000,
+      "longTermDebt": 35425000000,
+      "totalDebt": 57607000000,
+      "totalLiabilities": 274427000000,
+      "totalEquity": 390875000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-09-30",
+     "fiscalYear": "2025",
+     "values": {
+      "cashAndCashEquivalents": 28849000000,
+      "cashAndShortTermInvestments": 102005000000,
+      "netReceivables": 52894000000,
+      "inventory": 1130000000,
+      "totalCurrentAssets": 189066000000,
+      "totalAssets": 636351000000,
+      "accountPayables": 32580000000,
+      "shortTermDebt": 7832000000,
+      "longTermDebt": 35376000000,
+      "totalDebt": 60556000000,
+      "totalLiabilities": 273275000000,
+      "totalEquity": 363076000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-06-30",
+     "fiscalYear": "2025",
+     "values": {
+      "cashAndCashEquivalents": null,
+      "cashAndShortTermInvestments": null,
+      "netReceivables": null,
+      "inventory": null,
+      "totalCurrentAssets": null,
+      "totalAssets": null,
+      "accountPayables": null,
+      "shortTermDebt": null,
+      "longTermDebt": null,
+      "totalDebt": null,
+      "totalLiabilities": null,
+      "totalEquity": null
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-03-31",
+     "fiscalYear": "2025",
+     "values": {
+      "cashAndCashEquivalents": null,
+      "cashAndShortTermInvestments": null,
+      "netReceivables": null,
+      "inventory": null,
+      "totalCurrentAssets": null,
+      "totalAssets": null,
+      "accountPayables": null,
+      "shortTermDebt": null,
+      "longTermDebt": null,
+      "totalDebt": null,
+      "totalLiabilities": null,
+      "totalEquity": null
+     },
+     "meta": {},
+     "flags": {}
+    }
+   ],
+   "fields": [
+    "cashAndCashEquivalents",
+    "cashAndShortTermInvestments",
+    "netReceivables",
+    "inventory",
+    "totalCurrentAssets",
+    "totalAssets",
+    "accountPayables",
+    "shortTermDebt",
+    "longTermDebt",
+    "totalDebt",
+    "totalLiabilities",
+    "totalEquity"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:45:47.675Z",
+  "asOf": "2026-09-30"
+ }
+}

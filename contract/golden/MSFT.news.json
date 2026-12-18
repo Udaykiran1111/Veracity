@@ -1,0 +1,148 @@
+{
+ "path": "/api/stocks/MSFT/news",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "symbol": "MSFT",
+   "items": [
+    {
+     "title": "C3.ai vs. UiPath: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+     "url": "https://finance.yahoo.com/technology/ai/articles/c3-ai-vs-uipath-artificial-002943348.html",
+     "publisher": "Motley Fool",
+     "publishedAt": "2026-12-12T00:29:43.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "A Nvidia-backed firm's stalled $1.65B deal to save a data center site",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-backed-firms-stalled-1-000000753.html",
+     "publisher": "TheStreet",
+     "publishedAt": "2026-12-12T00:00:00.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Nvidia Got Cut in Half. The S 500 Barely Flinched",
+     "url": "https://finance.yahoo.com/news/nvidia-got-cut-half-500-231501550.html",
+     "publisher": "etf.com",
+     "publishedAt": "2026-12-11T23:15:01.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Microsoft (MSFT) Azure Was Named An EU Gatekeeper Under The DMA",
+     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-azure-named-eu-230840360.html",
+     "publisher": "Simply Wall St.",
+     "publishedAt": "2026-12-11T23:08:40.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bill-gates-just-said-ai-224200946.html",
+     "publisher": "Coinage Coop",
+     "publishedAt": "2026-12-11T22:42:00.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Arista Networks Offers Growth at a Reasonable Price",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-offers-growth-reasonable-223501958.html",
+     "publisher": "Motley Fool",
+     "publishedAt": "2026-12-11T22:35:01.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
+     "url": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html",
+     "publisher": "Yahoo Finance",
+     "publishedAt": "2026-12-11T20:39:25.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Up 100% YTD: The CrowdStrike Stock Rally Continues as Billionaire Bill Gates Warnings of Cyberattacks ‘Every Week’ by 2027",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/100-ytd-crowdstrike-stock-rally-202612559.html",
+     "publisher": "Barchart",
+     "publishedAt": "2026-12-11T20:26:12.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Why Estée Lauder is building a unified data hub",
+     "url": "https://finance.yahoo.com/technology/ai/articles/why-est-e-lauder-building-202029041.html",
+     "publisher": "CIO Dive",
+     "publishedAt": "2026-12-11T20:20:29.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "ServiceNow vs. Okta: Which Enterprise Software Stock Is a Better Buy for 2027?",
+     "url": "https://finance.yahoo.com/technology/articles/servicenow-vs-okta-enterprise-software-202000951.html",
+     "publisher": "Motley Fool",
+     "publishedAt": "2026-12-11T20:20:00.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Microsoft (MSFT) Has Pulled Back from Its High, and I Think It’s a Buying Opportunity",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-pulled-back-high-201730425.html",
+     "publisher": "TipRanks",
+     "publishedAt": "2026-12-11T20:17:30.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Cloudflare’s Upgrade Signals More Room to Run for Cybersecurity Stocks",
+     "url": "https://finance.yahoo.com/m/565ee57d-7373-31ad-9322-9df0c8dabfb2/cloudflare%E2%80%99s-upgrade-signals.html",
+     "publisher": "Barrons.com",
+     "publishedAt": "2026-12-11T20:08:00.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-sells-four-factor-193320959.html",
+     "publisher": "24/7 Wall St.",
+     "publishedAt": "2026-12-11T19:33:20.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Bill Gates warns Bitcoin's security is at risk",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bill-gates-warns-bitcoins-security-193241830.html",
+     "publisher": "TheStreet",
+     "publishedAt": "2026-12-11T19:32:41.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Is Oracle Stock Poised for a Rebound as Q2 Earnings Approach?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-poised-rebound-q2-192300442.html",
+     "publisher": "Zacks",
+     "publishedAt": "2026-12-11T19:23:00.000Z",
+     "source": "yahoo",
+     "snippet": null
+    }
+   ],
+   "sources": [
+    {
+     "source": "yahoo",
+     "ok": true,
+     "count": 15,
+     "ms": 575
+    }
+   ],
+   "aliases": [
+    "Microsoft",
+    "MSFT"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:45:46.332Z",
+  "asOf": "2026-12-12T00:29:43.000Z"
+ }
+}

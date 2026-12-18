@@ -1,0 +1,197 @@
+{
+ "path": "/api/stocks/RELIANCE.NS/statements?type=income&period=annual",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "kind": "income",
+   "period": "annual",
+   "currency": "INR",
+   "priceCurrency": "INR",
+   "rows": [
+    {
+     "periodEnd": "2026-03-31",
+     "fiscalYear": "2026",
+     "values": {
+      "revenue": 10572190000000,
+      "costOfRevenue": 7868240000000,
+      "grossProfit": 2703950000000,
+      "researchAndDevelopmentExpenses": null,
+      "sellingGeneralAndAdministrativeExpenses": 382980000000,
+      "operatingIncome": 1213770000000,
+      "ebitda": 2020760000000,
+      "interestExpense": 240560000000,
+      "netIncome": 807750000000,
+      "eps": 59.689756768511636
+     },
+     "meta": {
+      "ebitda": {
+       "source": "yahoo.normalizedEBITDA",
+       "note": "normalized: adjusted for unusual items"
+      },
+      "eps": {
+       "source": "derived",
+       "derived": true,
+       "approximate": true,
+       "currency": "INR",
+       "formula": "netIncomeCommonStockholders / ordinarySharesNumber (period end)",
+       "inputs": {
+        "netIncomeCommonStockholders": 807750000000,
+        "ordinarySharesNumber": 13532472634
+       },
+       "note": "approximation: period-end shares, not weighted average"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    },
+    {
+     "periodEnd": "2025-03-31",
+     "fiscalYear": "2025",
+     "values": {
+      "revenue": 9646930000000,
+      "costOfRevenue": 7226870000000,
+      "grossProfit": 2420060000000,
+      "researchAndDevelopmentExpenses": null,
+      "sellingGeneralAndAdministrativeExpenses": 380260000000,
+      "operatingIncome": 1124620000000,
+      "ebitda": 1798710000000,
+      "interestExpense": 221210000000,
+      "netIncome": 696480000000,
+      "eps": 51.465795756472644
+     },
+     "meta": {
+      "ebitda": {
+       "source": "yahoo.normalizedEBITDA",
+       "note": "normalized: adjusted for unusual items"
+      },
+      "eps": {
+       "source": "derived",
+       "derived": true,
+       "approximate": true,
+       "currency": "INR",
+       "formula": "netIncomeCommonStockholders / ordinarySharesNumber (period end)",
+       "inputs": {
+        "netIncomeCommonStockholders": 696480000000,
+        "ordinarySharesNumber": 13532871488
+       },
+       "note": "approximation: period-end shares, not weighted average"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    },
+    {
+     "periodEnd": "2024-03-31",
+     "fiscalYear": "2024",
+     "values": {
+      "revenue": 9010640000000,
+      "costOfRevenue": 6745990000000,
+      "grossProfit": 2264650000000,
+      "researchAndDevelopmentExpenses": null,
+      "sellingGeneralAndAdministrativeExpenses": 371420000000,
+      "operatingIncome": 1116660000000,
+      "ebitda": 1752880000000,
+      "interestExpense": 217720000000,
+      "netIncome": 696210000000,
+      "eps": 51.45150278588016
+     },
+     "meta": {
+      "ebitda": {
+       "source": "yahoo.normalizedEBITDA",
+       "note": "normalized: adjusted for unusual items"
+      },
+      "eps": {
+       "source": "derived",
+       "derived": true,
+       "approximate": true,
+       "currency": "INR",
+       "formula": "netIncomeCommonStockholders / ordinarySharesNumber (period end)",
+       "inputs": {
+        "netIncomeCommonStockholders": 696210000000,
+        "ordinarySharesNumber": 13531383192
+       },
+       "note": "approximation: period-end shares, not weighted average"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    },
+    {
+     "periodEnd": "2023-03-31",
+     "fiscalYear": "2023",
+     "values": {
+      "revenue": 8778350000000,
+      "costOfRevenue": 6718980000000,
+      "grossProfit": 2059370000000,
+      "researchAndDevelopmentExpenses": null,
+      "sellingGeneralAndAdministrativeExpenses": 316730000000,
+      "operatingIncome": 1020150000000,
+      "ebitda": 1547650000000,
+      "interestExpense": 189580000000,
+      "netIncome": 667020000000,
+      "eps": null
+     },
+     "meta": {
+      "ebitda": {
+       "source": "yahoo.normalizedEBITDA",
+       "note": "normalized: adjusted for unusual items"
+      },
+      "eps": {
+       "unavailable": "Discontinued operations in this year: EPS cannot be derived reliably"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": true
+     }
+    },
+    {
+     "periodEnd": "2022-03-31",
+     "fiscalYear": "2022",
+     "values": {
+      "revenue": null,
+      "costOfRevenue": null,
+      "grossProfit": null,
+      "researchAndDevelopmentExpenses": null,
+      "sellingGeneralAndAdministrativeExpenses": null,
+      "operatingIncome": null,
+      "ebitda": null,
+      "interestExpense": null,
+      "netIncome": null,
+      "eps": null
+     },
+     "meta": {
+      "ebitda": {
+       "unavailable": "Yahoo provides no EBITDA and the inputs for deriving it are missing"
+      },
+      "eps": {
+       "unavailable": "Discontinued operations in this year: EPS cannot be derived reliably"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": true
+     }
+    }
+   ],
+   "fields": [
+    "revenue",
+    "costOfRevenue",
+    "grossProfit",
+    "researchAndDevelopmentExpenses",
+    "sellingGeneralAndAdministrativeExpenses",
+    "operatingIncome",
+    "ebitda",
+    "interestExpense",
+    "netIncome",
+    "eps"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T03:28:35.244Z",
+  "asOf": "2026-03-31"
+ }
+}

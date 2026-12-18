@@ -1,0 +1,97 @@
+{
+ "path": "/api/stocks/JPM/statements?type=cashflow&period=quarterly",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "kind": "cashflow",
+   "period": "quarterly",
+   "currency": "USD",
+   "priceCurrency": "USD",
+   "rows": [
+    {
+     "periodEnd": "2026-09-30",
+     "fiscalYear": "2026",
+     "values": {
+      "operatingCashFlow": 33161000000,
+      "capitalExpenditure": null,
+      "freeCashFlow": 33161000000,
+      "dividendsPaid": 4322000000,
+      "commonStockRepurchased": 1109000000,
+      "repaymentOfDebt": 25271000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "fiscalYear": "2026",
+     "values": {
+      "operatingCashFlow": -25283000000,
+      "capitalExpenditure": null,
+      "freeCashFlow": -25283000000,
+      "dividendsPaid": 4342000000,
+      "commonStockRepurchased": 6788000000,
+      "repaymentOfDebt": 28015000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "fiscalYear": "2026",
+     "values": {
+      "operatingCashFlow": -211761000000,
+      "capitalExpenditure": null,
+      "freeCashFlow": -211761000000,
+      "dividendsPaid": 4374000000,
+      "commonStockRepurchased": 8325000000,
+      "repaymentOfDebt": 31938000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "fiscalYear": "2025",
+     "values": {
+      "operatingCashFlow": 119724000000,
+      "capitalExpenditure": null,
+      "freeCashFlow": 119724000000,
+      "dividendsPaid": 4417000000,
+      "commonStockRepurchased": 8264000000,
+      "repaymentOfDebt": 29488000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-09-30",
+     "fiscalYear": "2025",
+     "values": {
+      "operatingCashFlow": -45214000000,
+      "capitalExpenditure": null,
+      "freeCashFlow": -45214000000,
+      "dividendsPaid": 4180000000,
+      "commonStockRepurchased": 8293000000,
+      "repaymentOfDebt": 27791000000
+     },
+     "meta": {},
+     "flags": {}
+    }
+   ],
+   "fields": [
+    "operatingCashFlow",
+    "capitalExpenditure",
+    "freeCashFlow",
+    "dividendsPaid",
+    "commonStockRepurchased",
+    "repaymentOfDebt"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:45:54.092Z",
+  "asOf": "2026-09-30"
+ }
+}

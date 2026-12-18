@@ -1,0 +1,150 @@
+{
+ "path": "/api/stocks/JPM/news",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "symbol": "JPM",
+   "items": [
+    {
+     "title": "Correcties en aanvullingen",
+     "url": "https://finance.yahoo.com/m/526aecb2-0c16-3f97-b3dc-e00a1d9c8114/correcties-en-aanvullingen.html",
+     "publisher": "The Wall Street Journal",
+     "publishedAt": "2026-12-12T02:53:00.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "17% Upside for AppLovin? JPMorgan Thinks So, and Here’s How",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/17-upside-applovin-jpmorgan-thinks-003530630.html",
+     "publisher": "TIKR",
+     "publishedAt": "2026-12-12T00:35:30.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Caterpillar Has Lost Half Its Value Since June. JPMorgan Cut Its Target, but Still Sees $880",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-lost-half-value-since-205326477.html",
+     "publisher": "TIKR",
+     "publishedAt": "2026-12-11T20:53:26.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "JPMorgan Just Cut Its Oklo Target From $83 to $34. Time to Buy?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-just-cut-oklo-target-204702490.html",
+     "publisher": "TIKR",
+     "publishedAt": "2026-12-11T20:47:02.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Broad market vs. sector ETF trade-offs: diversification, cost, and timing risk",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/broad-market-vs-sector-etf-204542464.html",
+     "publisher": "Investing.com",
+     "publishedAt": "2026-12-11T20:45:42.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Roblox Shares Rise After Piper Sandler, JPMorgan Upgrades",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/roblox-shares-rise-piper-sandler-203525472.html",
+     "publisher": "MT Newswires",
+     "publishedAt": "2026-12-11T20:35:25.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Meta Soars 5% on JPMorgan’s Top 2027 Pick: Analyst Expects 2027 to Mark “Peak Burn”",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-soars-5-jpmorgan-top-194624497.html",
+     "publisher": "TIKR",
+     "publishedAt": "2026-12-11T19:46:24.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Arcos Dorados Holdings (ARCO) Stock Fair Value Moves Lower After Mixed Analyst Target Changes",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/arcos-dorados-holdings-arco-stock-191209699.html",
+     "publisher": "Simply Wall St.",
+     "publishedAt": "2026-12-11T19:12:09.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "JPMorgan Chase (JPM) Loses Daniel Pinto As Jamie Dimon Successor Search Continues",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-loses-daniel-182415492.html",
+     "publisher": "Simply Wall St.",
+     "publishedAt": "2026-12-11T18:24:15.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Preferred Stock ETFs Pay More Than Most Dividend Stocks. What $300,000 in Them Pays a Month, and Why the Price Rarely Grows",
+     "url": "https://finance.yahoo.com/markets/options/articles/preferred-stock-etfs-pay-more-182148162.html",
+     "publisher": "24/7 Wall St.",
+     "publishedAt": "2026-12-11T18:21:48.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Mandarin Oriental Grand Cayman Lands $335M JPMorgan Loan",
+     "url": "https://finance.yahoo.com/real-estate/articles/mandarin-oriental-grand-cayman-lands-174408088.html",
+     "publisher": "CRE Daily",
+     "publishedAt": "2026-12-11T17:44:08.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "From Betting Apps to Bankruptcy Court, JPMorgan Finds the True Cost of Gambling",
+     "url": "https://finance.yahoo.com/economy/articles/betting-apps-bankruptcy-court-jpmorgan-174252064.html",
+     "publisher": "Benzinga Prediction Markets",
+     "publishedAt": "2026-12-11T17:42:52.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Meta Stock Jumps As JPMorgan Names It Among Top Internet Picks For 2027, Muse Tops EU App Store Charts",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-jumps-jpmorgan-names-173050467.html",
+     "publisher": "Stocktwits",
+     "publishedAt": "2026-12-11T17:30:50.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "JPMorgan Turns Bullish on 3 Popular Tech Stocks for 2027",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-turns-bullish-3-popular-164809785.html",
+     "publisher": "GuruFocus.com",
+     "publishedAt": "2026-12-11T16:48:09.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Jamie Dimon Likens AI Labs’ Cyber Tools to “a Fire Extinguisher From the Arsonists.” Good News for Palo Alto",
+     "url": "https://finance.yahoo.com/technology/ai/articles/jamie-dimon-likens-ai-labs-155305927.html",
+     "publisher": "TIKR",
+     "publishedAt": "2026-12-11T15:53:05.000Z",
+     "source": "yahoo",
+     "snippet": null
+    }
+   ],
+   "sources": [
+    {
+     "source": "yahoo",
+     "ok": true,
+     "count": 15,
+     "ms": 456
+    }
+   ],
+   "aliases": [
+    "JPMorgan Chase &",
+    "JPMorgan Chase",
+    "JPMorgan",
+    "JPM"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:45:52.609Z",
+  "asOf": "2026-12-12T02:53:00.000Z"
+ }
+}

@@ -1,0 +1,52 @@
+{"ts": "2026-12-12T06:03:26.784Z", "level": "warn", "event": "universe.list_fallback", "message": "nifty50.csv: file not found; using the bundled best-effort nifty50 list", "file": "nifty50.csv"}
+{"ts": "2026-12-12T06:03:26.785Z", "level": "warn", "event": "universe.list_fallback", "message": "niftynext50.csv: file not found; using the bundled best-effort niftynext50 list", "file": "niftynext50.csv"}
+{"ts": "2026-12-12T06:03:26.786Z", "level": "warn", "event": "universe.list_fallback", "message": "sp500.csv: file not found; using the bundled best-effort sp500 list", "file": "sp500.csv"}
+{"ts": "2026-12-12T06:03:26.787Z", "level": "warn", "event": "llm.debug_fail_enabled", "mode": "all"}
+INFO:     127.0.0.1:56144 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56246 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56252 - "GET /healthz HTTP/1.1" 200 OK
+{"ts": "2026-12-12T06:03:45.509Z", "level": "info", "event": "yahoo.call", "label": "quote", "ms": 2577.385009765625, "attempt": 1, "ok": true}
+INFO:     127.0.0.1:56248 - "GET /api/market/indices?region=india HTTP/1.1" 200 OK
+{"ts": "2026-12-12T06:03:45.517Z", "level": "info", "event": "yahoo.call", "label": "quote", "ms": 2584.024658203125, "attempt": 1, "ok": true}
+{"ts": "2026-12-12T06:03:45.519Z", "level": "info", "event": "yahoo.call", "label": "quote", "ms": 2349.07958984375, "attempt": 1, "ok": true}
+INFO:     127.0.0.1:56250 - "GET /api/market/indices?region=global HTTP/1.1" 200 OK
+{"ts": "2026-12-12T06:03:45.525Z", "level": "info", "event": "yahoo.call", "label": "quoteSummary", "ms": 2354.732666015625, "attempt": 1, "ok": true}
+INFO:     127.0.0.1:56252 - "GET /api/stocks/AAPL/stats HTTP/1.1" 200 OK
+{"ts": "2026-12-12T06:03:45.552Z", "level": "info", "event": "yahoo.call", "label": "quote", "ms": 2626.8828125, "attempt": 1, "ok": true}
+INFO:     127.0.0.1:56246 - "GET /api/market/indices?region=us HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56250 - "GET /api/quotes/stream?symbols=AAPL HTTP/1.1" 200 OK
+{"ts": "2026-12-12T06:03:45.911Z", "level": "info", "event": "yahoo.call", "label": "quoteSummary", "ms": 237.437255859375, "attempt": 1, "ok": true}
+{"ts": "2026-12-12T06:03:45.917Z", "level": "info", "event": "yahoo.call", "label": "quoteSummary", "ms": 240.860595703125, "attempt": 1, "ok": true}
+INFO:     127.0.0.1:56252 - "GET /api/stocks/AAPL/about HTTP/1.1" 200 OK
+{"ts": "2026-12-12T06:03:45.930Z", "level": "info", "event": "yahoo.call", "label": "chart", "ms": 256.2001953125, "attempt": 1, "ok": true}
+INFO:     127.0.0.1:56246 - "GET /api/stocks/AAPL/chart?range=1D HTTP/1.1" 200 OK
+{"ts": "2026-12-12T06:03:46.171Z", "level": "info", "event": "yahoo.call", "label": "quote", "ms": 353.261962890625, "attempt": 1, "ok": true}
+{"ts": "2026-12-12T06:03:46.172Z", "level": "info", "event": "quotehub.batch", "symbols": 1, "returned": 1, "ms": 354.20361328125}
+INFO:     127.0.0.1:56246 - "GET /api/research/stream/AAPL HTTP/1.1" 200 OK
+{"ts": "2026-12-12T06:03:47.531Z", "level": "info", "event": "yahoo.call", "label": "fundamentalsTimeSeries", "ms": 197.713134765625, "attempt": 1, "ok": true}
+{"ts": "2026-12-12T06:03:47.575Z", "level": "info", "event": "yahoo.call", "label": "fundamentalsTimeSeries", "ms": 241.27099609375, "attempt": 1, "ok": true}
+{"ts": "2026-12-12T06:03:47.600Z", "level": "info", "event": "yahoo.call", "label": "quoteSummary", "ms": 266.075439453125, "attempt": 1, "ok": true}
+{"ts": "2026-12-12T06:03:47.604Z", "level": "info", "event": "yahoo.call", "label": "quoteSummary", "ms": 276.6728515625, "attempt": 1, "ok": true}
+{"ts": "2026-12-12T06:03:47.676Z", "level": "info", "event": "yahoo.call", "label": "fundamentalsTimeSeries", "ms": 342.36865234375, "attempt": 1, "ok": true}
+{"ts": "2026-12-12T06:03:47.694Z", "level": "info", "event": "yahoo.call", "label": "quoteSummary", "ms": 360.19287109375, "attempt": 1, "ok": true}
+{"ts": "2026-12-12T06:03:47.710Z", "level": "info", "event": "yahoo.call", "label": "fundamentalsTimeSeries", "ms": 376.365966796875, "attempt": 1, "ok": true}
+{"ts": "2026-12-12T06:03:47.741Z", "level": "info", "event": "yahoo.call", "label": "quoteSummary", "ms": 407.76220703125, "attempt": 1, "ok": true}
+{"ts": "2026-12-12T06:03:47.759Z", "level": "info", "event": "yahoo.call", "label": "chart", "ms": 425.30615234375, "attempt": 1, "ok": true}
+{"ts": "2026-12-12T06:03:47.822Z", "level": "info", "event": "yahoo.call", "label": "quote", "ms": 483.151123046875, "attempt": 1, "ok": true}
+{"ts": "2026-12-12T06:03:47.850Z", "level": "info", "event": "yahoo.call", "label": "quoteSummary", "ms": 515.8359375, "attempt": 1, "ok": true}
+{"ts": "2026-12-12T06:03:47.894Z", "level": "info", "event": "yahoo.call", "label": "fundamentalsTimeSeries", "ms": 560.75, "attempt": 1, "ok": true}
+{"ts": "2026-12-12T06:03:48.183Z", "level": "info", "event": "yahoo.call", "label": "search", "ms": 332.603759765625, "attempt": 1, "ok": true}
+{"ts": "2026-12-12T06:03:48.194Z", "level": "warn", "event": "llm.attempt", "tier": "gemini", "model": "gemini-2.5-flash", "attempt": 1, "outcome": "retryable", "httpStatus": 503, "code": null, "ms": 0.083740234375}
+{"ts": "2026-12-12T06:03:48.788Z", "level": "warn", "event": "llm.attempt", "tier": "gemini", "model": "gemini-2.5-flash", "attempt": 2, "outcome": "retryable", "httpStatus": 503, "code": null, "ms": 0.078857421875}
+{"ts": "2026-12-12T06:03:49.971Z", "level": "warn", "event": "llm.attempt", "tier": "gemini", "model": "gemini-2.5-flash", "attempt": 3, "outcome": "retryable", "httpStatus": 503, "code": null, "ms": 0.13671875}
+{"ts": "2026-12-12T06:03:49.973Z", "level": "warn", "event": "llm.tier_exhausted", "tier": "gemini", "model": "gemini-2.5-flash"}
+{"ts": "2026-12-12T06:03:49.974Z", "level": "warn", "event": "llm.attempt", "tier": "gemini", "model": "gemini-3.5-flash-lite", "attempt": 1, "outcome": "retryable", "httpStatus": 503, "code": null, "ms": 0.11572265625}
+{"ts": "2026-12-12T06:03:50.437Z", "level": "warn", "event": "llm.attempt", "tier": "gemini", "model": "gemini-3.5-flash-lite", "attempt": 2, "outcome": "retryable", "httpStatus": 503, "code": null, "ms": 0.052734375}
+{"ts": "2026-12-12T06:03:51.106Z", "level": "warn", "event": "llm.attempt", "tier": "gemini", "model": "gemini-3.5-flash-lite", "attempt": 3, "outcome": "retryable", "httpStatus": 503, "code": null, "ms": 0.10400390625}
+{"ts": "2026-12-12T06:03:51.107Z", "level": "warn", "event": "llm.tier_exhausted", "tier": "gemini", "model": "gemini-3.5-flash-lite"}
+{"ts": "2026-12-12T06:03:51.108Z", "level": "warn", "event": "llm.attempt", "tier": "groq", "model": "openai/gpt-oss-120b", "attempt": 1, "outcome": "retryable", "httpStatus": 503, "code": null, "ms": 0.085205078125}
+{"ts": "2026-12-12T06:03:51.446Z", "level": "warn", "event": "llm.attempt", "tier": "groq", "model": "openai/gpt-oss-120b", "attempt": 2, "outcome": "retryable", "httpStatus": 503, "code": null, "ms": 0.062255859375}
+{"ts": "2026-12-12T06:03:52.614Z", "level": "warn", "event": "llm.attempt", "tier": "groq", "model": "openai/gpt-oss-120b", "attempt": 3, "outcome": "retryable", "httpStatus": 503, "code": null, "ms": 0.0546875}
+{"ts": "2026-12-12T06:03:52.615Z", "level": "warn", "event": "llm.tier_exhausted", "tier": "groq", "model": "openai/gpt-oss-120b"}
+{"ts": "2026-12-12T06:03:52.615Z", "level": "error", "event": "llm.all_tiers_failed", "tiers": "gemini:gemini-2.5-flash,gemini:gemini-3.5-flash-lite,groq:openai/gpt-oss-120b"}
+{"ts": "2026-12-12T06:03:52.616Z", "level": "info", "event": "research.done", "symbol": "AAPL", "ms": 5289, "verdict": "BUY", "narrative": "unavailable"}

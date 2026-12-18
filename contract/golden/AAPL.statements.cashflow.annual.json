@@ -1,0 +1,97 @@
+{
+ "path": "/api/stocks/AAPL/statements?type=cashflow&period=annual",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "kind": "cashflow",
+   "period": "annual",
+   "currency": "USD",
+   "priceCurrency": "USD",
+   "rows": [
+    {
+     "periodEnd": "2026-09-30",
+     "fiscalYear": "2026",
+     "values": {
+      "operatingCashFlow": 145097000000,
+      "capitalExpenditure": 9041000000,
+      "freeCashFlow": 136056000000,
+      "dividendsPaid": 15721000000,
+      "commonStockRepurchased": 86390000000,
+      "repaymentOfDebt": 12396000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-09-30",
+     "fiscalYear": "2025",
+     "values": {
+      "operatingCashFlow": 111482000000,
+      "capitalExpenditure": 12715000000,
+      "freeCashFlow": 98767000000,
+      "dividendsPaid": 15421000000,
+      "commonStockRepurchased": 90711000000,
+      "repaymentOfDebt": 10932000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2024-09-30",
+     "fiscalYear": "2024",
+     "values": {
+      "operatingCashFlow": 118254000000,
+      "capitalExpenditure": 9447000000,
+      "freeCashFlow": 108807000000,
+      "dividendsPaid": 15234000000,
+      "commonStockRepurchased": 94949000000,
+      "repaymentOfDebt": 9958000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2023-09-30",
+     "fiscalYear": "2023",
+     "values": {
+      "operatingCashFlow": 110543000000,
+      "capitalExpenditure": 10959000000,
+      "freeCashFlow": 99584000000,
+      "dividendsPaid": 15025000000,
+      "commonStockRepurchased": 77550000000,
+      "repaymentOfDebt": 11151000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2022-09-30",
+     "fiscalYear": "2022",
+     "values": {
+      "operatingCashFlow": null,
+      "capitalExpenditure": null,
+      "freeCashFlow": null,
+      "dividendsPaid": null,
+      "commonStockRepurchased": null,
+      "repaymentOfDebt": null
+     },
+     "meta": {},
+     "flags": {}
+    }
+   ],
+   "fields": [
+    "operatingCashFlow",
+    "capitalExpenditure",
+    "freeCashFlow",
+    "dividendsPaid",
+    "commonStockRepurchased",
+    "repaymentOfDebt"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T02:57:03.945Z",
+  "asOf": "2026-09-30"
+ }
+}

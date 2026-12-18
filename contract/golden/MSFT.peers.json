@@ -1,0 +1,85 @@
+{
+ "path": "/api/stocks/MSFT/peers",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "symbol": "MSFT",
+   "target": {
+    "symbol": "MSFT",
+    "sector": "Technology",
+    "industry": "Software - Infrastructure",
+    "marketCap": 3273837772800
+   },
+   "matchLevel": "industry",
+   "basis": "universe",
+   "universeReviewed": "2026-12-11",
+   "peers": [
+    {
+     "symbol": "PLTR",
+     "name": "Palantir Technologies Inc.",
+     "sector": "Technology",
+     "industry": "Software - Infrastructure",
+     "marketCap": 432998776832,
+     "currency": "USD",
+     "exchange": "NasdaqGS",
+     "price": 179.83,
+     "changePercent": -0.5749949,
+     "pe": 124.02068
+    },
+    {
+     "symbol": "PANW",
+     "name": "Palo Alto Networks, Inc.",
+     "sector": "Technology",
+     "industry": "Software - Infrastructure",
+     "marketCap": 362093838336,
+     "currency": "USD",
+     "exchange": "NasdaqGS",
+     "price": 439.82,
+     "changePercent": 0.1594125,
+     "pe": 771.6141
+    },
+    {
+     "symbol": "ORCL",
+     "name": "Oracle Corporation",
+     "sector": "Technology",
+     "industry": "Software - Infrastructure",
+     "marketCap": 301758513152,
+     "currency": "USD",
+     "exchange": "NYSE",
+     "price": 97.18,
+     "changePercent": 0.43406174,
+     "pe": 15.231975
+    },
+    {
+     "symbol": "CRWD",
+     "name": "CrowdStrike Holdings, Inc.",
+     "sector": "Technology",
+     "industry": "Software - Infrastructure",
+     "marketCap": 237562806272,
+     "currency": "USD",
+     "exchange": "NasdaqGS",
+     "price": 231.4,
+     "changePercent": -1.3514147,
+     "pe": 1928.3334
+    },
+    {
+     "symbol": "FTNT",
+     "name": "Fortinet, Inc.",
+     "sector": "Technology",
+     "industry": "Software - Infrastructure",
+     "marketCap": 128801964032,
+     "currency": "USD",
+     "exchange": "NasdaqGS",
+     "price": 173.11,
+     "changePercent": 1.0035598,
+     "pe": 60.954227
+    }
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:45:46.450Z",
+  "asOf": null
+ }
+}

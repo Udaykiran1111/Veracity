@@ -1,0 +1,54 @@
+{"ts":"2026-12-11T20:25:59.798Z","level":"warn","event":"universe.list_fallback","message":"nifty50.csv: file not found; using the bundled best-effort nifty50 list","file":"nifty50.csv"}
+{"ts":"2026-12-11T20:25:59.800Z","level":"warn","event":"universe.list_fallback","message":"niftynext50.csv: file not found; using the bundled best-effort niftynext50 list","file":"niftynext50.csv"}
+{"ts":"2026-12-11T20:25:59.800Z","level":"warn","event":"universe.list_fallback","message":"sp500.csv: file not found; using the bundled best-effort sp500 list","file":"sp500.csv"}
+    LOG {"ts":"2026-12-11T20:26:04.568Z","level":"info","event":"llm.attempt","tier":"gemini","model":"gemini-2.5-flash","attempt":1,"outcome":"ok","ms":3242}
+
+====================================================================================================
+TMPV.NS  (83 evidence items: 74 ok, 3 unavailable, 6 n/m|n/a|n/c; isBank=false; 4688 ms)
+inputs: {"stats":"ok","about":"ok","fundamentals":"ok","income":"ok","balance":"ok","cashflow":"ok","chart":"ok","peers":"ok","news":"ok"}
+SECTIONS: profile=ok(5/5)  quote=ok(9/9)  valuation=partial(8/9)  profitability=partial(10/12)  growth=partial(1/5)  leverage=ok(5/5)  liquidity=ok(4/4)  cashflow=ok(6/6)  dividends=ok(3/3)  ownership=ok(3/3)  momentum=ok(7/7)  peers=ok(4/4)  news=ok(11/11)
+CAVEATS: Discontinued operations (e.g. a demerger) in the last two fiscal years: year-on-year figures are not like-for-like
+
+RULES (DRAFT)
+  ID  rule                                               value        signal  eff.w   evidence id
+  V1  P/E relative to industry peers                               -  not meaningful  0.080  valuation.pe_vs_peers
+  V2  P/E (absolute, wide band)                                    -  not meaningful  0.040  valuation.pe_ttm
+  V3  Free-cash-flow yield (TTM FCF / market cap)             -14.87            -1  0.080  valuation.fcf_yield
+  P0  Trailing earnings per share is positive                  -6.68            -1  0.057  valuation.eps_ttm
+  P1  Net profit margin (TTM)                                 -0.661            -1  0.057  profitability.net_margin
+  P2  Return on equity (TTM)                                  -1.879            -1  0.057  profitability.roe
+  P3  Operating margin change vs previous fiscal year              -  not comparable  0.029  profitability.operating_margin_change_pp
+  G1  Revenue growth, latest fiscal year vs previous               -  not comparable  0.060  growth.revenue_yoy
+  G2  Net income growth, latest fiscal year vs previous            -  not comparable  0.060  growth.net_income_yoy
+  G3  Revenue CAGR over 3 fiscal years                             -  not comparable  0.030  growth.revenue_cagr_3y
+  L1  Net debt / EBITDA                                        1.364             0  0.040  leverage.net_debt_to_ebitda
+  L2  Debt / equity                                            0.726             0  0.020  leverage.debt_to_equity
+  L3  Interest coverage (operating income / interest exp      -10.03            -1  0.040  leverage.interest_coverage
+  Q1  Current ratio                                            0.891             0  0.033  liquidity.current_ratio
+  Q2  Cash / total debt                                        0.588             0  0.017  liquidity.cash_to_debt
+  C1  Free-cash-flow margin                                    -6.97            -1  0.075  cashflow.fcf_margin
+  C2  Cash conversion (operating cash flow / net income)       0.158            -1  0.075  cashflow.cash_conversion
+  M1  Price vs 200-day average                                -20.58            -1  0.067  momentum.price_vs_sma200_pct
+  M2  Price return, last 12 months                            -25.57            -1  0.033  momentum.return_12m
+  N1  Headline tone                                            0.267            +1  0.050  news.tone
+CATEGORY SCORES: valuation=-1  profitability=-1  growth=n/a  leverage=-0.4  liquidity=0  cashflow=-1  momentum=-1  news=1
+
+DRAFT VERDICT: AVOID   score=-0.75   confidence=0.58 (Medium) = completeness 0.7 x agreement 0.83
+
+NARRATIVE: status=ok  answered by gemini:gemini-2.5-flash  generations=1  claims=8 rejected=0
+  1. TMPV.NS operates in the consumer cyclical sector as an auto manufacturer in India and employs 60,332 full-time staff.
+     evidence: profile.sector, profile.industry, profile.country, profile.employees
+  2. Due to discontinued operations in the last two fiscal years, year-on-year figures such as revenue growth and net income growth are not like-for-like and not comparable.
+     evidence: growth.revenue_yoy, growth.net_income_yoy
+  3. For FY2026, the company reported revenue of INR 3.33 lakh crore, net income of INR 82390 crore, and EBITDA of INR 24615 crore.
+     evidence: profitability.revenue_fy, profitability.net_income_fy, profitability.ebitda_fy
+  4. The trailing twelve-month EPS is INR -6.68, making the trailing P/E and P/E relative to peer median not meaningful.
+     evidence: valuation.eps_ttm, valuation.pe_ttm, valuation.pe_vs_peers
+  5. Total debt for FY2026 stood at INR 81395 crore alongside cash and short-term investments of INR 47828 crore, resulting in a net debt of INR 33567 crore.
+     evidence: leverage.total_debt, liquidity.cash, leverage.net_debt
+  6. For FY2026, operating cash flow was INR 13041 crore and capital expenditure was INR 36282 crore, leading to a free cash flow of INR -23241 crore.
+     evidence: cashflow.operating_cf_fy, cashflow.capex_fy, cashflow.fcf_fy
+  7. The stock price closed at INR 266.65, representing a 12-month price return of -25.57% and sitting 34.64% below its 52-week high.
+     evidence: quote.price, momentum.return_12m, momentum.pct_from_52w_high
+  8. A headline from NDTV Profit reported that Tata Motors PV, Axis Bank, and IndiGo led gains as the Sensex jumped 765 points.
+     evidence: news.headline_1

@@ -1,0 +1,56 @@
+{
+ "path": "/api/company/search?q=spy",
+ "status": 200,
+ "body": {
+  "success": true,
+  "results": [
+   {
+    "symbol": "SPY",
+    "name": "State Street SPDR S&P 500 ETF T",
+    "quoteType": "ETF",
+    "exchange": "NYSEArca",
+    "sector": null,
+    "industry": null,
+    "currency": "USD",
+    "price": 705.29,
+    "changePercent": 0.23307043,
+    "alsoListedOn": []
+   },
+   {
+    "symbol": "SPYM",
+    "name": "State Street SPDR Portfolio S&P",
+    "quoteType": "ETF",
+    "exchange": "NYSEArca",
+    "sector": null,
+    "industry": null,
+    "currency": "USD",
+    "price": 82.69,
+    "changePercent": 0.27423272,
+    "alsoListedOn": [
+     {
+      "symbol": "SPYD",
+      "exchange": "NYSEArca"
+     },
+     {
+      "symbol": "SPYG",
+      "exchange": "NYSEArca"
+     }
+    ]
+   },
+   {
+    "symbol": "SPYI",
+    "name": "NEOS S&P 500 High Income ETF",
+    "quoteType": "ETF",
+    "exchange": "Cboe US",
+    "sector": null,
+    "industry": null,
+    "currency": "USD",
+    "price": 49.19,
+    "changePercent": 0.3263305,
+    "alsoListedOn": []
+   }
+  ],
+  "hints": [],
+  "source": "Yahoo Finance"
+ }
+}

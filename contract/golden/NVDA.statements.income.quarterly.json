@@ -1,0 +1,177 @@
+{
+ "path": "/api/stocks/NVDA/statements?type=income&period=quarterly",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "kind": "income",
+   "period": "quarterly",
+   "currency": "USD",
+   "priceCurrency": "USD",
+   "rows": [
+    {
+     "periodEnd": "2026-07-31",
+     "fiscalYear": "2026",
+     "values": {
+      "revenue": 96221000000,
+      "costOfRevenue": 24079000000,
+      "grossProfit": 72142000000,
+      "researchAndDevelopmentExpenses": 7054000000,
+      "sellingGeneralAndAdministrativeExpenses": 1354000000,
+      "operatingIncome": 63734000000,
+      "ebitda": 65090000000,
+      "interestExpense": 227000000,
+      "netIncome": 59688000000,
+      "eps": 2.22
+     },
+     "meta": {
+      "ebitda": {
+       "source": "yahoo.normalizedEBITDA",
+       "note": "normalized: adjusted for unusual items"
+      },
+      "eps": {
+       "source": "yahoo.earningsHistory",
+       "reported": true,
+       "currency": "USD"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    },
+    {
+     "periodEnd": "2026-04-30",
+     "fiscalYear": "2026",
+     "values": {
+      "revenue": 81615000000,
+      "costOfRevenue": 20458000000,
+      "grossProfit": 61157000000,
+      "researchAndDevelopmentExpenses": 6321000000,
+      "sellingGeneralAndAdministrativeExpenses": 1300000000,
+      "operatingIncome": 53536000000,
+      "ebitda": 71002000000,
+      "interestExpense": 102000000,
+      "netIncome": 58321000000,
+      "eps": 1.87
+     },
+     "meta": {
+      "ebitda": {
+       "source": "yahoo.normalizedEBITDA",
+       "note": "normalized: adjusted for unusual items"
+      },
+      "eps": {
+       "source": "yahoo.earningsHistory",
+       "reported": true,
+       "currency": "USD"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    },
+    {
+     "periodEnd": "2026-01-31",
+     "fiscalYear": "2026",
+     "values": {
+      "revenue": 68127000000,
+      "costOfRevenue": 17034000000,
+      "grossProfit": 51093000000,
+      "researchAndDevelopmentExpenses": 5512000000,
+      "sellingGeneralAndAdministrativeExpenses": 1282000000,
+      "operatingIncome": 44299000000,
+      "ebitda": 51283000000,
+      "interestExpense": 73000000,
+      "netIncome": 42960000000,
+      "eps": 1.62
+     },
+     "meta": {
+      "ebitda": {
+       "source": "yahoo.normalizedEBITDA",
+       "note": "normalized: adjusted for unusual items"
+      },
+      "eps": {
+       "source": "yahoo.earningsHistory",
+       "reported": true,
+       "currency": "USD"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    },
+    {
+     "periodEnd": "2025-10-31",
+     "fiscalYear": "2025",
+     "values": {
+      "revenue": 57006000000,
+      "costOfRevenue": 15157000000,
+      "grossProfit": 41849000000,
+      "researchAndDevelopmentExpenses": 4705000000,
+      "sellingGeneralAndAdministrativeExpenses": 1134000000,
+      "operatingIncome": 36010000000,
+      "ebitda": 38748000000,
+      "interestExpense": 61000000,
+      "netIncome": 31910000000,
+      "eps": null
+     },
+     "meta": {
+      "ebitda": {
+       "source": "yahoo.normalizedEBITDA",
+       "note": "normalized: adjusted for unusual items"
+      },
+      "eps": {
+       "unavailable": "Reported EPS exists only for the last 4 quarters"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    },
+    {
+     "periodEnd": "2025-07-31",
+     "fiscalYear": "2025",
+     "values": {
+      "revenue": 46743000000,
+      "costOfRevenue": 12890000000,
+      "grossProfit": 33853000000,
+      "researchAndDevelopmentExpenses": 4291000000,
+      "sellingGeneralAndAdministrativeExpenses": 1122000000,
+      "operatingIncome": 28440000000,
+      "ebitda": 29690000000,
+      "interestExpense": 62000000,
+      "netIncome": 26422000000,
+      "eps": null
+     },
+     "meta": {
+      "ebitda": {
+       "source": "yahoo.normalizedEBITDA",
+       "note": "normalized: adjusted for unusual items"
+      },
+      "eps": {
+       "unavailable": "Reported EPS exists only for the last 4 quarters"
+      }
+     },
+     "flags": {
+      "discontinuedOperations": false
+     }
+    }
+   ],
+   "fields": [
+    "revenue",
+    "costOfRevenue",
+    "grossProfit",
+    "researchAndDevelopmentExpenses",
+    "sellingGeneralAndAdministrativeExpenses",
+    "operatingIncome",
+    "ebitda",
+    "interestExpense",
+    "netIncome",
+    "eps"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:45:50.263Z",
+  "asOf": "2026-07-31"
+ }
+}

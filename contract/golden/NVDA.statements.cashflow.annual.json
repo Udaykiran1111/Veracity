@@ -1,0 +1,97 @@
+{
+ "path": "/api/stocks/NVDA/statements?type=cashflow&period=annual",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "kind": "cashflow",
+   "period": "annual",
+   "currency": "USD",
+   "priceCurrency": "USD",
+   "rows": [
+    {
+     "periodEnd": "2026-01-31",
+     "fiscalYear": "2026",
+     "values": {
+      "operatingCashFlow": 102718000000,
+      "capitalExpenditure": 6042000000,
+      "freeCashFlow": 96676000000,
+      "dividendsPaid": 974000000,
+      "commonStockRepurchased": 40086000000,
+      "repaymentOfDebt": null
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-01-31",
+     "fiscalYear": "2025",
+     "values": {
+      "operatingCashFlow": 64089000000,
+      "capitalExpenditure": 3236000000,
+      "freeCashFlow": 60853000000,
+      "dividendsPaid": 834000000,
+      "commonStockRepurchased": 33706000000,
+      "repaymentOfDebt": 1250000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2024-01-31",
+     "fiscalYear": "2024",
+     "values": {
+      "operatingCashFlow": 28090000000,
+      "capitalExpenditure": 1069000000,
+      "freeCashFlow": 27021000000,
+      "dividendsPaid": 395000000,
+      "commonStockRepurchased": 9533000000,
+      "repaymentOfDebt": 1250000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2023-01-31",
+     "fiscalYear": "2023",
+     "values": {
+      "operatingCashFlow": 5641000000,
+      "capitalExpenditure": 1833000000,
+      "freeCashFlow": 3808000000,
+      "dividendsPaid": 398000000,
+      "commonStockRepurchased": 10039000000,
+      "repaymentOfDebt": null
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2022-01-31",
+     "fiscalYear": "2022",
+     "values": {
+      "operatingCashFlow": null,
+      "capitalExpenditure": null,
+      "freeCashFlow": null,
+      "dividendsPaid": null,
+      "commonStockRepurchased": null,
+      "repaymentOfDebt": null
+     },
+     "meta": {},
+     "flags": {}
+    }
+   ],
+   "fields": [
+    "operatingCashFlow",
+    "capitalExpenditure",
+    "freeCashFlow",
+    "dividendsPaid",
+    "commonStockRepurchased",
+    "repaymentOfDebt"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T03:27:55.186Z",
+  "asOf": "2026-01-31"
+ }
+}

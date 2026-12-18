@@ -1,0 +1,153 @@
+{
+ "path": "/api/stocks/NVDA/statements?type=balance&period=quarterly",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "kind": "balance",
+   "period": "quarterly",
+   "currency": "USD",
+   "priceCurrency": "USD",
+   "rows": [
+    {
+     "periodEnd": "2026-07-31",
+     "fiscalYear": "2026",
+     "values": {
+      "cashAndCashEquivalents": 22443000000,
+      "cashAndShortTermInvestments": 62469000000,
+      "netReceivables": 63059000000,
+      "inventory": 31575000000,
+      "totalCurrentAssets": 197412000000,
+      "totalAssets": 320272000000,
+      "accountPayables": 15059000000,
+      "shortTermDebt": 1000000000,
+      "longTermDebt": 32366000000,
+      "totalDebt": 38351000000,
+      "totalLiabilities": 91288000000,
+      "totalEquity": 228984000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2026-04-30",
+     "fiscalYear": "2026",
+     "values": {
+      "cashAndCashEquivalents": 13237000000,
+      "cashAndShortTermInvestments": 80572000000,
+      "netReceivables": 40710000000,
+      "inventory": 25797000000,
+      "totalCurrentAssets": 150995000000,
+      "totalAssets": 259474000000,
+      "accountPayables": 13097000000,
+      "shortTermDebt": 1000000000,
+      "longTermDebt": 7470000000,
+      "totalDebt": 12348000000,
+      "totalLiabilities": 64000000000,
+      "totalEquity": 195474000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2026-01-31",
+     "fiscalYear": "2026",
+     "values": {
+      "cashAndCashEquivalents": 10605000000,
+      "cashAndShortTermInvestments": 62556000000,
+      "netReceivables": 38466000000,
+      "inventory": 21403000000,
+      "totalCurrentAssets": 125605000000,
+      "totalAssets": 206803000000,
+      "accountPayables": 9812000000,
+      "shortTermDebt": 999000000,
+      "longTermDebt": 7469000000,
+      "totalDebt": 11040000000,
+      "totalLiabilities": 49510000000,
+      "totalEquity": 157293000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-10-31",
+     "fiscalYear": "2025",
+     "values": {
+      "cashAndCashEquivalents": 11486000000,
+      "cashAndShortTermInvestments": 60608000000,
+      "netReceivables": 33391000000,
+      "inventory": 19784000000,
+      "totalCurrentAssets": 116492000000,
+      "totalAssets": 161148000000,
+      "accountPayables": 8624000000,
+      "shortTermDebt": 999000000,
+      "longTermDebt": 7468000000,
+      "totalDebt": 10481000000,
+      "totalLiabilities": 42251000000,
+      "totalEquity": 118897000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-07-31",
+     "fiscalYear": "2025",
+     "values": {
+      "cashAndCashEquivalents": 11639000000,
+      "cashAndShortTermInvestments": 53991000000,
+      "netReceivables": 27808000000,
+      "inventory": 14962000000,
+      "totalCurrentAssets": 102219000000,
+      "totalAssets": 140740000000,
+      "accountPayables": 9064000000,
+      "shortTermDebt": null,
+      "longTermDebt": 8466000000,
+      "totalDebt": 10598000000,
+      "totalLiabilities": 40609000000,
+      "totalEquity": 100131000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-04-30",
+     "fiscalYear": "2025",
+     "values": {
+      "cashAndCashEquivalents": null,
+      "cashAndShortTermInvestments": null,
+      "netReceivables": null,
+      "inventory": null,
+      "totalCurrentAssets": null,
+      "totalAssets": null,
+      "accountPayables": null,
+      "shortTermDebt": null,
+      "longTermDebt": null,
+      "totalDebt": null,
+      "totalLiabilities": null,
+      "totalEquity": null
+     },
+     "meta": {},
+     "flags": {}
+    }
+   ],
+   "fields": [
+    "cashAndCashEquivalents",
+    "cashAndShortTermInvestments",
+    "netReceivables",
+    "inventory",
+    "totalCurrentAssets",
+    "totalAssets",
+    "accountPayables",
+    "shortTermDebt",
+    "longTermDebt",
+    "totalDebt",
+    "totalLiabilities",
+    "totalEquity"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:45:50.504Z",
+  "asOf": "2026-07-31"
+ }
+}

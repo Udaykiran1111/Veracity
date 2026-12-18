@@ -1,0 +1,97 @@
+{
+ "path": "/api/stocks/RELIANCE.NS/statements?type=cashflow&period=annual",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "kind": "cashflow",
+   "period": "annual",
+   "currency": "INR",
+   "priceCurrency": "INR",
+   "rows": [
+    {
+     "periodEnd": "2026-03-31",
+     "fiscalYear": "2026",
+     "values": {
+      "operatingCashFlow": 1921130000000,
+      "capitalExpenditure": 1229160000000,
+      "freeCashFlow": 691970000000,
+      "dividendsPaid": 74430000000,
+      "commonStockRepurchased": null,
+      "repaymentOfDebt": 308810000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-03-31",
+     "fiscalYear": "2025",
+     "values": {
+      "operatingCashFlow": 1787030000000,
+      "capitalExpenditure": 1399670000000,
+      "freeCashFlow": 387360000000,
+      "dividendsPaid": 67660000000,
+      "commonStockRepurchased": null,
+      "repaymentOfDebt": 317550000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2024-03-31",
+     "fiscalYear": "2024",
+     "values": {
+      "operatingCashFlow": 1587880000000,
+      "capitalExpenditure": 1528830000000,
+      "freeCashFlow": 59050000000,
+      "dividendsPaid": 60890000000,
+      "commonStockRepurchased": null,
+      "repaymentOfDebt": 350550000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2023-03-31",
+     "fiscalYear": "2023",
+     "values": {
+      "operatingCashFlow": 1150320000000,
+      "capitalExpenditure": 1409880000000,
+      "freeCashFlow": -259560000000,
+      "dividendsPaid": 50830000000,
+      "commonStockRepurchased": null,
+      "repaymentOfDebt": 290590000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2022-03-31",
+     "fiscalYear": "2022",
+     "values": {
+      "operatingCashFlow": null,
+      "capitalExpenditure": null,
+      "freeCashFlow": null,
+      "dividendsPaid": null,
+      "commonStockRepurchased": null,
+      "repaymentOfDebt": null
+     },
+     "meta": {},
+     "flags": {}
+    }
+   ],
+   "fields": [
+    "operatingCashFlow",
+    "capitalExpenditure",
+    "freeCashFlow",
+    "dividendsPaid",
+    "commonStockRepurchased",
+    "repaymentOfDebt"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T03:28:49.141Z",
+  "asOf": "2026-03-31"
+ }
+}

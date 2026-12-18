@@ -1,0 +1,72 @@
+{
+ "path": "/api/stocks/JPM/about",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "symbol": "JPM",
+   "name": "JPMorgan Chase & Co.",
+   "description": "JPMorgan Chase & Co. operates as a bank and financial holding company in the United States, rest of North America, Europe, the Middle East, Africa, the Asia Pacific, Latin America, and the Caribbean. It operates in three segments: Consumer & Community Banking, Commercial & Investment Bank, and Asset & Wealth Management. The company offers deposit, investment and lending products, and cash management; mortgage origination and servicing activities; residential mortgages and home equity loans; and credit cards, payment solutions, travel services, merchant offers, lifestyle benefits, auto loans, and leases to consumers and small businesses through bank branches, ATMs, and digital and telephone banking. It also provides investment banking, market-making, financing, custody, and securities products and services; corporate strategy and structure advisory, equity and debt market capital-raising, and loan origination and syndication services; cash and derivative instruments, risk management solutions, prime brokerage, clearing, and research; and fund services, liquidity and trading services, and data solutions products for large corporations, financial institutions, merchants, start-ups, small and midsized companies, local governments, municipalities, nonprofits, and commercial real estate clients. In addition, the company offers multi-asset investment management solutions in equities, fixed income, alternatives, and money market funds to institutional clients and retail investors; retirement products and services, estate planning, lending, deposits, and investment management products to high-net-worth clients; and financial transaction processing. JPMorgan Chase & Co. was founded in 1799 and is headquartered in New York, New York.",
+   "sector": "Financial Services",
+   "industry": "Banks - Diversified",
+   "website": "https://www.jpmorganchase.com",
+   "country": "United States",
+   "city": "New York",
+   "state": "NY",
+   "address": "270 Park Avenue, New York, NY, 10017, United States",
+   "phone": "212 270 6000",
+   "employees": 322964,
+   "ceo": "Mr. James  Dimon",
+   "officers": [
+    {
+     "name": "Mr. James  Dimon",
+     "title": "Chairman & CEO",
+     "age": 69
+    },
+    {
+     "name": "Mr. Douglas B. Petno",
+     "title": "CEO of the Commercial & Investment Bank and Co-President",
+     "age": 59
+    },
+    {
+     "name": "Mr. Troy Larry Rohrbaugh",
+     "title": "CEO of Consumer & Community Banking and Co-President",
+     "age": 55
+    },
+    {
+     "name": "Mr. Jeremy  Barnum",
+     "title": "Executive VP & CFO",
+     "age": 52
+    },
+    {
+     "name": "Ms. Mary Callahan Erdoes",
+     "title": "Chief Executive Officer of Asset & Wealth Management and Executive VP",
+     "age": 58
+    },
+    {
+     "name": "Mr. Daniel Eduardo Pinto",
+     "title": "Vice Chairman",
+     "age": 62
+    },
+    {
+     "name": "Mr. Todd Anthony Combs M.B.A.",
+     "title": "Head Strategic Investment Group of Security & Resiliency Initiative",
+     "age": 54
+    },
+    {
+     "name": "Ms. Jennifer A. Piepszak",
+     "title": "Chief Operating Officer",
+     "age": 54
+    }
+   ],
+   "exchange": "NYSE",
+   "currency": "USD",
+   "quoteType": "EQUITY",
+   "marketCap": 804384145408
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:45:52.046Z",
+  "asOf": null
+ }
+}

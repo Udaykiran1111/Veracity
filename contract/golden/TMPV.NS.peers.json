@@ -1,0 +1,85 @@
+{
+ "path": "/api/stocks/TMPV.NS/peers",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "symbol": "TMPV.NS",
+   "target": {
+    "symbol": "TMPV.NS",
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Manufacturers",
+    "marketCap": 982083895296
+   },
+   "matchLevel": "industry",
+   "basis": "universe",
+   "universeReviewed": "2026-12-11",
+   "peers": [
+    {
+     "symbol": "TVSMOTOR.NS",
+     "name": "TVS MOTOR COMPANY  LTD",
+     "sector": "Consumer Cyclical",
+     "industry": "Auto Manufacturers",
+     "marketCap": 2129013506048,
+     "currency": "INR",
+     "exchange": "NSE",
+     "price": 4480,
+     "changePercent": 3.7037036,
+     "pe": 55.617626
+    },
+    {
+     "symbol": "EICHERMOT.NS",
+     "name": "EICHER MOTORS LTD",
+     "sector": "Consumer Cyclical",
+     "industry": "Auto Manufacturers",
+     "marketCap": 2279019642880,
+     "currency": "INR",
+     "exchange": "NSE",
+     "price": 8301,
+     "changePercent": 0.5937954,
+     "pe": 38.174294
+    },
+    {
+     "symbol": "BAJAJ-AUTO.NS",
+     "name": "BAJAJ AUTO LIMITED",
+     "sector": "Consumer Cyclical",
+     "industry": "Auto Manufacturers",
+     "marketCap": 2869337260032,
+     "currency": "INR",
+     "exchange": "NSE",
+     "price": 10450,
+     "changePercent": 2.200489,
+     "pe": 22.290956
+    },
+    {
+     "symbol": "M&M.NS",
+     "name": "MAHINDRA & MAHINDRA LTD",
+     "sector": "Consumer Cyclical",
+     "industry": "Auto Manufacturers",
+     "marketCap": 4178652692480,
+     "currency": "INR",
+     "exchange": "NSE",
+     "price": 3480,
+     "changePercent": 2.1726365,
+     "pe": 20.156387
+    },
+    {
+     "symbol": "MARUTI.NS",
+     "name": "MARUTI SUZUKI INDIA LTD.",
+     "sector": "Consumer Cyclical",
+     "industry": "Auto Manufacturers",
+     "marketCap": 4323035316224,
+     "currency": "INR",
+     "exchange": "NSE",
+     "price": 13750,
+     "changePercent": 0.6662274,
+     "pe": 32.138935
+    }
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:46:03.570Z",
+  "asOf": null
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "path": "/api/stocks/ZZZZNOTREAL/peers",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": null,
+  "status": "unavailable",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:46:23.282Z",
+  "asOf": null,
+  "reason": "Symbol not found"
+ }
+}

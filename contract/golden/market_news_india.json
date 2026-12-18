@@ -1,0 +1,186 @@
+{
+ "path": "/api/market/news/feed?region=india",
+ "status": 200,
+ "body": {
+  "success": true,
+  "region": "india",
+  "status": "ok",
+  "sources": [
+   {
+    "source": "google-news",
+    "ok": true,
+    "count": 15,
+    "ms": 889
+   },
+   {
+    "source": "tavily",
+    "ok": true,
+    "count": 8,
+    "ms": 4777
+   }
+  ],
+  "news": [
+   {
+    "title": "Sensex, Nifty Gain for 2nd Week as Crude Crashes 5%",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWGxkSERCc0IyS1VoVWtQNFRpWGsxbHZNdGYtSHQ2Y0M3N2hqVUxnaXhYeDRjSnMyN041NnZ4UEFoa1pyOFZDZFFReU5HMkU1bkRpSVc0c3dqVVRiVl94dFItczRfYWQxc3NVRVkyUzRIcnVWcXY4QlhKU0dYVkh1OWx6Zm1TWDN0RHZuRGFXN2N2RTdhWGV6Z0FHUjBhMlRjZXdSRTRGVUF1WFFhVDlMcG5xd1lPWU1KUTBnMFRVRWZSendhSEIxV2RDMllNTjlNZDZrd0w3ZERjMmRDeW1hYw?oc=5",
+    "publisher": "HDFC Sky",
+    "publishedAt": "2026-12-12T03:00:56.000Z",
+    "source": "google-news",
+    "snippet": null
+   },
+   {
+    "title": "Indian Stock Market Weekly Round-up (December 7-11, 2026)",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNXNtU2NrdzMzRVV5NGozX0lPZjVTT2ZHbjMyMXJIdENuQ3hIYUUzRHdoSEZFR3UzQmlnR2xRN3NnUGVTekJsOWRaWVhnQ3JSVnBGMDV0N2lVQk9JQWllZXdzVHJlcGhsbTZtVzFsNWdraWhMUnpOSl9CUVdxVzlGcm4wdDUyNi1vZ0E?oc=5",
+    "publisher": "The Indian Awaaz",
+    "publishedAt": "2026-12-11T17:53:30.000Z",
+    "source": "google-news",
+    "snippet": null
+   },
+   {
+    "title": "Large-caps lead recovery as falling crude lifts sentiment; Nifty, Sensex end near day’s high",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVVYxSjdOQXp1emExTElQQlR3eHRXUE4wTFM1Y0lxM3N0dGc1X1dnazNXeVhDaGRmeGtVdWlHaWdrN0s0ZnpCcWNINzA4SkFEVmN1SXdMUXRTWC1aWHpKdTQtX3FOcWdnblZNNEdHdjFnUU1UUHRfQ3NGOWNkaXFILXRMSkVWU2lKWURlTG5pLVZ4SWlrTW56UWg0VGZtb2daY2hOUWFndkVRT1NqN3RUTHl2cXFlUzNRVllZckJhZ05wN3cyY0stMGJ1NjJHS0F6VHpPTkJQMW9tX19tOU5MbDhoWXZXSDRRYkHSAfABQVVfeXFMTU5vNnJmX3RBemNEc1ppdU5LZmlLbG9HNl9pRVFNQmZKZjlIb21oa3lEeC13VlN1Tkw5SUNJMU1taWIzWEVOdHk3Y3ByUG53Q1I3bTFCZTRTamJVX1pON2F4c0k1cUdUMXJGZjBfUEZ3dDk3VXVYdTdNRWxPMEhUNE9UeFlJLWs5QXhXamU5cmlzdEZyMUNjeVJGQUpMZGlEaEFPS0U3amhWZUR5dUV1UndFTjFLQkxBZ0plM0pHU1drVjdNMFhieHQzUGh4U216amc4NGdKNUJmY2w2dGRReFUyX3JaRlZlVUNvcFl5LUFQ?oc=5",
+    "publisher": "BusinessLine",
+    "publishedAt": "2026-12-11T15:34:24.000Z",
+    "source": "google-news",
+    "snippet": null
+   },
+   {
+    "title": "Sensex Live updates: Sensex up by 765.42 - Why sensex is rising today? | The Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/indices/bse-sensex",
+    "publisher": "economictimes.indiatimes.com",
+    "publishedAt": "2026-12-11T15:00:00.000Z",
+    "source": "tavily",
+    "snippet": "# BSE Sensex\nView all Indices\n\n84,605.19\n\n765.42 (0.91%)\n\nAs on 11 Dec, 2026 16:15 IST\n\nSensex is India's benchmark stock index which tracks 30 leading companies listed on the Bombay Stock Exchange (BSE), reflecting overall market sentiment and economic health, crucial for gaugin"
+   },
+   {
+    "title": "Sensex jumps 765 points, Nifty reclaims 25,900 on lower crude oil prices; auto, bank stocks rally",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRi11b2M1bG5xbURIQ3VIZzhaLTAxdWJ3X2o2SGs1TGl2WVRaaHBnRHd1R05Cdmw4R09LbzVwQkhHQmc5Mi1ReWIyV0Y2UE03a0ZLRUdOYU5Jd0lzX2ZmaTg0VkZBX0NTeDZhVF96RlJTX0E3OWQ2Ym1kbmVuZWVZUVpXc1drNWxad2RfQTlQaUE4RFNsMTZwLUFiQ0FsU2NwR1dFOWdJdFpiVzEzaUVNdklGYTZDSXJkd095TFdiLUlBekxYdDZDWVBuYi02bzFqLW40cW1CcUtVZXpDcjVMMzlCa3VWZFE0aHE4?oc=5",
+    "publisher": "The Hindu",
+    "publishedAt": "2026-12-11T12:47:26.000Z",
+    "source": "google-news",
+    "snippet": null
+   },
+   {
+    "title": "Bank Nifty Rises Over 1% Above 64,500 as Axis Bank, HDFC Bank and Kotak Mahindra Bank Lead Gains on 11 December",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYzBRWk1aWl9FX0p1eG51N1JaeGlvYU9odmdFeVhqRlUzNGpGcEpQWkhxc2NNSGdrc0IyZDVqSkNlSHNWc1JEUkNBU2VGUWN1QngyWW5BUEZHbUFwR3JZVUZ2RjEwQ29ncHlUdUtGdHJFOHduaXZpQ2phblozTVZjdWp6OGktMjhVTHVzTjVMSjBITjBaNTFQQ2tid3dEQ2JZOVZTTXVvTHl2aTdWOHppdkxnSE85TWN0N08xNWg4Z1MtZVBPYW95QVlKUkxsbFFhNEJBUFM2UUgzZ2VvUGpKZGI0Yk83ZVRjenBR?oc=5",
+    "publisher": "Kotak Neo",
+    "publishedAt": "2026-12-11T11:34:41.000Z",
+    "source": "google-news",
+    "snippet": null
+   },
+   {
+    "title": "Sensex Rallies 760 Points, Nifty Reclaims 25,900",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUjJKRTVxX1ZpdkdtdVlZeVBXMGEzUGlteEFRaXpoN29JZkxwbU1UMy1KTFMwWmU2SHZTTVFfYUgwZGVvUlBmR1hsV09BcHZrZTNpN0Q1U1Nna3hPbWlHOWk1eXFRQ0lLZGpFYng1LU1RTlJpUTlOTDNLY0FKNENBQUdsM3dxc0R1RnBaQXZIa25fM1lJYmVrZlRvdzM1RVJEZlpSbHRfZWtSTFJadjY3ZElkMXZPdHlvanJ0bFg5VC1OdjdPOElycA?oc=5",
+    "publisher": "HDFC Sky",
+    "publishedAt": "2026-12-11T11:06:26.000Z",
+    "source": "google-news",
+    "snippet": null
+   },
+   {
+    "title": "Sensex, Nifty rally nearly 1%: 5 reasons why stock market recovered to end at day's high - CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRE04ZFg5dWhhSzhJNDhZVFlrZlZUWWtxcXo2cEFTUlJiNW1EcnV0bjBLYUNEQkJ4ZUpQb18xVVdCZHBFZjRlejBtdlUza190Mlp4aTJER29VX2VOVGlJaElaODQ5V3czSTc0QVBVVFlUdXlIamNoUFE3TWptZWRoREdqQXVPVHUtenFzQ3lXVTBlRGIwVVRBZUpadnAzVVlIVnZkUF9mWGRlQTQzdnQ0X0RR?oc=5",
+    "publisher": "LinkedIn",
+    "publishedAt": "2026-12-11T10:22:10.000Z",
+    "source": "google-news",
+    "snippet": null
+   },
+   {
+    "title": "Nifty may rally 16% to 30,000 in 2027, says ICICI Direct; SBI, HCL Tech among 9 stocks that could push the...",
+    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOR25UTWNoTVFueGhIaVZka3dVRGFRWm9hb1pqcm9ENlM0TWpleUVSWGpxRFYzcVlrbTlFRi1jZXlPbnJVOHA3NWtnc1hFR0pTN1hYNTUxX3BDaENTa05KNlNnQ3hYUHM3OGt0Z0s5RE1NTlR5Y2xWUGRJTGNXZ0tpczloV2dtaC1sR0dONkctSTNWX0RfdDdOMGM1QW1nNm5tWEl5UXBEWWEtbng3bXVHaVE2OTk1UHJvQ0RzN0dpRDNrNkZrbGJTZ0NvbWRjX2JEMVlsaFVtM0xzb1dVcVJwVWRrNVpCZTdmUWwyeHlIY1paajU1WU96ZlY2WjRsbTh1c3o4Z1FfMlNQZjNsWFdtbtIBlgJBVV95cUxPeC04ZGxFY01tWExIQl96RXlCaTBXWF9ROHFRY092blRUdmw0YnVINHMxcUo5TkV1YS1EdkF1Z2VMWFBNdTN3Z3h5dTRZV1hHWVFXMWd2b1FkYnkwZFpLU2N1R0hmUGZfV3ZNUV9GVGJ4U25zZ2NveFdoZDBnMTZ0eW00YnRvd21nTTBxenU4SWRfdU9TX1JpWV9WNmNzOHljUy05eWpybkFxdHA0ZFFJdWJxYnFsY1J3eGY3Q2h5eElTbjVoQnJ5bmJiV1Nkd3pMMng5eldMMkY4d3BMakQtQjI1Q2U4TXNSU2U5ZGE5OWs3b3AxR3diWko2c0JLRHFLdTlWeDM3QmsxWGtqb3lYR2hfeEZXQQ?oc=5",
+    "publisher": "Moneycontrol.com",
+    "publishedAt": "2026-12-11T10:07:04.000Z",
+    "source": "google-news",
+    "snippet": null
+   },
+   {
+    "title": "Sensex jumps 800 points: 3 reasons why stock market is rising today",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaDBkUUczUmNpb3IwMUI1N1Q3U09QYklOcEE2UEtKbFlWck54NGhpSTI5SWRkeUFlWGpMcEk1RWpXVS1XVHBDVmVmUFEtVUpXbTR4M1I0QWFBTmUyZmhWQnRRMTFOOXNnOHR0Z0xaWXNPWDJ5aUpfc05yVE1uSmcwX3RBTjdSUm9vNjBXVUlUN2MyUUR0cTV6SUZNaFRBclpNR0k4Rkw0dWV4eVhqWWdsVWtVVkVKLW5CRmNrUU04TXBUWkxCckZxcXFzcFFLb3JuaEx1cXV2NkJIMXc1XzJpUVZXc0ZuajDSAewBQVVfeXFMTTFXRHR0T3Vwem1UNlM5NzM3ZUVtQ1ZfT05uakNzQUVKZ1VyQWRHNlo4Z1NVUFY3V1RrTDlEaUhSVFd5TnI3RnVDZTFXUGpNczJuRXpFTHU0bm1MMkZoYXFYRURhMUY0aWQxUU1fR0ZwZlZ0SlVpYWtLSGFQMm51OFowNVZod1U3VGl3cFNiWEtkZXlUcC1zQ0IwWmZmcjlZcGlJNlVNTWt4OGxQYndSTWRHUkxfdmhwRWpzbEppQTBEVkd5N1lZVkFmS3BBTlRCdm5ZYjNmX3hFaVo0YU54X202TldFS1ZyY3VoUGw?oc=5",
+    "publisher": "India Today",
+    "publishedAt": "2026-12-11T08:59:17.000Z",
+    "source": "google-news",
+    "snippet": null
+   },
+   {
+    "title": "Why Markets Are Rising Today? Sensex Recovers 1,150 Points From Day's Low, Nifty Above 25,800; Three Reasons Explained",
+    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNN1NHbWFmYkFLaDVvVkdoTTdDSFhabERBRm0xeHVpZEpqY1RhT0VROW5wVDMzSHpmZmtoX0kxVXJIaE9waU1JRk5UM2NxT3FYbms2ZUNnZEpwLURpT29yWm5fd1NKMW0yTlY0SFJVTExfZm1WQnJNR0tZS1Brc2ZhdjQ5cDd2S0VNWXdGSExfMVFLRWsyQm5aMEFoSThuT2pRNGJUOVhxZUJOeUJGcHprcUVySXY1ZTZtdmhKVS1fRFBhbHlDdWY2REpVRU9LcDY2M25ZOG9BQkZSRkg5YXA3eFpUeGpxbmgxVHpVb2JLSzZmeHNQTzdyRmtIeUw4d05fdTExbVkzaFJxeE1JajVxVGNFblI3dGs0VTBVYjVqVdIBpwJBVV95cUxOaU1CbWpFZG0yREE4SmRsdmVyQ1FUeU5IbkliRVROM2N6TVQxN2s2ZmRoV21taE5nNDFRZTRuMHJqSUVWdjc2TG1adnduY0dUTEdHRUNuV3hqVzJpa2ZNaXVuZGpFTnF4S25FZGdyd1ZTaG9sQUxzOU9XM3FtSWVBbGttVXhfUTNXSWxZT3VwLUN2WjAtbzllNm9qNTFqSXdGcVNLdlREblN1bWVtOFBURFRBQ2loWVBDaWZaVHNVM0hUV0lnaVlRc2JaRXhFUmtnZ0dKaTZzeGRWVDVRRmlVcHVqdU5FeHBEV1ExYzBpWmVCT2R2a282anFlRVdyeFNYWFN3SFkxc1JKNFhaMUcyQkxfTWN6Q3FnZEtBckphOVByNnJCVFFj?oc=5",
+    "publisher": "NDTV Profit",
+    "publishedAt": "2026-12-11T08:13:57.000Z",
+    "source": "google-news",
+    "snippet": null
+   },
+   {
+    "title": "Market Midday, 11 December 2026: Sensex and Nifty 50 Trade in Red; Broader Markets Also Under Pressure",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRWVnZ3l1ZGU3UHhNMlU4cFUxSlZwSVB4SnVOSDAzS2lNX3ZJRDg4dl9FaFA1ZE5WRjF0aC1SLTk4bWZJSE54Z2dJSWVHcy1sWWhrRDZLN3BhdDV1SkNIMGtvVmJLUllpMlJQQlpCeDVSMjh5eDZLS1h5ZmhoVUE3dWhsYUxNWnctQjJQdTA2SWxGNjZDSnd4a0dDcVRVMUdWUEtINWt6cE9lbzdWYWJnR21jYXhUbEVjUl9ETEFZX2M1UDJ4bnZmNkw3WWZvRTR2Y1BTeGhGNHVydw?oc=5",
+    "publisher": "Kotak Neo",
+    "publishedAt": "2026-12-11T07:05:22.000Z",
+    "source": "google-news",
+    "snippet": null
+   },
+   {
+    "title": "Sensex, Nifty turn flat after falling in early trade",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbnhoUV9xTy05U2MtMnUxRFkwRm1ILVRyNmNxTHRjVUF4Z1dUeGpkZVdpaEpVb3RzcmtQOHhLdEs0RnoyQ2p4WUt4S3RKUXl4ZDNhVzV1dWQ0bUhZRXJiVjYtRkFENE1McE1fenpPQmZsS0x1cXcxUE5XendvNWJnR2hQc2lSenA3U1lLMWVJVmkyeHFyLWVUTzZORXhPYTgxU3Q2aU10TnlIXzdIQWQ2OGFlSdIBugFBVV95cUxOdE12c1U5U1lEYnZsSjdqZ00zOHBTSTFDbW01cmJZSlFjaDI1dWdCaUhTVGFib3dyMFhKa0NkN0xPaW1PcFNYa3FDclZBaERhTE9mUmxDR1NkOG1qODJXNkVqN0M1VlhyWTlxbGhtQjFCQzExRk1ZYjVUSXMwUngxalpJUXFkVThxdWs1ZHVGYWo3VXVCQWF4cTBNUTV4ZVZEbDc2ZEkySzAybURCYzRFS2J0YzNUanRUeFE?oc=5",
+    "publisher": "The Hindu",
+    "publishedAt": "2026-12-11T05:09:30.000Z",
+    "source": "google-news",
+    "snippet": null
+   },
+   {
+    "title": "Sensex, Nifty turn flat after falling in early trade - The Hindu",
+    "url": "https://www.thehindu.com/business/markets/sensex-nifty-turn-flat-after-falling-in-early-trade/article71802773.ece",
+    "publisher": "thehindu.com",
+    "publishedAt": "2026-12-11T05:09:30.000Z",
+    "source": "tavily",
+    "snippet": "Benchmark stock indices Sensex and Nifty started the trade on a weak note on Friday (December 11, 2026) but later quoted flat amid high volatility, as weak global trends and concerns over the U.S. Federal Reserve's policy outlook weighed on investor sentiment.\n\nThe 30-share BSE S"
+   },
+   {
+    "title": "Sensex, Nifty open lower amid negative global cues",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOXR4MnJTVm9iMFlLZG8xN21qOGZ3RjJpNjJpMmhncmd4TTc0YmtRMERWUWdUZFVTZmN4a1cxdFVfRlhkUVhQZ0V2WXh6N2lKd0JTSEgzcW15THFFcHFhcGNTUUhJU25vc2tRZnhRNTM2bE0xb1pzUmRTWncxMHBaUA?oc=5",
+    "publisher": "DD News",
+    "publishedAt": "2026-12-11T04:26:42.000Z",
+    "source": "google-news",
+    "snippet": null
+   },
+   {
+    "title": "ET NOW on Facebook: \"Stock Market Live: Markets open lower - Sensex falls 400 points, Nifty below 25,600 #stockmarketindi…\"",
+    "url": "https://www.facebook.com/etnow/posts/stock-market-live-markets-open-lower-sensex-falls-400-points-nifty-below-25600st/1600112128814352",
+    "publisher": "facebook.com",
+    "publishedAt": "2026-12-11T03:53:58.000Z",
+    "source": "tavily",
+    "snippet": "# ET NOW on Facebook: \"Stock Market Live: Markets open lower - Sensex falls 400 points, Nifty below 25,600 #stockmarketindi…\"\n\nStock Market Live: Markets open lower - Sensex falls 400 points, Nifty below 25,600\n\n#stockmarketindia #NewsWithETNow #PD@\n- Author: ET NOW\n- Posted: 202"
+   },
+   {
+    "title": "Gift Nifty Signals Weak Opening for Sensex, Nifty",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSktpaE5FaVZGSEd6TVdkWmxXTmwyYkVkVDM2LS1RZE5idC1nTXBubDAtRlVnWWdIZFR0emhvM296WUZPeERCRGF2Q0kzb052VWhhazRicU5hWURGNHJHeW9WdU02QTNIMWVqZ1RSckJnQ1czTHZHRzZNcFVnRUozQXJQcy1QaHF6QVZvUlRlOGtReEsxdm1yTXNqbEZuZVpXcmVRWGRzODNYazBxalZ3dlhiUDdkSFU?oc=5",
+    "publisher": "HDFC Sky",
+    "publishedAt": "2026-12-11T03:17:56.000Z",
+    "source": "google-news",
+    "snippet": null
+   },
+   {
+    "title": "Sensex news today: Sensex falls 900 pts from day's high, Nifty below 25,750: Selling in IT shares among key factors behind markets turning red",
+    "url": "https://www.moneycontrol.com/news/business/markets/sensex-falls-350-pts-from-day-s-high-nifty-near-25-900-selling-in-it-shares-among-key-factors-behind-markets-turning-red-14100379.html",
+    "publisher": "moneycontrol.com",
+    "publishedAt": "2026-12-10T04:00:00.000Z",
+    "source": "tavily",
+    "snippet": "- My Alerts\n- Go Ad-Free\n- Follow us on:\nNetwork 18\n\n-&gt;-&gt;\n\n15\n\nSensex, Nifty pare early gains as IT stocks drag after Fed rate hike.\n\nDecember 10, 2026 / 14:16 IST\n- Day High\n- Day Low\n- Volume (NSE) [...] \n×\n\nAdd to Watchlist\n\nParas Bisht A financial journalist with over 1"
+   },
+   {
+    "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com",
+    "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5",
+    "publisher": "NSE India",
+    "publishedAt": "2026-12-09T08:00:00.000Z",
+    "source": "google-news",
+    "snippet": null
+   },
+   {
+    "title": "BSE India | Live SENSEX, Stock Prices and Market Updates",
+    "url": "https://www.bseindia.com/sensex/code/16",
+    "publisher": "bseindia.com",
+    "publishedAt": "2026-11-30T13:06:46.000Z",
+    "source": "tavily",
+    "snippet": "# BSE SENSEX\nADANIPORTS  \n1907.25  \n+0.33%ASIANPAINT  \n2561.40  \n-1.16%AXISBANK  \n1424.50  \n-0.11%BAJAJFINSV  \n1841.15  \n+0.49%BAJFINANCE  \n1095.00  \n+1.36%BEL  \n415.60  \n+1.61%\nBHARTIARTL  \n2034.35  \n+0.02%ETERNAL  \n403.50  \n+6.58%HCLTECH  \n1569.00  \n+1.22%HDFCBANK  \n863.35  \n-0"
+   }
+  ],
+  "asOf": "2026-12-12T03:00:56.000Z"
+ }
+}

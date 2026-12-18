@@ -1,0 +1,339 @@
+{
+ "path": "/api/market/news/feed?region=us",
+ "status": 200,
+ "body": {
+  "success": true,
+  "region": "us",
+  "status": "ok",
+  "sources": [
+   {
+    "source": "yahoo",
+    "ok": true,
+    "count": 20,
+    "ms": 784
+   }
+  ],
+  "news": [
+   {
+    "id": "6cf6a4ef-7835-3b0f-8b15-540b84ce0064",
+    "title": "Stock Market Ups and Downs — Plus 10 Black Friday Stock Picks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-ups-downs-plus-235002452.html",
+    "publisher": "Motley Fool",
+    "publishedAt": "2026-12-11T23:50:02.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "NVDA",
+     "CRWD",
+     "ZS"
+    ]
+   },
+   {
+    "id": "05cad620-f09d-357f-bf18-3841ec56e2fd",
+    "title": "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-225002037.html",
+    "publisher": "Motley Fool",
+    "publishedAt": "2026-12-11T22:50:02.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "AVGO",
+     "^GSPC",
+     "NVDA",
+     "QCOM",
+     "^IXIC"
+    ]
+   },
+   {
+    "id": "f9064178-a544-3eef-9b7a-235eb3eac6c0",
+    "title": "Stock Market Today, Dec. 11: American Airlines Soars Nearly 10% as Oil Hits a Four-Month Low",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-223653008.html",
+    "publisher": "Motley Fool",
+    "publishedAt": "2026-12-11T22:36:53.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "AAL",
+     "DAL",
+     "UAL",
+     "^GSPC",
+     "CL=F",
+     "^IXIC"
+    ]
+   },
+   {
+    "id": "05e85f35-4702-30d1-b466-c43cc1dadca5",
+    "title": "Stock Market Today, Dec. 11: Netflix Rises After Winning World Cup Streaming Rights",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-222622229.html",
+    "publisher": "Motley Fool",
+    "publishedAt": "2026-12-11T22:26:22.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "NFLX",
+     "AMZN",
+     "^GSPC",
+     "^IXIC"
+    ]
+   },
+   {
+    "id": "8e17beb2-f3d1-373f-828c-85df0ab42126",
+    "title": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-222517190.html",
+    "publisher": "Motley Fool",
+    "publishedAt": "2026-12-11T22:25:17.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "AVGO",
+     "UAL",
+     "DELL",
+     "CVX",
+     "^DJI",
+     "GC=F",
+     "^GSPC",
+     "^IXIC",
+     "CL=F"
+    ]
+   },
+   {
+    "id": "6c619b74-2171-30c6-9d84-73748ad6f635",
+    "title": "Stock Market Today, Dec. 11: Nio Rises on Firefly Collector Edition Reveal",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-221848749.html",
+    "publisher": "Motley Fool",
+    "publishedAt": "2026-12-11T22:18:48.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "NIO",
+     "^IXIC",
+     "XPEV",
+     "LI",
+     "^GSPC"
+    ]
+   },
+   {
+    "id": "3125a7ae-972e-3a0b-aa1d-1a5b279c1ccf",
+    "title": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/weekly-wrap-bitcoin-struggles-continue-221700279.html",
+    "publisher": "CryptoProwl",
+    "publishedAt": "2026-12-11T22:17:00.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "BTC-USD",
+     "ETH-USD",
+     "ANT",
+     "BTC",
+     "MSTR",
+     "COIN",
+     "AAPL",
+     "NVDA",
+     "GS"
+    ]
+   },
+   {
+    "id": "0c499849-91a5-3274-9952-e16254544d88",
+    "title": "Ralph Lauren (RL) Beats Stock Market Upswing: What Investors Need to Know",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ralph-lauren-rl-beats-stock-221503920.html",
+    "publisher": "Zacks",
+    "publishedAt": "2026-12-11T22:15:03.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "RL",
+     "^GSPC",
+     "^DJI",
+     "^IXIC"
+    ]
+   },
+   {
+    "id": "e0adf0cd-eb9d-350f-a1e6-d6fd9a9eb5b6",
+    "title": "Griffon (GFF) Outpaces Stock Market Gains: What You Should Know",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/griffon-gff-outpaces-stock-market-221503270.html",
+    "publisher": "Zacks",
+    "publishedAt": "2026-12-11T22:15:03.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "GFF",
+     "^GSPC",
+     "^DJI",
+     "^IXIC"
+    ]
+   },
+   {
+    "id": "de00b1ff-a0d1-34c6-8735-799e16ca2491",
+    "title": "Why Trane Technologies (TT) Outpaced the Stock Market Today",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-trane-technologies-tt-outpaced-221502465.html",
+    "publisher": "Zacks",
+    "publishedAt": "2026-12-11T22:15:02.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "TT"
+    ]
+   },
+   {
+    "id": "a57efcc9-f873-3016-b581-e1d24419599e",
+    "title": "Stock Market Today, Dec. 11: Shopify Jumps on Strong Holiday Sales Momentum and Broadening Growth",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-221342622.html",
+    "publisher": "Motley Fool",
+    "publishedAt": "2026-12-11T22:13:42.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "SHOP",
+     "ETSY",
+     "^IXIC",
+     "^GSPC"
+    ]
+   },
+   {
+    "id": "a300fa42-ba10-3f94-9de6-474c0fdf3df3",
+    "title": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-11-220315363.html",
+    "publisher": "Motley Fool",
+    "publishedAt": "2026-12-11T22:03:15.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "SPCX",
+     "TSLA",
+     "RKLB",
+     "^GSPC",
+     "^IXIC",
+     "ASTS"
+    ]
+   },
+   {
+    "id": "c50e229c-dbf3-34c6-b65a-07a75c8858c3",
+    "title": "Lightspeed Commerce Inc. (LSPD) Laps the Stock Market: Here's Why",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/lightspeed-commerce-inc-lspd-laps-220002715.html",
+    "publisher": "Zacks",
+    "publishedAt": "2026-12-11T22:00:02.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "LSPD",
+     "^GSPC",
+     "^DJI",
+     "^IXIC",
+     "LSPD"
+    ]
+   },
+   {
+    "id": "b8561d20-3077-3bb8-8c01-a6107e6376f8",
+    "title": "Why Comcast (CMCSA) Outpaced the Stock Market Today",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-comcast-cmcsa-outpaced-stock-215001480.html",
+    "publisher": "Zacks",
+    "publishedAt": "2026-12-11T21:50:01.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "CMCSA",
+     "^GSPC",
+     "^DJI",
+     "^IXIC"
+    ]
+   },
+   {
+    "id": "5ca34016-ab84-3f9b-a18d-ba1571a19fbc",
+    "title": "Reddit Inc. (RDDT) Laps the Stock Market: Here's Why",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/reddit-inc-rddt-laps-stock-214503532.html",
+    "publisher": "Zacks",
+    "publishedAt": "2026-12-11T21:45:03.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "RDDT",
+     "^GSPC",
+     "^DJI"
+    ]
+   },
+   {
+    "id": "8bab69ef-d441-3e53-af32-7187ffdecab5",
+    "title": "Chipotle Mexican Grill (CMG) Laps the Stock Market: Here's Why",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/chipotle-mexican-grill-cmg-laps-214503269.html",
+    "publisher": "Zacks",
+    "publishedAt": "2026-12-11T21:45:03.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "CMG",
+     "^GSPC",
+     "^DJI",
+     "^IXIC"
+    ]
+   },
+   {
+    "id": "fc198619-aab8-319d-98e3-27804a65476d",
+    "title": "Why Goldman Sachs (GS) Outpaced the Stock Market Today",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-goldman-sachs-gs-outpaced-214503557.html",
+    "publisher": "Zacks",
+    "publishedAt": "2026-12-11T21:45:03.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "GS",
+     "^GSPC",
+     "^DJI"
+    ]
+   },
+   {
+    "id": "52d48e52-37cd-3d88-b033-304208118aa9",
+    "title": "Gold.com (GOLD) Outpaces Stock Market Gains: What You Should Know",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/gold-com-gold-outpaces-stock-214502113.html",
+    "publisher": "Zacks",
+    "publishedAt": "2026-12-11T21:45:02.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "GOLD",
+     "^GSPC",
+     "^DJI",
+     "^IXIC"
+    ]
+   },
+   {
+    "id": "a26165e1-cc34-38e9-b6f2-cf2bfe478853",
+    "title": "Stock Market Today: Nasdaq Posts Weekly Loss; United Airlines Soars As Price Of Oil Plummets",
+    "url": "https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html",
+    "publisher": "Investor's Business Daily",
+    "publishedAt": "2026-12-11T21:32:50.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "^IXIC",
+     "^GSPC",
+     "UAL",
+     "CL=F",
+     "^DJI",
+     "ANT",
+     "COST"
+    ]
+   },
+   {
+    "id": "0f755fe6-ad42-394b-80de-2d2c1db92702",
+    "title": "Stocks Are Mixed Despite Crude Oil's Collapse: Stock Market Today",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-mixed-despite-crude-oils-211428642.html",
+    "publisher": "Kiplinger",
+    "publishedAt": "2026-12-11T21:14:28.000Z",
+    "source": "yahoo",
+    "snippet": null,
+    "relatedTickers": [
+     "CL=F",
+     "NVDA",
+     "AVGO",
+     "CAT",
+     "CVX",
+     "MU",
+     "UAL",
+     "LUV",
+     "DAL"
+    ]
+   }
+  ],
+  "asOf": "2026-12-11T23:50:02.000Z"
+ }
+}

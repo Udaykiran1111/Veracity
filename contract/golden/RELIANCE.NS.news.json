@@ -1,0 +1,200 @@
+{
+ "path": "/api/stocks/RELIANCE.NS/news",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "symbol": "RELIANCE.NS",
+   "items": [
+    {
+     "title": "Stock markets trim most of sharp early losses amid buying in SBI, Reliance Industries",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc3lEbGJVcHoyZ2FUYzBfSjVVMHV3WnBUWlVkN2Y4QXN1Mng0aDZ4Vzd1QzVzdzZUUFkybGdBOHNmVmlBUGJDRVg1TEszV19HSGNrZXQtaU45OGc3LXpleV9JMGN6eVNaUHRHSk5Lb0xKS3lDNVRSLU5PaHZMQm5IYmhibExvQWFlM19LODhFSDNnVmFHcTZLa2ZPR3pDYkRPWjBpNnBFVkl6d0xQWnpv?oc=5",
+     "publisher": "DD News",
+     "publishedAt": "2026-12-11T19:00:52.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Reliance Industries shares climb 3 percent as Jio Platforms sets IPO price band",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV0Jtd3Nwem05OWtXZHJkYWRaTWU2Y1p3VVk1eEswR0twTWZIanUxSWRMTXU4Yk9TMzNqOVNfVDBuZXBMWExpQzJoTTZSSWtRQThDcVNkWEpzNDVOQmI2ZF96eGpreUdBNGNQZVJMOU4xM2o3Z0U3OURuVmVOaVRaMUdLZG5fSEppcTU4b1NFZVpMaWNQVEl5R1B6eHFNQ2VkMElwdGFUX00?oc=5",
+     "publisher": "DD News",
+     "publishedAt": "2026-12-11T18:20:39.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Reliance Industries Limited (RELIANCE.NS) stock price, news, quote and history",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1UDZIUDhFZW9XLXg2c2J0LVI1aDE2SVJCcVBOZGJMbDlpdmlfaHRPeWZIZjlqQkNzWEtOUmtsa19NUVpGcnRwazJ1djQ4ckYtZm1TQVpkb3MzaTg?oc=5",
+     "publisher": "Yahoo Finance Singapore",
+     "publishedAt": "2026-12-11T12:17:54.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Reliance Industries climbs Friday, outperforms competitors",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYmNjTHFacV8xcHd0MFhzNm5iVGYtUHJ1X2hxaHZHWG5zWmJlZWVBY3luQnI2Qzk1QUdLMDVfb2EzaWFnYmtnZU1ITWxCbktsVm1rZXVMNGFxOGgzVTRNQXZ1azNfdHF2ZVltTU02d18xNllOa2ZmMks2YW9TRzZReWh2VXc1MTFIcXdUZFhfZksya3V5dTNyVDQ2X3FnTEJkSVVfUlNZTURvcjhlMnFKZWVWM25GU2lvVHgxMjRBQlBrY0JIa3M0N0JvRms3MjhQ?oc=5",
+     "publisher": "MarketWatch",
+     "publishedAt": "2026-12-11T10:30:00.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Reliance Industries Share Price Gains as RIL Agrees to Pay ₹16,371 Crore to Settle KG Basin Gas Dispute",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaGlKV05EQWc1NFlsay1KNzhhc3htOEgtMnFSQXJPYjRyNjh1ZWRLcFREaEMxMHE4dWxvLVg1andsV0lERXI2ZnN2Qy14WkFOVDBVNHl3N2JGNGZadFZjMFd3NXRFam5iUE1DT2hBZndhV3Y5bmZ6cjBhWFhiN3FoUEJWU1ZJN2FvQVpZX3JsNmtGU0pkUkQ0WUh1b1JpRm83UTBCNjBDRVFnM202emwtckJwYmZseEstZlBpd3liMVREcXB1TzkxMXpvSHNlU2JneUJNTnRn?oc=5",
+     "publisher": "Kotak Neo",
+     "publishedAt": "2026-12-11T07:35:12.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Reliance Share Price, Reliance Stock Price, Reliance Industries Ltd. Stock Price, Share Price, Live BSE/NSE, Reliance Industries Ltd. Bids Offers. Buy/Sell Reliance Industries Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes - Moneycontrol.com",
+     "url": "https://www.moneycontrol.com/india/stockpricequote/refineries/relianceindustries/RI",
+     "publisher": "moneycontrol.com",
+     "publishedAt": "2026-12-11T05:00:00.000Z",
+     "source": "tavily",
+     "snippet": "|  |  |\n|---|---|\n| TTM EPSSee historical trend | 60.68 (-1.19% YoY) |\n| TTM PESee historical trend | 21.24 (Low PE) |\n| P/BSee historical trend | 1.85 (Low P/B) |\n| Sector PE | 17.37 | [...] \n9 out of 18 years Reliance Industries has given positive returns in December.\n| Month |",
+     "text": "|  |  |\n|---|---|\n| TTM EPSSee historical trend | 60.68 (-1.19% YoY) |\n| TTM PESee historical trend | 21.24 (Low PE) |\n| P/BSee historical trend | 1.85 (Low P/B) |\n| Sector PE | 17.37 | [...] \n9 out of 18 years Reliance Industries has given positive returns in December.\n| Month | Max. Positive Change(%) | Avg. Positive Change(%) | Max. Negative Change(%) | Avg. Negative Change(%) | Average Change(%) |\n|---|---|---|---|---|---|\n| December | 9.33% (2016) | 5.20% | -10.96% (2011) | -5.39% | -0.10% | [...] \nRIL gets u2018overweightu2019 rating from Morgan Stanley, brokerage sees up to 28% upside Dec 04 2026 02:42 PM\n\nJio Platforms shares may rally up to 28% as global brokerages bet on tariff hikes, broadband growth Dec 04 2026 09:35 AM\n\nReliance Industries on course for longest winning streak in 19 years Nov 18 2026 04:20 PM\n\nu2018Reliance shares still undervalued, strong retail numbers could be next big trigger,' says Gurmeet Chadha Nov 02 2026 06:01 PM\n\nQty 2040212 | Price 1176 | % Traded 0.02\n\nQty 719579 | Price 1309.5 | % Traded 0.01\n\nQty 1151736 | Price 1383.9 | % Traded 0.01\n\nQty 767197 | Price 1383.9 | % Traded 0.01\n\n\\Transaction of a minimum quantity of 500,000 shares or a minimum value of Rs 5 crore."
+    },
+    {
+     "title": "Why Reliance Industries shares plunged 3%? ₹64,800 crore wiped out in a day! What’s next for RIL shareholders? | Stock Market News",
+     "url": "https://www.livemint.com/market/stock-market-news/why-reliance-industries-shares-plunged-3-64-800-crore-wiped-out-in-a-day-what-s-next-for-ril-shareholders-11796908211121.html",
+     "publisher": "livemint.com",
+     "publishedAt": "2026-12-10T13:53:24.000Z",
+     "source": "tavily",
+     "snippet": "Mukesh Ambani-led Reliance Industries (RIL) shares witnessed heavy selling pressure on Thursday, December 10, falling nearly 3.5% in intraday trade on the BSE. The sharp decline made the oil-to-telecom conglomerate the top loser among the Sensex and Nifty 50 constituents.\n\nThe se",
+     "text": "Mukesh Ambani-led Reliance Industries (RIL) shares witnessed heavy selling pressure on Thursday, December 10, falling nearly 3.5% in intraday trade on the BSE. The sharp decline made the oil-to-telecom conglomerate the top loser among the Sensex and Nifty 50 constituents.\n\nThe sell-off erased approximately ₹64,800 crore from the company's market capitalisation in a single trading session, adding to the recent weakness in the stock. Reliance shares have declined for the third consecutive trading session and are down nearly 8% so far in December 2026. [...] Reliance Industries shares are witnessing selling pressure amid a combination of global macroeconomic concerns and company-specific factors. The broader market sentiment weakened after the US Federal Reserve's latest policy decision and its hawkish outlook on interest rates, raising concerns about foreign fund flows into emerging markets such as India.\n\nMeanwhile, brokerage firm Citi recently downgraded RIL to Neutral from Buy, citing a relatively balanced risk-reward profile after the stock's recent rally. It also flagged concerns over retail margin pressures, moderation in O2C earnings after a strong performance and limited visibility on contributions from the new energy business. [...] Goldman Sachs has reiterated its Buy rating on Reliance Industries, with a target price of ₹1,775. The brokerage's earlier assessment indicated an upside potential of around 32-33%. Its positive outlook is supported by the oil-to-chemicals business and growth prospects at Jio Platforms. Goldman Sachs expects resilient refining operations and a potential recovery in petrochemical earnings to support O2C profitability.\n\nJefferies has retained its Buy rating on Reliance Industries but reduced its target price to ₹1,650 from ₹1,710, citin"
+    },
+    {
+     "title": "Reliance Shares Slide 4th Day, Market Cap Erodes",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2Z2VU5MTXhOQ2xlXzdXZy0tUy1qRTU2cVgyblBpTkpqbUdWdzdvYld1d3dfd2EzX0JJc3RGaUxITlBCTVNmU3lOaGdhMDE3V0lWNmxnTVNuOFI0bHpZamhNZkllTzdOVDVGUVhQdHVRWVo2MzFMT0I4azVtbGljTmcxSGpWWkU0aEo1M25iNC1nQlB1RWhMc3RxZUgzdWVr0gGmAUFVX3lxTE1EaW5lNEJuZEVRallUa0w0b0dMUmRreFgwczlkajdSSkQzOWcxNnNmbm5kM1RKMUFacDU4QVFRY1JQNlNZOVRuam5ZQzBXZjk3TmxOWlZTSThUaWJIVFE0ckNFSTlSZWdhaEFmWmh2cU51RjZXNFRBVHltd0tBSmZ6QTNYQWdrSmtZODdzeXF4OFpZcldGMTBpaDhXdDZPaXczUW9Bb1E?oc=5",
+     "publisher": "Rediff MoneyWiz",
+     "publishedAt": "2026-12-10T09:56:05.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Reliance slips 3%, trades lower for third day; down 8% thus far in December",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdW5JV1dGdlpqVkxVSEY2amVVUW9FbkNHWVhiS1RPWENrdlFaVXEwanN1eTJDNXpZNlQ2ekdycFZ2cDBfaS1yMlhwMjE2UUM3N0d0Um5hNkF3bjBUZkdjTlpSbFktd3BmMDR5T2ZqVEI4dW02Ym40N0dYVER0RW40MjVwSHRvaVdXVHQzajNRN0pjZjJrc3lLcVRwMXh1TFNnTXItTlRpeWxWNlV0UjlaUnBEWU9JTElIMjBTT0xqNzM1ZmQxci1XSEVoR2pFVjU1ZDFhWdIB2gFBVV95cUxQZm8wcFM5bzN1c0tnV05ub2w0RmRPU29NTGI1VHBBendkMkxtQzRkZ1NmV3F5RVdCY1VsQWRkYkROb3lUTEtjRnhVRkdreHZmamhjY3QxQ2M3T1VjZjh4S1BtUERzU1BocjBqQUV6eW41NnFqeFB3Z0tOejJDa1U0bGUzUHdHLUY0NEtUUmd4ZlpyYkdELURqQVQ1dHpaZDhaaVpuVmpoSzhndkpqanBtZkl4bzZibU54SDBPQjBscmpqbEFJOVJDaUJzNlNnRHlWVE5GRHp3R29nQQ?oc=5",
+     "publisher": "Business Standard",
+     "publishedAt": "2026-12-10T09:27:19.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Reliance Industries Share Price, Stock Price Today - NSE/BSE Live",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd2tRQmJSVDl3aTJXc3ZUUHJXSnZwMlhKWVUxamV0RnY4dk83YkpmZEplbHYwZk9BYzR1Uk1QVmJPNjRIaUs2bWxmR0dlRkV1SUdpeFowNTJvT1pnVFdiZEV0dlFQVWdGemxuZlRGRUVaM2pLUmtJckFtRnhJSjljZW5VLWE?oc=5",
+     "publisher": "NDTV Profit",
+     "publishedAt": "2026-12-09T08:00:00.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Reliance Industries Limited shares fall over 15% in 2026",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbmJ6MV9NTWFhQmVMdXYyRTh4RW94aDd3eHlvRklmTmVydDUwVWNEVkpheS1randqUTF5M0xJek1SektoRU5yT1VPOFdObG9qVVRBZUNTYmV5b3gya3JlRld6VFc3SWJHNWd1SW14MTJkUm5sd1ZSY09WaHI5V3V0Q2hpdWdHTm9rZHB3NURLT295bXd3LTg0Y2tTOGRHTWcxOFpUVDVhemVIN2dMTGc?oc=5",
+     "publisher": "Multibagg AI",
+     "publishedAt": "2026-12-08T22:38:48.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Reliance Industries (NSEI:RELIANCE) Stock Forecast & Analyst Predictions",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODVZTmlNNzAxUlJYYWNvVnlCSk5qNWdpVUM4bUhZNmxVSHhDbExNaDYzVTZzeU9PVUdUSW5ORlBOakRrRUEwSVYta25RaThpdWlZamhPajcyTS1GbjIwQmRiREdCUFpKWWZpbEVxbFFSbW5MZXZKa3BXSkh4YWpMSzd0bmJjTUtSZHE0V1Z3?oc=5",
+     "publisher": "Simply Wall St",
+     "publishedAt": "2026-12-08T08:00:00.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Citi downgrades Reliance Industries to 'neutral', raises target to ₹1,500",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcjVMVWpfek0ybzJzeXpqSF9aNU1YZkdFSFNaRHFnNnlTM19GRHNxQzhxdDJVcU0wc0xVTVd0eTFjQVVGd3hrMzlhWWoyU0ZlNGItM1FUZzExcWtrQTBfS3Jma3pJZUtReEEtQ1RHVWZCRVlYMDhWVGxacE10dHZoNEZ4R0dOcjI0ZFhGWDdUSTM0WEVrQ3cxUU1Va2Y2cl9lOXhMakxGQTROSnRsY0NzNXVybnQ1V3Nob3gzbk9YQzZwTHpEcEVxZnRyMWRUUnVuUkHSAdcBQVVfeXFMTTEwLUpYdlFUdDl4eENmSVlGZUdpWkJudlVGM1BhRnJqTkpyQzNuenp5S3FfdHdoajJrMXpNWFpQXy10UFA5dDctZ3NHOHBNX19BZExiQjVHa0hydU5rVzBLRTZCQUIzcUxTdFVZS0JPb0pjTk0yX2JzMjFJTzZjZmdQZmp0SmlwQm43RmVuMVgtRmI5UXdhX3VJdkY1YVJPQ2dOSmxuYm1ZQ0l6RXdiX1lOaW9pMkFtWHNBQ2NhT2FPTkFIQTc3dWFPdVF3YXhrZ01iLUxVejQ?oc=5",
+     "publisher": "Business Standard",
+     "publishedAt": "2026-12-07T13:42:59.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail...",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQLW93NmR3ODNnSUthVnA0Zm1jMm5qMWdqa2RnbFJTT3diYmUwejZIT3NkT1FWWXhSX2dnYktmR09MV19Lc09hMW5weTJXeDZyZmRubllTWGIzYi1WVnJIQ0JVSDNIanVJVTF6SDBMS0lZcFRSQV9HdThTZ2tjR0FlN1d5ZGwzQmFod0xHa0s1Z0RtM1loMVpzUEVCa0hjamY2bERGbXhFc0UySGMteFBVZXAxWHQycy1nakdlODg1b3IzallQVThVZlpLNzc2a2ZHQ0VXQWdQVEhFMnY3ZlluQU55cGJTOHNBVVVWYTIySDgtRGZZUVl0SGRITGgzZ9IBgwJBVV95cUxOTG11MWxGUUJwLWxIMG5DekFYaVpaakViamRwZG53MS1OTEQ2cTZ2Q2VwM1hoc20zWXNtT3l6dk1LWjQyRlFpcmJzVXdWY2RRblFDXy1NZlBxb3lJd2hEWEhObG1EbUl3eVRhQjRSN0QxM0NtbVNBQVlYOG1lLUx6Tlp6aWY5SEpsbU1BWkxtRE1PTEtqb0MtREc5bjcwR1JTOFdEdEVMLXdkNy1xUnpQeVpxcGkyRzBUaHhzSExvcUxZYVpDc0ptd3c1d3ZDR2ZhQkc5c1R3bXNXRXZTZ0J1LThaOHhjeXF4VnYyS3FzRzJsbm5VSHlQa1MtTUhSc3pWZ3NV?oc=5",
+     "publisher": "Moneycontrol.com",
+     "publishedAt": "2026-12-07T06:26:53.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Reliance Industries poised for multi-year earnings breakout, 18% CAGR growth seen: Morgan Stanley",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSGU2cUxuOFlJdUxHTDVwekNhSmlHRzd6My1qVFdaVTRyQlVlLTQ0RDZCUlk5dTRzZEJGQUtLNDR5bjdUcU1teUUzanc1SDhaelc4R3Vfekk3RVZRM3ZsTDhDaEI5SllvZHFpbzNIYjZkSkZKYkp4aU1qR3lyeV9WTzdtWWFHMU5WVGw1WkFVN2F5eDN6YnpHNkVfTmRCR0o2RU9rbWg1RWd2ZWFpWXhucnVLUnNMNEpfdldqWm1TeFhkNmM3czFydEd1ZndISThkcWVFQUYxOS1FVFpZQTZrdjZDN3ZqdHZzZ3g0OTR5dEtqU1RyUXF6RNIB_gFBVV95cUxPOTZuYldZY0hVd3lnQk9oQVdPWXBvSTZOaHpqNXlVMWVJaF9lbEZBQnFZRURmQWRVTXRMcmExRzBYNERoNWV0dTF4MFUzZEY1eVNPVVhlbnB6anNZZUhFNnpfY2djYzlGMFBTQXdENl82Tm9XMjZLUWs4aGw5QTQ1NXNNbEJlTWY3MzJJU2pTYy1TY2c1RzhCa0hBMlJHR0o0bXdsUGFEazB6Z0oxdFBiSTNyS1ZiMmF1RS1OclU1WTRhS0Jud0oyenBUVlZKNm5TM0o1SExXSFE3eTdhci1ibHdTUXA2RkF3NTFNSlJRZDQ0Z0ExSGdyZHk2aFVFUQ?oc=5",
+     "publisher": "ET EnergyWorld",
+     "publishedAt": "2026-12-05T18:59:00.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "RELIANCE Outlook for the Week",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUa1ZackhmanA0bDFEUFZuYXo1eDJLdjNldV9KN1ROYVZDdXlvS21sOUp6OGp3aldiUHQ1QUdrT3ZOTmF0bXZjLURSOHA5ZzlVclNBdUplZmpJNmxjWFd1VjVSQTNscFRGVWtv?oc=5",
+     "publisher": "Equitypandit",
+     "publishedAt": "2026-12-04T08:00:00.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Reliance Industries News - Reliance Industries Announcement, Latest News on Reliance Industries - The Economic Times",
+     "url": "https://economictimes.indiatimes.com/reliance-industries-ltd/stocksupdate/companyid-13215.cms",
+     "publisher": "economictimes.indiatimes.com",
+     "publishedAt": "2026-12-03T00:00:00.000Z",
+     "source": "tavily",
+     "snippet": "# Reliance Industries News\n## Defence, satellites and chips: Where could Mukesh Ambani's next $100 billion growth opportunity lie?\nIndian equity benchmarks ended mixed on Tuesday as Sebi’s revised closing auction session (CAS) underwent its first weekly expiry-day test. Sensex pl",
+     "text": "# Reliance Industries News\n## Defence, satellites and chips: Where could Mukesh Ambani's next $100 billion growth opportunity lie?\nIndian equity benchmarks ended mixed on Tuesday as Sebi’s revised closing auction session (CAS) underwent its first weekly expiry-day test. Sensex plunged over 600 points before recovering most losses, while Nifty briefly surged 135 points past 26,050 before giving up much of its gains.\n\nReliance Industries shares fall 15% in 2026, but can they bounce back in 2027? Nomura lists key triggers for a rebound\n\nReliance Industries shares have fallen over 15% in 2026, erasing more than Rs 3 lakh crore in investor wealth. However, Nomura has named the stock among its top picks for 2027, citing potential triggers such as a Jio tariff hike, stronger refining margins, new energy capacity additions and a recovery in retail, supported by improving consumption sentiment across India. [...] \n## F&O Talk: 25,500 remains crucial support for Nifty, says Sudeep Shah; gives RIL, HDFC Bank strategy\nThe Sensex and Nifty extended their rally as a stronger rupee, record foreign inflows and gains in banking stocks boosted sentiment. Analysts expect the bullish trend to continue but see possible near-term consolidation as technical indicators approach overbought levels.\n\nReliance Industries promoters buy 4.26 lakh shares from open market; stock up 14% in 1 month\n\nPromoter group entities of Reliance Industries bought a combined 4.26 lakh shares through open-market transactions on November 16. The purchases come as RIL shares have rebounded nearly 14% in a month. The stock's recovery follows strong Q2 results and positive brokerage outlook.\n\nPaytm, Mobikwik, Pine Labs shares slide on UPI MDR delay report [...] \n## Reliance Industries share rebound is not over yet, says"
+    },
+    {
+     "title": "Reliance Industries (NSEI:RELIANCE) Stock May Be Fully Priced On Earnings",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRlhXRlZ5bXFnWllJcVgyUW9rQTlvYkM4VUdxa01UcWp1MVo5NlVRN0REeWpsd294ZkJoTFB4SlIxOGIwUk1VUnFOYkhHbUl4VzRLZWM1SkVsY0hHWktlbEhKcDhpY0xXSHp5VGlBR25ZbnNKbkt6QUJuWVFiSmlIU3BxY1VtdGxaS0I5WHdjelRCQ09RT0YxQnJpM2tIblBYT1dOYWtpZElBMW92Sk1YdVlSX3JIeHE3d2F4Q2hMZXR3T2tqbWhYZm53ZjNwLTJnR1dzLThseFRTZUpK0gHiAUFVX3lxTE1RMnZfaVBVR043MTJkemFkZEw3VUFqYlc3eFJ5Vl9ERXdiVjBrb3VfQ0hFVmZlQjF4MWhsOFNLOHhZV3RFN0JSc3NhNlVYTURaQzdqTFBWTlNJZVpqVTNGRm1JWjVsd1o0dW9wZzFmOEJCSEE4SjJrZ0pXLVBTRi02WTUyVjZfbXdDVFpYWWJZblE3OEhSdUhwU2U5NUpFelhyRG9BX1JPUVVpWXhONkxSUW14bHBjVlRGMGRtWldzVWNzVV90YkJzUEdyTTY3dzE2NVhwYlNneUNSM1hZbDdJbHc?oc=5",
+     "publisher": "Simply Wall St",
+     "publishedAt": "2026-11-28T08:00:00.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Reliance Industries Promoters Buy 4.26 Lakh Shares as Stock Rebounds 14% in a Month",
+     "url": "https://www.kotakneo.com/news/stocks/reliance-industries-promoters-buy-426000-shares",
+     "publisher": "kotakneo.com",
+     "publishedAt": "2026-11-20T11:56:34.000Z",
+     "source": "tavily",
+     "snippet": "# Reliance Industries Promoters Buy 4.26 Lakh Shares as Stock Rebounds Nearly 14% in a Month\nAdd Preferred News SourceAdd Preferred News SourceReliance Industries Promoters Buy 4.26 Lakh Shares as Stock Rebounds Nearly 14% in a Month \n\nReliance Industries' promoter entities have ",
+     "text": "# Reliance Industries Promoters Buy 4.26 Lakh Shares as Stock Rebounds Nearly 14% in a Month\nAdd Preferred News SourceAdd Preferred News SourceReliance Industries Promoters Buy 4.26 Lakh Shares as Stock Rebounds Nearly 14% in a Month \n\nReliance Industries' promoter entities have purchased 4.26 lakh shares as the stock stages a recovery. The buying coincides with stronger quarterly earnings and follows Jio Platforms' record IPO, while the promoter group's overall holding remains above 50%.\n\nReliance Industries' promoter group has stepped up its share purchases, acquiring 4.26 lakh shares through open-market transactions on 16 November, according to National Stock Exchange (NSE) data. The buying comes as the stock regains ground following a prolonged decline from its January high. [...] \n## Reliance Share Price: Recovery Gains Momentum\nReliance Industries shares have climbed nearly 14% in the past month, clawing back some of their earlier losses. Friday's close stood at ₹1,375.10. Yet the stock remains 14.6% below its 52-week high of ₹1,611.20, reached on 5 January 2026. Its recent recovery has revived interest in the earnings outlook. Strong September-quarter results have lent further support to investor sentiment, although the January peak remains some distance away. The rebound, therefore, has only partly erased the earlier slide. [...] \n\n## Earnings Strength Provides Support\nReliance reported a consolidated net profit attributable to shareholders of ₹25,548 crore for the September quarter, marking a 41% year-on-year increase from ₹18,165 crore. Revenue from operations climbed to ₹3.32 lakh crore, compared with ₹2.58 lakh crore in the year-ago quarter.\n\nOn a sequential basis, profit increased 27%, while revenue advanced 6%. Earnings before interest, taxes, depreciation"
+    },
+    {
+     "title": "Reliance Industries Stock: ₹1,384 Target In Sight? What Should Investors Do? | Business News",
+     "url": "https://www.youtube.com/watch?v=cnR3hbN3d6g",
+     "publisher": "youtube.com",
+     "publishedAt": "2026-11-17T00:00:00.000Z",
+     "source": "tavily",
+     "snippet": "# Reliance Industries Stock: ₹1,384 Target In Sight? What Should Investors Do? / Business News\nGet 90 days of ET Now Pro, absolutely free. Activate your trial here: \n\nReliance Industries is in focus after a sharp rally from around ₹1,155 to nearly ₹1,370 in recent weeks. An inves",
+     "text": "# Reliance Industries Stock: ₹1,384 Target In Sight? What Should Investors Do? / Business News\nGet 90 days of ET Now Pro, absolutely free. Activate your trial here: \n\nReliance Industries is in focus after a sharp rally from around ₹1,155 to nearly ₹1,370 in recent weeks. An investor with an entry price of ₹1,323 seeks a short-term trading strategy, including a target, stop loss and holding period.\n\nThe analyst suggests a target of ₹1,384 and a stop loss of ₹1,340, while highlighting Reliance's resilience as a large-cap stock. Can RIL extend its recent gains, or should investors be cautious after the rally?\n\n#etnow #relianceindustries #ril #relianceshare #reliancestock #stockmarket #stockmarketindia #sharemarket #investing\n\ncontrol your money with economic times now. [...] \n\nYouTube Channel -    / @etnow  \n\nSubscribe To ET Now For Latest Updates On Stocks Market News , Business News, Company News, IPO & More | \n\nSubscribe Now To Our Network Channels :-\nET Now Swadesh:    / etnowswadesh  \nTimes Now: \n\nSocial Media Links :-\nTwitter - \nFacebook - \n \nWebsite - \nDownload our App for Breaking News: \n\nFollow us on Google News for latest updates\nET Now: \nTimes Now Navbharat:  \nTimes Now : \nZoom:\n- Author: ET Now\n- Channel: \n- Published: 2026-11-17\n- View count: 713 views [...] \n\n## Transcript\nWelcome back. We're answering your stock specific question and let's move on. WhatsApp question coming in from Sep from Maharashtra. The stock is Reliance. Uh entry price is 1323. Uh he wants a target price. I think it's a short-term outlook definitely. Um uh he mean short-term do you could you recommend a target for him and for how long you think uh this can be held with a stop loss of course. Okay Kavita firstly uh firstly the stop loss comes in at 1340 target would be 1384 one needs to k"
+    }
+   ],
+   "sources": [
+    {
+     "source": "google-news",
+     "ok": true,
+     "count": 15,
+     "ms": 796
+    },
+    {
+     "source": "tavily",
+     "ok": true,
+     "count": 8,
+     "ms": 4719
+    }
+   ],
+   "aliases": [
+    "Reliance Industries",
+    "Reliance",
+    "RELIANCE"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:46:10.750Z",
+  "asOf": "2026-12-11T19:00:52.000Z"
+ }
+}

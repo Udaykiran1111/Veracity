@@ -1,0 +1,35 @@
+{
+ "path": "/api/company/search?q=apple",
+ "status": 200,
+ "body": {
+  "success": true,
+  "results": [
+   {
+    "symbol": "AAPL",
+    "name": "Apple Inc.",
+    "quoteType": "EQUITY",
+    "exchange": "NASDAQ",
+    "sector": "Technology",
+    "industry": "Consumer Electronics",
+    "currency": "USD",
+    "price": 338.65,
+    "changePercent": -0.81422216,
+    "alsoListedOn": []
+   },
+   {
+    "symbol": "APLE",
+    "name": "Apple Hospitality REIT, Inc.",
+    "quoteType": "EQUITY",
+    "exchange": "NYSE",
+    "sector": "Real Estate",
+    "industry": "REIT—Hotel & Motel",
+    "currency": "USD",
+    "price": 19.86,
+    "changePercent": 0.25240356,
+    "alsoListedOn": []
+   }
+  ],
+  "hints": [],
+  "source": "Yahoo Finance"
+ }
+}

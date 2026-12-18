@@ -1,0 +1,132 @@
+{
+ "path": "/api/stocks/AAPL/news",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "symbol": "AAPL",
+   "items": [
+    {
+     "title": "Nvidia Got Cut in Half. The S 500 Barely Flinched",
+     "url": "https://finance.yahoo.com/news/nvidia-got-cut-half-500-231501550.html",
+     "publisher": "etf.com",
+     "publishedAt": "2026-12-11T23:15:01.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/weekly-wrap-bitcoin-struggles-continue-221700279.html",
+     "publisher": "CryptoProwl",
+     "publishedAt": "2026-12-11T22:17:00.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
+     "url": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html",
+     "publisher": "TipRanks",
+     "publishedAt": "2026-12-11T21:12:00.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
+     "url": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html",
+     "publisher": "Yahoo Finance",
+     "publishedAt": "2026-12-11T20:39:25.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Amazon makes bold move that could change how you use Alexa",
+     "url": "https://finance.yahoo.com/technology/ai/articles/amazon-makes-bold-move-could-203700715.html",
+     "publisher": "TheStreet",
+     "publishedAt": "2026-12-11T20:37:00.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-sells-four-factor-193320959.html",
+     "publisher": "24/7 Wall St.",
+     "publishedAt": "2026-12-11T19:33:20.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Apple’s Siri settlement isn’t the only payout closing soon—here are 6 more big ones you might qualify for",
+     "url": "https://finance.yahoo.com/small-business/articles/apple-siri-settlement-isn-t-185411263.html",
+     "publisher": "Fortune",
+     "publishedAt": "2026-12-11T18:54:11.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Jim Cramer Calls Intel His “Biggest Investing Mistake of 2026”",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-intel-biggest-183310669.html",
+     "publisher": "24/7 Wall St.",
+     "publishedAt": "2026-12-11T18:33:10.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Apple Market Cap Hits $5 Trillion, Could Hold Top Spot For Years",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/apple-market-cap-hits-5-182252769.html",
+     "publisher": "24/7 Wall St.",
+     "publishedAt": "2026-12-11T18:22:52.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Tim Cook and Seven Insiders Sold $167.5 Million in Apple Stock Amid Growing Industry Fears Cupertino Finally Lost Its Mojo in the AI Race",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tim-cook-seven-insiders-sold-175739583.html",
+     "publisher": "24/7 Wall St.",
+     "publishedAt": "2026-12-11T17:57:39.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "Meta Stock Jumps As JPMorgan Names It Among Top Internet Picks For 2027, Muse Tops EU App Store Charts",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-jumps-jpmorgan-names-173050467.html",
+     "publisher": "Stocktwits",
+     "publishedAt": "2026-12-11T17:30:50.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "31% of Berkshire's Portfolio Is Invested in Apple and Alphabet. Here's the Better Buy for 2027.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/31-berkshires-portfolio-invested-apple-172002525.html",
+     "publisher": "Motley Fool",
+     "publishedAt": "2026-12-11T17:20:02.000Z",
+     "source": "yahoo",
+     "snippet": null
+    },
+    {
+     "title": "She Stays in Her Own Home at 84 With a Robot Companion on the Counter and a Medicaid-Paid Aide, Avoiding the Nursing Home. After She Dies, the State Bills Her Estate $120,000 for the Care at Home",
+     "url": "https://finance.yahoo.com/healthcare/articles/she-stays-her-own-home-171838445.html",
+     "publisher": "24/7 Wall St.",
+     "publishedAt": "2026-12-11T17:18:38.000Z",
+     "source": "yahoo",
+     "snippet": null
+    }
+   ],
+   "sources": [
+    {
+     "source": "yahoo",
+     "ok": true,
+     "count": 13,
+     "ms": 468
+    }
+   ],
+   "aliases": [
+    "Apple",
+    "AAPL"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:45:42.678Z",
+  "asOf": "2026-12-11T23:15:01.000Z"
+ }
+}

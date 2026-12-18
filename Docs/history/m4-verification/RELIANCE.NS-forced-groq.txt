@@ -1,0 +1,74 @@
+{"ts":"2026-12-11T20:28:06.194Z","level":"warn","event":"universe.list_fallback","message":"nifty50.csv: file not found; using the bundled best-effort nifty50 list","file":"nifty50.csv"}
+{"ts":"2026-12-11T20:28:06.196Z","level":"warn","event":"universe.list_fallback","message":"niftynext50.csv: file not found; using the bundled best-effort niftynext50 list","file":"niftynext50.csv"}
+{"ts":"2026-12-11T20:28:06.196Z","level":"warn","event":"universe.list_fallback","message":"sp500.csv: file not found; using the bundled best-effort sp500 list","file":"sp500.csv"}
+FORCED FAILURE: primary tier gemini:gemini-2.5-flash will return HTTP 503 on every attempt (and so will the Gemini fallback model)
+    LOG {"ts":"2026-12-11T20:28:08.171Z","level":"warn","event":"llm.attempt","tier":"gemini","model":"gemini-2.5-flash","attempt":1,"outcome":"retryable","httpStatus":503,"code":null,"ms":1}
+    LOG {"ts":"2026-12-11T20:28:08.577Z","level":"warn","event":"llm.attempt","tier":"gemini","model":"gemini-2.5-flash","attempt":2,"outcome":"retryable","httpStatus":503,"code":null,"ms":1}
+    LOG {"ts":"2026-12-11T20:28:09.384Z","level":"warn","event":"llm.attempt","tier":"gemini","model":"gemini-2.5-flash","attempt":3,"outcome":"retryable","httpStatus":503,"code":null,"ms":0}
+    LOG {"ts":"2026-12-11T20:28:09.384Z","level":"warn","event":"llm.tier_exhausted","tier":"gemini","model":"gemini-2.5-flash"}
+    LOG {"ts":"2026-12-11T20:28:09.385Z","level":"warn","event":"llm.attempt","tier":"gemini","model":"gemini-3.5-flash-lite","attempt":1,"outcome":"retryable","httpStatus":503,"code":null,"ms":1}
+    LOG {"ts":"2026-12-11T20:28:09.945Z","level":"warn","event":"llm.attempt","tier":"gemini","model":"gemini-3.5-flash-lite","attempt":2,"outcome":"retryable","httpStatus":503,"code":null,"ms":0}
+    LOG {"ts":"2026-12-11T20:28:10.817Z","level":"warn","event":"llm.attempt","tier":"gemini","model":"gemini-3.5-flash-lite","attempt":3,"outcome":"retryable","httpStatus":503,"code":null,"ms":0}
+    LOG {"ts":"2026-12-11T20:28:10.818Z","level":"warn","event":"llm.tier_exhausted","tier":"gemini","model":"gemini-3.5-flash-lite"}
+    LOG {"ts":"2026-12-11T20:28:13.124Z","level":"info","event":"llm.attempt","tier":"groq","model":"openai/gpt-oss-120b","attempt":1,"outcome":"ok","ms":2306}
+    LOG {"ts":"2026-12-11T20:28:13.135Z","level":"warn","event":"llm.attempt","tier":"gemini","model":"gemini-2.5-flash","attempt":1,"outcome":"retryable","httpStatus":503,"code":null,"ms":0}
+    LOG {"ts":"2026-12-11T20:28:13.562Z","level":"warn","event":"llm.attempt","tier":"gemini","model":"gemini-2.5-flash","attempt":2,"outcome":"retryable","httpStatus":503,"code":null,"ms":0}
+    LOG {"ts":"2026-12-11T20:28:14.295Z","level":"warn","event":"llm.attempt","tier":"gemini","model":"gemini-2.5-flash","attempt":3,"outcome":"retryable","httpStatus":503,"code":null,"ms":0}
+    LOG {"ts":"2026-12-11T20:28:14.296Z","level":"warn","event":"llm.tier_exhausted","tier":"gemini","model":"gemini-2.5-flash"}
+    LOG {"ts":"2026-12-11T20:28:14.296Z","level":"warn","event":"llm.attempt","tier":"gemini","model":"gemini-3.5-flash-lite","attempt":1,"outcome":"retryable","httpStatus":503,"code":null,"ms":0}
+    LOG {"ts":"2026-12-11T20:28:14.746Z","level":"warn","event":"llm.attempt","tier":"gemini","model":"gemini-3.5-flash-lite","attempt":2,"outcome":"retryable","httpStatus":503,"code":null,"ms":0}
+    LOG {"ts":"2026-12-11T20:28:15.682Z","level":"warn","event":"llm.attempt","tier":"gemini","model":"gemini-3.5-flash-lite","attempt":3,"outcome":"retryable","httpStatus":503,"code":null,"ms":0}
+    LOG {"ts":"2026-12-11T20:28:15.683Z","level":"warn","event":"llm.tier_exhausted","tier":"gemini","model":"gemini-3.5-flash-lite"}
+    LOG {"ts":"2026-12-11T20:28:19.823Z","level":"info","event":"llm.attempt","tier":"groq","model":"openai/gpt-oss-120b","attempt":1,"outcome":"ok","ms":4140}
+
+====================================================================================================
+RELIANCE.NS  (83 evidence items: 81 ok, 0 unavailable, 2 n/m|n/a|n/c; isBank=false; 13550 ms)
+inputs: {"stats":"ok","about":"ok","fundamentals":"ok","income":"ok","balance":"ok","cashflow":"ok","chart":"ok","peers":"ok","news":"ok"}
+SECTIONS: profile=ok(5/5)  quote=ok(9/9)  valuation=partial(8/9)  profitability=ok(12/12)  growth=partial(4/5)  leverage=ok(5/5)  liquidity=ok(4/4)  cashflow=ok(6/6)  dividends=ok(3/3)  ownership=ok(3/3)  momentum=ok(7/7)  peers=ok(4/4)  news=ok(11/11)
+
+RULES (DRAFT)
+  ID  rule                                               value        signal  eff.w   evidence id
+  V1  P/E relative to industry peers                               -  not comparable  0.080  valuation.pe_vs_peers
+  V2  P/E (absolute, wide band)                               21.172             0  0.040  valuation.pe_ttm
+  V3  Free-cash-flow yield (TTM FCF / market cap)               0.68            -1  0.080  valuation.fcf_yield
+  P0  Trailing earnings per share is positive                  60.68             0  0.057  valuation.eps_ttm
+  P1  Net profit margin (TTM)                                  6.848             0  0.057  profitability.net_margin
+  P2  Return on equity (TTM)                                   8.759             0  0.057  profitability.roe
+  P3  Operating margin change vs previous fiscal year          -0.18             0  0.029  profitability.operating_margin_change_pp
+  G1  Revenue growth, latest fiscal year vs previous            9.59            +1  0.060  growth.revenue_yoy
+  G2  Net income growth, latest fiscal year vs previous        15.98            +1  0.060  growth.net_income_yoy
+  G3  Revenue CAGR over 3 fiscal years                             -  not comparable  0.030  growth.revenue_cagr_3y
+  L1  Net debt / EBITDA                                        0.598            +1  0.040  leverage.net_debt_to_ebitda
+  L2  Debt / equity                                             0.44            +1  0.020  leverage.debt_to_equity
+  L3  Interest coverage (operating income / interest exp        5.05            +1  0.040  leverage.interest_coverage
+  Q1  Current ratio                                            1.135             0  0.033  liquidity.current_ratio
+  Q2  Cash / total debt                                        0.697             0  0.017  liquidity.cash_to_debt
+  C1  Free-cash-flow margin                                     6.55             0  0.075  cashflow.fcf_margin
+  C2  Cash conversion (operating cash flow / net income)       2.378            +1  0.075  cashflow.cash_conversion
+  M1  Price vs 200-day average                                 -2.92             0  0.067  momentum.price_vs_sma200_pct
+  M2  Price return, last 12 months                            -17.23            -1  0.033  momentum.return_12m
+  N1  Headline tone                                            0.067             0  0.050  news.tone
+CATEGORY SCORES: valuation=-0.67  profitability=0  growth=1  leverage=1  liquidity=0  cashflow=0.5  momentum=-0.33  news=0
+
+DRAFT VERDICT: HOLD   score=0.16   confidence=0.66 (High) = completeness 0.89 x agreement 0.75
+
+NARRATIVE: status=partial  answered by groq:openai/gpt-oss-120b  generations=2  claims=9 rejected=1
+  1. Reliance Industries operates in the Energy sector, specifically Oil & Gas Refining & Marketing, and employs 419,911 full‑time staff in India.
+     evidence: profile.sector, profile.industry, profile.country, profile.employees
+  2. The company’s shares trade on the NSE at INR 1,284.7, a 0.46% increase from the previous close of INR 1,278.8, with a market capitalisation of INR 17.39 lakh crore.
+     evidence: quote.price, quote.change_pct, quote.previous_close, quote.market_cap
+  3. Reliance’s trailing twelve‑month EPS is INR 60.68, giving a P/E of 21.172x, while the forward P/E is 17.524x.
+     evidence: valuation.eps_ttm, valuation.pe_ttm, valuation.forward_pe
+  4. The firm’s valuation multiples include a price‑to‑book of 1.841x, price‑to‑sales of 1.45x, EV/EBITDA of 11.603x, and a PEG ratio of 2.48x.
+     evidence: valuation.price_to_book, valuation.price_to_sales, valuation.ev_to_ebitda, valuation.peg
+  5. Profitability metrics show a gross margin of 32%, operating margin of 11.22% (TTM) and 11.48% for FY2026, net profit margin of 6.85%, and an ROE of 8.76%.
+     evidence: profitability.gross_margin, profitability.operating_margin, profitability.operating_margin_fy, profitability.net_margin, profitability.roe
+  6. Revenue for FY2026 was INR 10.57 lakh crore, up 9.59% YoY, while net income reached INR 80,775 crore, a 15.98% YoY increase.
+     evidence: profitability.revenue_fy, growth.revenue_yoy, profitability.net_income_fy, growth.net_income_yoy
+  7. Leverage is moderate with total debt of INR 3.98 lakh crore, net debt of INR 1.21 lakh crore, a debt‑to‑equity ratio of 0.44x, and net‑debt‑to‑EBITDA of 0.598x.
+     evidence: leverage.total_debt, leverage.net_debt, leverage.debt_to_equity, leverage.net_debt_to_ebitda
+  8. Free cash flow for FY2026 was INR 69,197 crore, yielding a free‑cash‑flow margin of 6.55% and a cash‑conversion ratio of 2.378x.
+     evidence: cashflow.fcf_fy, cashflow.fcf_margin, cashflow.cash_conversion
+  9. A MarketWatch headline reported that Reliance Industries climbed on Friday, out‑performing competitors.
+     evidence: news.headline_1
+  REJECTED: "Liquidity is adequate, reflected by a current ratio of 1.135x, quick ratio of 0.571x, and cash holdings of INR 2.77 lakh crore covering about 70% of total debt."  <- number(s) not in the cited evidence: 70%

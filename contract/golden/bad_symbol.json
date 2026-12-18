@@ -1,0 +1,9 @@
+{
+ "path": "/api/stocks/%24%24%24/stats",
+ "status": 400,
+ "body": {
+  "success": false,
+  "code": "BAD_SYMBOL",
+  "message": "Invalid symbol"
+ }
+}

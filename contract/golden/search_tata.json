@@ -1,0 +1,73 @@
+{
+ "path": "/api/company/search?q=tata",
+ "status": 200,
+ "body": {
+  "success": true,
+  "results": [
+   {
+    "symbol": "TCS.NS",
+    "name": "TATA CONSULTANCY SERV LT",
+    "quoteType": "EQUITY",
+    "exchange": "NSE",
+    "sector": "Technology",
+    "industry": "Information Technology Services",
+    "currency": "INR",
+    "price": 2646.6,
+    "changePercent": -0.88011676,
+    "alsoListedOn": []
+   },
+   {
+    "symbol": "TATASTEEL.NS",
+    "name": "TATA STEEL LIMITED",
+    "quoteType": "EQUITY",
+    "exchange": "NSE",
+    "sector": "Basic Materials",
+    "industry": "Steel",
+    "currency": "INR",
+    "price": 161.3,
+    "changePercent": -0.53034073,
+    "alsoListedOn": []
+   },
+   {
+    "symbol": "TMPV.NS",
+    "name": "TATA MOTORS PASS VEH LTD",
+    "quoteType": "EQUITY",
+    "exchange": "NSE",
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Manufacturers",
+    "currency": "INR",
+    "price": 266.65,
+    "changePercent": 3.352711,
+    "alsoListedOn": []
+   },
+   {
+    "symbol": "TATAELXSI.NS",
+    "name": "TATA ELXSI LIMITED",
+    "quoteType": "EQUITY",
+    "exchange": "NSE",
+    "sector": "Technology",
+    "industry": "Software—Application",
+    "currency": "INR",
+    "price": 3915,
+    "changePercent": -2.9547358,
+    "alsoListedOn": []
+   },
+   {
+    "symbol": "TMCV.NS",
+    "name": "TATA MOTORS LIMITED",
+    "quoteType": "EQUITY",
+    "exchange": "NSE",
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Manufacturers",
+    "currency": "INR",
+    "price": 426,
+    "changePercent": 2.2563596,
+    "alsoListedOn": []
+   }
+  ],
+  "hints": [
+   "Tata Motors now trades as two separate listings: TMPV (passenger vehicles) and TMCV (commercial vehicles). Pick the one you want to research."
+  ],
+  "source": "Yahoo Finance"
+ }
+}

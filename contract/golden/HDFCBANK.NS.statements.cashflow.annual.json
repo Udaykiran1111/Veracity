@@ -1,0 +1,83 @@
+{
+ "path": "/api/stocks/HDFCBANK.NS/statements?type=cashflow&period=annual",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "kind": "cashflow",
+   "period": "annual",
+   "currency": "INR",
+   "priceCurrency": "INR",
+   "rows": [
+    {
+     "periodEnd": "2026-03-31",
+     "fiscalYear": "2026",
+     "values": {
+      "operatingCashFlow": 1118559900000,
+      "capitalExpenditure": 52783600000,
+      "freeCashFlow": 1065776300000,
+      "dividendsPaid": 219070200000,
+      "commonStockRepurchased": null,
+      "repaymentOfDebt": 1701295800000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-03-31",
+     "fiscalYear": "2025",
+     "values": {
+      "operatingCashFlow": 1195617400000,
+      "capitalExpenditure": 66397300000,
+      "freeCashFlow": 1129220100000,
+      "dividendsPaid": 158058100000,
+      "commonStockRepurchased": null,
+      "repaymentOfDebt": 1463100800000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2024-03-31",
+     "fiscalYear": "2024",
+     "values": {
+      "operatingCashFlow": 1022322400000,
+      "capitalExpenditure": 53838000000,
+      "freeCashFlow": 968484400000,
+      "dividendsPaid": 86617100000,
+      "commonStockRepurchased": 2300000000,
+      "repaymentOfDebt": 1400297900000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2023-03-31",
+     "fiscalYear": "2023",
+     "values": {
+      "operatingCashFlow": 477200600000,
+      "capitalExpenditure": 43620300000,
+      "freeCashFlow": 433580300000,
+      "dividendsPaid": 86394300000,
+      "commonStockRepurchased": null,
+      "repaymentOfDebt": 558113600000
+     },
+     "meta": {},
+     "flags": {}
+    }
+   ],
+   "fields": [
+    "operatingCashFlow",
+    "capitalExpenditure",
+    "freeCashFlow",
+    "dividendsPaid",
+    "commonStockRepurchased",
+    "repaymentOfDebt"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:46:20.985Z",
+  "asOf": "2026-03-31"
+ }
+}

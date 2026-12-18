@@ -1,0 +1,63 @@
+# secrets (never commit)
+.env
+.env.*
+*.pem
+*.key
+
+# dependencies / build output
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+src/generated/
+
+# logs and runtime scratch
+*.log
+logs/
+server-runner.log
+backend/test_output.json
+backend/test_raw.json
+
+# stray artifacts
+/\{
+.DS_Store
+Thumbs.db
+
+# editor / local tooling
+.vscode/
+.idea/
+.claude/
+
+# scratch run logs
+*-run.txt
+
+# python backend
+backend/.venv/
+backend/.env
+backend/data/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+py-run.txt
+py-err.txt
+py.pid
+vite.pid
+vite-err.txt
+vite-run.txt
+*.err
+*.log
+.coverage
+
+# demo recording
+frontend/e2e/.demo-out/
+Docs/media/*.mp4
+
+# local runtime files, raw recordings, browser-test output
+.venv/
+.pid_*
+*.pid
+Docs/screenshots/
+Docs/media/*.webm

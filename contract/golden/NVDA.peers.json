@@ -1,0 +1,85 @@
+{
+ "path": "/api/stocks/NVDA/peers",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "symbol": "NVDA",
+   "target": {
+    "symbol": "NVDA",
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "marketCap": 3070200119296
+   },
+   "matchLevel": "industry",
+   "basis": "universe",
+   "universeReviewed": "2026-12-11",
+   "peers": [
+    {
+     "symbol": "AVGO",
+     "name": "Broadcom Inc.",
+     "sector": "Technology",
+     "industry": "Semiconductors",
+     "marketCap": 1658072596480,
+     "currency": "USD",
+     "exchange": "NasdaqGS",
+     "price": 350.8,
+     "changePercent": 8.72125,
+     "pe": 37.679913
+    },
+    {
+     "symbol": "MU",
+     "name": "Micron Technology, Inc.",
+     "sector": "Technology",
+     "industry": "Semiconductors",
+     "marketCap": 854514663424,
+     "currency": "USD",
+     "exchange": "NasdaqGS",
+     "price": 756.75,
+     "changePercent": 6.619043,
+     "pe": 9.548896
+    },
+    {
+     "symbol": "AMD",
+     "name": "Advanced Micro Devices, Inc.",
+     "sector": "Technology",
+     "industry": "Semiconductors",
+     "marketCap": 686355709952,
+     "currency": "USD",
+     "exchange": "NasdaqGS",
+     "price": 420.28,
+     "changePercent": 3.1488492,
+     "pe": 87.014496
+    },
+    {
+     "symbol": "INTC",
+     "name": "Intel Corporation",
+     "sector": "Technology",
+     "industry": "Semiconductors",
+     "marketCap": 288949960704,
+     "currency": "USD",
+     "exchange": "NasdaqGS",
+     "price": 54.65,
+     "changePercent": 2.5713265,
+     "pe": null
+    },
+    {
+     "symbol": "TXN",
+     "name": "Texas Instruments Incorporated",
+     "sector": "Technology",
+     "industry": "Semiconductors",
+     "marketCap": 252922494976,
+     "currency": "USD",
+     "exchange": "NasdaqGS",
+     "price": 275.85,
+     "changePercent": 2.2461903,
+     "pe": 35.006344
+    }
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:45:49.862Z",
+  "asOf": null
+ }
+}

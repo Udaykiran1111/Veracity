@@ -1,0 +1,133 @@
+{
+ "path": "/api/stocks/NVDA/statements?type=balance&period=annual",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "kind": "balance",
+   "period": "annual",
+   "currency": "USD",
+   "priceCurrency": "USD",
+   "rows": [
+    {
+     "periodEnd": "2026-01-31",
+     "fiscalYear": "2026",
+     "values": {
+      "cashAndCashEquivalents": 10605000000,
+      "cashAndShortTermInvestments": 62556000000,
+      "netReceivables": 38466000000,
+      "inventory": 21403000000,
+      "totalCurrentAssets": 125605000000,
+      "totalAssets": 206803000000,
+      "accountPayables": 9812000000,
+      "shortTermDebt": 999000000,
+      "longTermDebt": 7469000000,
+      "totalDebt": 11040000000,
+      "totalLiabilities": 49510000000,
+      "totalEquity": 157293000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-01-31",
+     "fiscalYear": "2025",
+     "values": {
+      "cashAndCashEquivalents": 8589000000,
+      "cashAndShortTermInvestments": 43210000000,
+      "netReceivables": 23065000000,
+      "inventory": 10080000000,
+      "totalCurrentAssets": 80126000000,
+      "totalAssets": 111601000000,
+      "accountPayables": 6310000000,
+      "shortTermDebt": null,
+      "longTermDebt": 8463000000,
+      "totalDebt": 9982000000,
+      "totalLiabilities": 32274000000,
+      "totalEquity": 79327000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2024-01-31",
+     "fiscalYear": "2024",
+     "values": {
+      "cashAndCashEquivalents": 7280000000,
+      "cashAndShortTermInvestments": 25984000000,
+      "netReceivables": 9999000000,
+      "inventory": 5282000000,
+      "totalCurrentAssets": 44345000000,
+      "totalAssets": 65728000000,
+      "accountPayables": 2699000000,
+      "shortTermDebt": 1250000000,
+      "longTermDebt": 8459000000,
+      "totalDebt": 11056000000,
+      "totalLiabilities": 22750000000,
+      "totalEquity": 42978000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2023-01-31",
+     "fiscalYear": "2023",
+     "values": {
+      "cashAndCashEquivalents": 3389000000,
+      "cashAndShortTermInvestments": 13296000000,
+      "netReceivables": 3827000000,
+      "inventory": 5159000000,
+      "totalCurrentAssets": 23073000000,
+      "totalAssets": 41182000000,
+      "accountPayables": 1193000000,
+      "shortTermDebt": 1250000000,
+      "longTermDebt": 9703000000,
+      "totalDebt": 12031000000,
+      "totalLiabilities": 19081000000,
+      "totalEquity": 22101000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2022-01-31",
+     "fiscalYear": "2022",
+     "values": {
+      "cashAndCashEquivalents": null,
+      "cashAndShortTermInvestments": null,
+      "netReceivables": null,
+      "inventory": null,
+      "totalCurrentAssets": null,
+      "totalAssets": null,
+      "accountPayables": null,
+      "shortTermDebt": null,
+      "longTermDebt": null,
+      "totalDebt": null,
+      "totalLiabilities": null,
+      "totalEquity": null
+     },
+     "meta": {},
+     "flags": {}
+    }
+   ],
+   "fields": [
+    "cashAndCashEquivalents",
+    "cashAndShortTermInvestments",
+    "netReceivables",
+    "inventory",
+    "totalCurrentAssets",
+    "totalAssets",
+    "accountPayables",
+    "shortTermDebt",
+    "longTermDebt",
+    "totalDebt",
+    "totalLiabilities",
+    "totalEquity"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T03:27:55.191Z",
+  "asOf": "2026-01-31"
+ }
+}

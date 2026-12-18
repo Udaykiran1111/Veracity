@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens (Docs/DESIGN_SPEC.md §4). RGB triplets so Tailwind can apply alpha. */
+:root,
+[data-theme="dark"] {
+  --bg: 7 8 9;             /* #070809 near-black */
+  --surface: 15 16 18;     /* #0f1012 */
+  --surface-2: 24 25 28;   /* #18191c */
+  --border: 50 52 57;      /* #323439 */
+  --text: 232 234 237;     /* #e8eaed */
+  --text-muted: 154 160 166; /* #9aa0a6 */
+  --accent: 255 176 0;     /* #ffb000 amber */
+  --gain: 52 195 143;      /* #34c38f */
+  --loss: 255 107 107;     /* #ff6b6b */
+  --focus: 138 180 248;    /* #8ab4f8 */
+  --on-accent: 0 0 0;
+  color-scheme: dark;
+}
+[data-theme="light"] {
+  --bg: 255 255 255;
+  --surface: 246 247 249;  /* #f6f7f9 */
+  --surface-2: 236 239 243;/* #eceff3 */
+  --border: 218 221 227;   /* #dadde3 */
+  --text: 31 35 40;        /* #1f2328 */
+  --text-muted: 95 99 104; /* #5f6368 */
+  --accent: 143 84 0;      /* #8f5400, 6.2:1 on white */
+  --on-accent: 255 255 255;
+  --gain: 11 122 75;       /* #0b7a4b */
+  --loss: 197 34 31;       /* #c5221f */
+  --focus: 13 88 200;      /* #0d58c8, 6.5:1 on light surfaces */
+  color-scheme: light;
+}
+
+@layer base {
+  html { font-size: 13px; }
+  body { @apply bg-bg text-ink font-sans antialiased; font-variant-numeric: tabular-nums; }
+  /* every number, price, ticker and table cell is Plex Mono with tabular numerals */
+  td, time, kbd, code, .num, .tick { font-family: theme("fontFamily.mono"); font-variant-numeric: tabular-nums; }
+  th[scope="row"] { font-family: theme("fontFamily.sans"); }
+  h1, h2, h3 { font-family: theme("fontFamily.sans"); }
+  h2, h3 { text-transform: uppercase; letter-spacing: 0.08em; font-size: 11.5px; font-weight: 600; }
+  dt { text-transform: uppercase; letter-spacing: 0.05em; font-size: 10.5px; }
+  input, button, select, textarea { font-family: inherit; }
+  p.font-body, .font-body { font-family: theme("fontFamily.body"); }
+  .recharts-text, .recharts-surface text { font-family: theme("fontFamily.mono") !important; }
+  .recharts-tooltip-wrapper { font-family: theme("fontFamily.sans"); }
+  .num, table td.num, table th.num { font-variant-numeric: tabular-nums; font-family: theme("fontFamily.mono"); }
+  :focus-visible { outline: 2px solid rgb(var(--focus)); outline-offset: 2px; border-radius: 4px; }
+  ::selection { background: rgb(var(--accent) / 0.35); }
+  button, [role="button"], a { -webkit-tap-highlight-color: transparent; }
+}
+
+@layer components {
+  .panel { @apply bg-surface; }
+  .chip { @apply inline-flex items-center gap-1 bg-surface2 px-1.5 py-0.5 text-caption uppercase tracking-wider text-muted; }
+  .btn { @apply inline-flex items-center justify-center gap-1.5 bg-surface2 px-2.5 py-1 text-meta font-medium uppercase tracking-wider text-ink transition-colors hover:text-accent disabled:cursor-not-allowed disabled:opacity-60; }
+  .btn-primary { @apply bg-accent text-onaccent hover:text-onaccent hover:opacity-90; }
+  .tab { @apply whitespace-nowrap px-3 py-1.5 text-meta font-semibold uppercase tracking-wider text-muted border-b-2 border-transparent hover:text-ink; }
+  .tab .fkey { @apply mr-1.5 inline-block bg-surface2 px-1 text-accent; font-family: theme("fontFamily.mono"); }
+  .tab[aria-selected="true"] { @apply text-ink border-accent; }
+}
+
+/* Price tick flash (<= 400 ms). Disabled for reduced motion. */
+@keyframes flash-up { from { background-color: rgb(var(--gain) / 0.35); } to { background-color: transparent; } }
+@keyframes flash-down { from { background-color: rgb(var(--loss) / 0.35); } to { background-color: transparent; } }
+.flash-up { animation: flash-up 0.4s ease-out; }
+.flash-down { animation: flash-down 0.4s ease-out; }
+.skeleton { @apply animate-pulse rounded bg-surface2; }
+@media (prefers-reduced-motion: reduce) {
+  .flash-up, .flash-down { animation: none; }
+  .skeleton { animation: none; }
+  * { scroll-behavior: auto !important; transition: none !important; }
+}
+.sr-only-focusable:not(:focus) { @apply sr-only; }
+
+/* Horizontally scrollable table with edge shadows that appear only when there is more content to scroll to. */
+.scroll-x {
+  background-color: rgb(var(--surface));
+  overflow-x: auto;
+  background:
+    linear-gradient(to right, rgb(var(--surface)) 30%, transparent) left center,
+    linear-gradient(to left, rgb(var(--surface)) 30%, transparent) right center,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 0.35), transparent) left center,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 0.35), transparent) right center;
+  background-repeat: no-repeat;
+  background-size: 36px 100%, 36px 100%, 12px 100%, 12px 100%;
+  background-attachment: local, local, scroll, scroll;
+}
+
+/* No flash of unstyled text: the app is revealed only once the three Plex families are loaded (or after a 2.5 s safety timeout). */
+html:not(.fonts-ready) body { opacity: 0; }
+html.fonts-ready body { opacity: 1; transition: opacity 0.12s; }
+
+/* Ticker tape */
+@keyframes tape { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.tape-track { display: flex; width: max-content; animation: tape 60s linear infinite; }
+.tape:hover .tape-track { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .tape-track { animation: none; } .tape { overflow-x: auto; } }

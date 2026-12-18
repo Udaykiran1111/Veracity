@@ -1,0 +1,125 @@
+{
+ "path": "/api/stocks/AAPL/statements?type=cashflow&period=quarterly",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "kind": "cashflow",
+   "period": "quarterly",
+   "currency": "USD",
+   "priceCurrency": "USD",
+   "rows": [
+    {
+     "periodEnd": "2026-09-30",
+     "fiscalYear": "2026",
+     "values": {
+      "operatingCashFlow": 28101000000,
+      "capitalExpenditure": 2242000000,
+      "freeCashFlow": 25859000000,
+      "dividendsPaid": 3943000000,
+      "commonStockRepurchased": 24296000000,
+      "repaymentOfDebt": 1661000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2026-06-30",
+     "fiscalYear": "2026",
+     "values": {
+      "operatingCashFlow": 34369000000,
+      "capitalExpenditure": 2455000000,
+      "freeCashFlow": 31914000000,
+      "dividendsPaid": 4035000000,
+      "commonStockRepurchased": 25105000000,
+      "repaymentOfDebt": 232000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2026-03-31",
+     "fiscalYear": "2026",
+     "values": {
+      "operatingCashFlow": 28702000000,
+      "capitalExpenditure": 1971000000,
+      "freeCashFlow": 26731000000,
+      "dividendsPaid": 3822000000,
+      "commonStockRepurchased": 12288000000,
+      "repaymentOfDebt": 5751000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-12-31",
+     "fiscalYear": "2025",
+     "values": {
+      "operatingCashFlow": 53925000000,
+      "capitalExpenditure": 2373000000,
+      "freeCashFlow": 51552000000,
+      "dividendsPaid": 3921000000,
+      "commonStockRepurchased": 24701000000,
+      "repaymentOfDebt": 8074000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-09-30",
+     "fiscalYear": "2025",
+     "values": {
+      "operatingCashFlow": 29728000000,
+      "capitalExpenditure": 3242000000,
+      "freeCashFlow": 26486000000,
+      "dividendsPaid": 3862000000,
+      "commonStockRepurchased": 20132000000,
+      "repaymentOfDebt": 1185000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-06-30",
+     "fiscalYear": "2025",
+     "values": {
+      "operatingCashFlow": null,
+      "capitalExpenditure": null,
+      "freeCashFlow": null,
+      "dividendsPaid": null,
+      "commonStockRepurchased": null,
+      "repaymentOfDebt": null
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-03-31",
+     "fiscalYear": "2025",
+     "values": {
+      "operatingCashFlow": null,
+      "capitalExpenditure": null,
+      "freeCashFlow": null,
+      "dividendsPaid": null,
+      "commonStockRepurchased": null,
+      "repaymentOfDebt": null
+     },
+     "meta": {},
+     "flags": {}
+    }
+   ],
+   "fields": [
+    "operatingCashFlow",
+    "capitalExpenditure",
+    "freeCashFlow",
+    "dividendsPaid",
+    "commonStockRepurchased",
+    "repaymentOfDebt"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:45:43.837Z",
+  "asOf": "2026-09-30"
+ }
+}

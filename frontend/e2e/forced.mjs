@@ -1,0 +1,21 @@
+// node e2e/forced.mjs SYMBOL expect(narrative|unavailable)  (BASE env = frontend URL pointing at a backend with LLM_DEBUG_FAIL)
+import { chromium } from "playwright-core";
+import fs from "node:fs"; import path from "node:path"; import { fileURLToPath } from "node:url";
+const here = path.dirname(fileURLToPath(import.meta.url));
+const SHOTS = path.resolve(here, process.env.SHOTS_DIR || "../../Docs/screenshots/m5"); fs.mkdirSync(SHOTS, { recursive: true });
+const [sym, expect] = process.argv.slice(2); const BASE = process.env.BASE;
+const browser = await chromium.launch({ executablePath: "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe" });
+const page = await (await browser.newContext({ viewport: { width: 1440, height: 1000 } })).newPage();
+await page.goto(`${BASE}/stock/${sym}`, { waitUntil: "networkidle" });
+await page.waitForSelector("[data-testid=research-button]", { timeout: 40000 });
+await page.click("[data-testid=research-button]");
+await page.waitForSelector("[data-testid=recommendation]", { timeout: 150000 });
+const verdict = (await page.locator("[data-testid=verdict-badge]").innerText()).replace(/\s+/g, " ");
+const unavailable = await page.locator("[data-testid=narrative-unavailable]").count();
+const claims = await page.locator("[data-testid=narrative-claims] li").count();
+const retry = await page.getByRole("button", { name: /Retry narrative/ }).count();
+const steps = await page.locator("[data-testid=research-steps]").innerText();
+console.log(JSON.stringify({ sym, expect, verdict, unavailable, claims, retryButton: retry }));
+const pass = expect === "unavailable" ? unavailable === 1 && claims === 0 && retry === 1 && /BUY|HOLD|AVOID|INSUFFICIENT/.test(verdict) : unavailable === 0 && claims > 0;
+await page.screenshot({ path: path.join(SHOTS, `forced-${expect}-${sym}.png`), fullPage: false });
+await browser.close(); console.log(pass ? "PASS" : "FAIL"); process.exit(pass ? 0 : 1);

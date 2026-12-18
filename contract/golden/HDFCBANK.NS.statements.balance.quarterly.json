@@ -1,0 +1,113 @@
+{
+ "path": "/api/stocks/HDFCBANK.NS/statements?type=balance&period=quarterly",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "kind": "balance",
+   "period": "quarterly",
+   "currency": "INR",
+   "priceCurrency": "INR",
+   "rows": [
+    {
+     "periodEnd": "2026-03-31",
+     "fiscalYear": "2026",
+     "values": {
+      "cashAndCashEquivalents": 3650673900000,
+      "cashAndShortTermInvestments": null,
+      "netReceivables": 330247200000,
+      "inventory": null,
+      "totalCurrentAssets": null,
+      "totalAssets": 52621193200000,
+      "accountPayables": 653389400000,
+      "shortTermDebt": 1349648400000,
+      "longTermDebt": 5119434000000,
+      "totalDebt": 6643640400000,
+      "totalLiabilities": 43460498500000,
+      "totalEquity": 8167395600000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-09-30",
+     "fiscalYear": "2025",
+     "values": {
+      "cashAndCashEquivalents": 1594748700000,
+      "cashAndShortTermInvestments": null,
+      "netReceivables": 334584000000,
+      "inventory": null,
+      "totalCurrentAssets": null,
+      "totalAssets": 48978652000000,
+      "accountPayables": 287173900000,
+      "shortTermDebt": 1096054700000,
+      "longTermDebt": 4966363900000,
+      "totalDebt": 6062418600000,
+      "totalLiabilities": 40091569400000,
+      "totalEquity": 7903620600000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-06-30",
+     "fiscalYear": "2025",
+     "values": {
+      "cashAndCashEquivalents": 2146127800000,
+      "cashAndShortTermInvestments": null,
+      "netReceivables": null,
+      "inventory": null,
+      "totalCurrentAssets": null,
+      "totalAssets": 44560480400000,
+      "accountPayables": null,
+      "shortTermDebt": null,
+      "longTermDebt": 5996128100000,
+      "totalDebt": 5996128100000,
+      "totalLiabilities": 38929003400000,
+      "totalEquity": 5426340200000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-03-31",
+     "fiscalYear": "2025",
+     "values": {
+      "cashAndCashEquivalents": 3222323100000,
+      "cashAndShortTermInvestments": null,
+      "netReceivables": 323230700000,
+      "inventory": null,
+      "totalCurrentAssets": null,
+      "totalAssets": 48187671100000,
+      "accountPayables": 576840500000,
+      "shortTermDebt": 1306013100000,
+      "longTermDebt": 5866163200000,
+      "totalDebt": 7326106100000,
+      "totalLiabilities": 39564780100000,
+      "totalEquity": 7676891400000
+     },
+     "meta": {},
+     "flags": {}
+    }
+   ],
+   "fields": [
+    "cashAndCashEquivalents",
+    "cashAndShortTermInvestments",
+    "netReceivables",
+    "inventory",
+    "totalCurrentAssets",
+    "totalAssets",
+    "accountPayables",
+    "shortTermDebt",
+    "longTermDebt",
+    "totalDebt",
+    "totalLiabilities",
+    "totalEquity"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:46:21.480Z",
+  "asOf": "2026-03-31"
+ }
+}

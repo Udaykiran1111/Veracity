@@ -1,0 +1,13 @@
+{
+ "path": "/api/stocks/RELIANCE.NS/statements?type=cashflow&period=quarterly",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": null,
+  "status": "unavailable",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:46:12.011Z",
+  "asOf": null,
+  "reason": "Yahoo has no quarterly cash-flow statements for RELIANCE.NS (quarterly cash flow is often missing for Indian companies — try Annual)"
+ }
+}

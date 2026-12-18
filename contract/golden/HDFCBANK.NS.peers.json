@@ -1,0 +1,85 @@
+{
+ "path": "/api/stocks/HDFCBANK.NS/peers",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "symbol": "HDFCBANK.NS",
+   "target": {
+    "symbol": "HDFCBANK.NS",
+    "sector": "Financial Services",
+    "industry": "Banks - Regional",
+    "marketCap": 13392091807744
+   },
+   "matchLevel": "industry",
+   "basis": "universe",
+   "universeReviewed": "2026-12-11",
+   "peers": [
+    {
+     "symbol": "ICICIBANK.NS",
+     "name": "ICICI BANK LTD.",
+     "sector": "Financial Services",
+     "industry": "Banks - Regional",
+     "marketCap": 12030643798016,
+     "currency": "INR",
+     "exchange": "NSE",
+     "price": 1674,
+     "changePercent": 0.8433735,
+     "pe": 20.572693
+    },
+    {
+     "symbol": "SBIN.NS",
+     "name": "STATE BANK OF INDIA",
+     "sector": "Financial Services",
+     "industry": "Banks - Regional",
+     "marketCap": 10532134322176,
+     "currency": "INR",
+     "exchange": "NSE",
+     "price": 1141,
+     "changePercent": 0.92879254,
+     "pe": 11.646422
+    },
+    {
+     "symbol": "KOTAKBANK.NS",
+     "name": "KOTAK MAHINDRA BANK LTD",
+     "sector": "Financial Services",
+     "industry": "Banks - Regional",
+     "marketCap": 5178405158912,
+     "currency": "INR",
+     "exchange": "NSE",
+     "price": 520.5,
+     "changePercent": 2.0588236,
+     "pe": 24.119555
+    },
+    {
+     "symbol": "AXISBANK.NS",
+     "name": "AXIS BANK LIMITED",
+     "sector": "Financial Services",
+     "industry": "Banks - Regional",
+     "marketCap": 4572685795328,
+     "currency": "INR",
+     "exchange": "NSE",
+     "price": 1467.5,
+     "changePercent": 3.0547752,
+     "pe": 15.406824
+    },
+    {
+     "symbol": "PNB.NS",
+     "name": "PUNJAB NATIONAL BANK",
+     "sector": "Financial Services",
+     "industry": "Banks - Regional",
+     "marketCap": 1734859685888,
+     "currency": "INR",
+     "exchange": "NSE",
+     "price": 150.95,
+     "changePercent": -0.1521337,
+     "pe": 7.6045337
+    }
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:46:20.500Z",
+  "asOf": null
+ }
+}

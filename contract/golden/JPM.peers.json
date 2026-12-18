@@ -1,0 +1,61 @@
+{
+ "path": "/api/stocks/JPM/peers",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "symbol": "JPM",
+   "target": {
+    "symbol": "JPM",
+    "sector": "Financial Services",
+    "industry": "Banks - Diversified",
+    "marketCap": 803640573952
+   },
+   "matchLevel": "industry",
+   "basis": "universe",
+   "universeReviewed": "2026-12-11",
+   "peers": [
+    {
+     "symbol": "BAC",
+     "name": "Bank of America Corporation",
+     "sector": "Financial Services",
+     "industry": "Banks - Diversified",
+     "marketCap": 313372999680,
+     "currency": "USD",
+     "exchange": "NYSE",
+     "price": 45.33,
+     "changePercent": 0.022070026,
+     "pe": 10.818616
+    },
+    {
+     "symbol": "WFC",
+     "name": "Wells Fargo & Company",
+     "sector": "Financial Services",
+     "industry": "Banks - Diversified",
+     "marketCap": 227405168640,
+     "currency": "USD",
+     "exchange": "NYSE",
+     "price": 75.61,
+     "changePercent": -1.5622927,
+     "pe": 10.664316
+    },
+    {
+     "symbol": "C",
+     "name": "Citigroup, Inc.",
+     "sector": "Financial Services",
+     "industry": "Banks - Diversified",
+     "marketCap": 178166202368,
+     "currency": "USD",
+     "exchange": "NYSE",
+     "price": 107.68,
+     "changePercent": -1.2019429,
+     "pe": 10.619329
+    }
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:45:52.728Z",
+  "asOf": null
+ }
+}

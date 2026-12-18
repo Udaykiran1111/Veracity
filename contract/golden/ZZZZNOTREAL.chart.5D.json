@@ -1,0 +1,10 @@
+{
+ "path": "/api/stocks/ZZZZNOTREAL/chart?range=5D",
+ "status": 404,
+ "body": {
+  "success": false,
+  "code": "SYMBOL_NOT_FOUND",
+  "message": "No data found for ZZZZNOTREAL",
+  "symbol": "ZZZZNOTREAL"
+ }
+}

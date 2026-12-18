@@ -1,0 +1,85 @@
+{
+ "path": "/api/stocks/RELIANCE.NS/peers",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "symbol": "RELIANCE.NS",
+   "target": {
+    "symbol": "RELIANCE.NS",
+    "sector": "Energy",
+    "industry": "Oil & Gas Refining & Marketing",
+    "marketCap": 17385166733312
+   },
+   "matchLevel": "industry+sector",
+   "basis": "universe",
+   "universeReviewed": "2026-12-11",
+   "peers": [
+    {
+     "symbol": "IOC.NS",
+     "name": "INDIAN OIL CORP LTD",
+     "sector": "Energy",
+     "industry": "Oil & Gas Refining & Marketing",
+     "marketCap": 2073986203648,
+     "currency": "INR",
+     "exchange": "NSE",
+     "price": 146.87,
+     "changePercent": 0.6855419,
+     "pe": 4.2819242
+    },
+    {
+     "symbol": "HINDPETRO.NS",
+     "name": "HINDUSTAN PETROLEUM CORP",
+     "sector": "Energy",
+     "industry": "Oil & Gas Refining & Marketing",
+     "marketCap": 837298159616,
+     "currency": "INR",
+     "exchange": "NSE",
+     "price": 393.5,
+     "changePercent": 2.260918,
+     "pe": 58.296295
+    },
+    {
+     "symbol": "ADANIENT.NS",
+     "name": "ADANI ENTERPRISES LIMITED",
+     "sector": "Energy",
+     "industry": "Thermal Coal",
+     "marketCap": 3351004839936,
+     "currency": "INR",
+     "exchange": "NSE",
+     "price": 2475.4,
+     "changePercent": -1.484461,
+     "pe": 52.76913
+    },
+    {
+     "symbol": "ONGC.NS",
+     "name": "OIL AND NATURAL GAS CORP.",
+     "sector": "Energy",
+     "industry": "Oil & Gas Integrated",
+     "marketCap": 2758729269248,
+     "currency": "INR",
+     "exchange": "NSE",
+     "price": 219.29,
+     "changePercent": -0.9530265,
+     "pe": 5.5756416
+    },
+    {
+     "symbol": "COALINDIA.NS",
+     "name": "COAL INDIA LTD",
+     "sector": "Energy",
+     "industry": "Thermal Coal",
+     "marketCap": 2400690896896,
+     "currency": "INR",
+     "exchange": "NSE",
+     "price": 389.55,
+     "changePercent": 0.9458393,
+     "pe": 7.1952343
+    }
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:46:10.982Z",
+  "asOf": null
+ }
+}

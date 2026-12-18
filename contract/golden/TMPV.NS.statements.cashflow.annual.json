@@ -1,0 +1,97 @@
+{
+ "path": "/api/stocks/TMPV.NS/statements?type=cashflow&period=annual",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "kind": "cashflow",
+   "period": "annual",
+   "currency": "INR",
+   "priceCurrency": "INR",
+   "rows": [
+    {
+     "periodEnd": "2026-03-31",
+     "fiscalYear": "2026",
+     "values": {
+      "operatingCashFlow": 130410000000,
+      "capitalExpenditure": 362820000000,
+      "freeCashFlow": -232410000000,
+      "dividendsPaid": 22030000000,
+      "commonStockRepurchased": null,
+      "repaymentOfDebt": 181100000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2025-03-31",
+     "fiscalYear": "2025",
+     "values": {
+      "operatingCashFlow": 631020000000,
+      "capitalExpenditure": 380420000000,
+      "freeCashFlow": 250600000000,
+      "dividendsPaid": 23030000000,
+      "commonStockRepurchased": 10730000000,
+      "repaymentOfDebt": 214430000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2024-03-31",
+     "fiscalYear": "2024",
+     "values": {
+      "operatingCashFlow": 679150000000,
+      "capitalExpenditure": 314140000000,
+      "freeCashFlow": 365010000000,
+      "dividendsPaid": 7690000000,
+      "commonStockRepurchased": null,
+      "repaymentOfDebt": 504080000000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2023-03-31",
+     "fiscalYear": "2023",
+     "values": {
+      "operatingCashFlow": 353880100000,
+      "capitalExpenditure": 180956800000,
+      "freeCashFlow": 172923300000,
+      "dividendsPaid": null,
+      "commonStockRepurchased": null,
+      "repaymentOfDebt": 634175200000
+     },
+     "meta": {},
+     "flags": {}
+    },
+    {
+     "periodEnd": "2022-03-31",
+     "fiscalYear": "2022",
+     "values": {
+      "operatingCashFlow": null,
+      "capitalExpenditure": null,
+      "freeCashFlow": null,
+      "dividendsPaid": 15300000,
+      "commonStockRepurchased": null,
+      "repaymentOfDebt": null
+     },
+     "meta": {},
+     "flags": {}
+    }
+   ],
+   "fields": [
+    "operatingCashFlow",
+    "capitalExpenditure",
+    "freeCashFlow",
+    "dividendsPaid",
+    "commonStockRepurchased",
+    "repaymentOfDebt"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T03:28:19.996Z",
+  "asOf": "2026-03-31"
+ }
+}

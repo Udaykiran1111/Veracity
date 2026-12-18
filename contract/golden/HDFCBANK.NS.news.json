@@ -1,0 +1,201 @@
+{
+ "path": "/api/stocks/HDFCBANK.NS/news",
+ "status": 200,
+ "body": {
+  "success": true,
+  "data": {
+   "symbol": "HDFCBANK.NS",
+   "items": [
+    {
+     "title": "HDFC Bank Share Price - Live NSE: HDFCBANK Stock Price & Chart",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1haXVDV2V3Wm5yQXBKZFJjZjkyQ0syd3BZWnRJZmo5UEdhckVTeTViZWtfVnkyRF9LVGRwSXZwMEo4Q1lUSDZfUzFlQmM1bEJhaFZEMXhSRHQ3S0h0THNBdXBB?oc=5",
+     "publisher": "Upstox",
+     "publishedAt": "2026-12-11T13:16:55.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "HDFC Bank flat as stock hovers near ₹854",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYU9wT2NHelhnS3IxS2pnNnJSUVNRdF9Nd0pFZDBwM0w1cXNlMzYyekV6dFVPSWdCUS0zUTN6US1aZGJ4YVBFSlVwUmc4aU5wclRIRXBPZ2NKODZIQmMwQW1Fa09SRHJFcFhNNnBIeWVQQW9IeHdNQ01DV2dzYTJIS3dNWjVlTWNiZEdVdlFLakNSQkg1RkpaZG5QZ0lTbzE2UE5zNjNLQmpka3pmVlF3RU9kOWd6cjdCV1HSAcABQVVfeXFMT3JPY1RzZHNHOGEyVTAwMDBfcV9yRFJMc0ZsYUhqRXpuRGtyOUhJOVIyWFRsVFJmcE9UektWOXN4U2JfRXRrbDFIUUtLejBlN01HVVJob3gteGdCbWZQZVA1Q1lKcl9PckpBYVh6RlltcWhhMnBaeVZwd1lDN041WXRYNnpTdnlOYjF1a3ZfaUZxc1F5ZElqQnFQNlhhX3FOZzVKMXpxaEtBa3F0WEpBT1F6TC1uMDFkT2FqUUtLb0cz?oc=5",
+     "publisher": "BusinessLine",
+     "publishedAt": "2026-12-11T05:51:48.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "HDFC Bank shares flat as stock hovers near ₹854 - The HinduBusinessLine",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-flat-as-stock-hovers-near-854/article71802877.ece",
+     "publisher": "thehindubusinessline.com",
+     "publishedAt": "2026-12-11T05:51:48.000Z",
+     "source": "tavily",
+     "snippet": "HDFC Bank’s year-to-date loss stood at 13.77 per cent, compared with a 1.80 per cent decline for the Nifty 50. | Photo Credit: REUTERS/Dado Ruvic\n\nHDFC Bank shares were nearly unchanged on Friday, rising 0.05 per cent to ₹854.45 on the NSE, as trading stayed within a narrow band ",
+     "text": "HDFC Bank’s year-to-date loss stood at 13.77 per cent, compared with a 1.80 per cent decline for the Nifty 50. | Photo Credit: REUTERS/Dado Ruvic\n\nHDFC Bank shares were nearly unchanged on Friday, rising 0.05 per cent to ₹854.45 on the NSE, as trading stayed within a narrow band through the morning session.\n\nThe stock opened at ₹849, touched a low of ₹848 and a high of ₹856.95, against Thursday’s close of ₹854. Sellers accounted for 62.25 per cent of total traded quantity, while buyers made up 37.75 per cent. By 11.08 am, traded value stood at ₹770.55 crore on volume of 90.30 lakh shares, with delivery at 73.53 per cent of traded quantity. [...] HDFC Bank’s year-to-date loss stood at 13.77 per cent, compared with a 1.80 per cent decline for the Nifty 50. Over one week, the stock is down 0.86 per cent, against a 0.08 per cent fall in the benchmark. Over one month, it has gained 5.96 per cent, ahead of the Nifty 50’s 1.67 per cent rise. Over one year, the stock is down 14.56 per cent, while the index is down 0.86 per cent.\n\nThe stock trades at a P/E of 16.46 and a total market capitalisation of ₹13,19,231.01 crore. NSE data now lists its 52-week high as ₹1,006.40, recorded on January 5, 2026, with the 52-week low at ₹669.20 from October 28, 2026. The shares currently trade about 15 per cent below the high. [...] The bank’s most recent disclosure in this series was the resignation of Rakesh Singh, Head of International and Private Banking, effective February 27, 2027.\n\nPublished on December 11, 2026"
+    },
+    {
+     "title": "HDFC Bank Limited (HDB) stock price, news, quote and history",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IaFVMdkg1ZU8zRHBxUVhHcHptWWF6WmNCNDRDYXhBVDIyVHQ3ZVpTMG5jSVNNRU51NDc0ak5FVk9tNnMwcDFHWmdlSFVhUURO?oc=5",
+     "publisher": "Yahoo Finance UK",
+     "publishedAt": "2026-12-11T00:10:24.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "HDFC Bank Limited (HDB) Stock Price, News, Quote & History",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OR1M3THRtTERvWDhiSGhfemR6Q0xDSUQwMVFpZlNFMWh6LU1FV1RnZGlONW82UTFHVkw3bGtfVkZDRWMtSHVtYzB3QmdXSzJI?oc=5",
+     "publisher": "Yahoo! Finance Canada",
+     "publishedAt": "2026-12-10T18:25:41.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "Macquarie target does not imply much upside for HDFC Bank shares but there lies an opportunity - CNBC TV18",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUTh4MjhvSk1KaUMybmN2anlZZzd0R3hyRUtmU2JwUnlEMjdfb1NfTnFKa2tYczNJSDFscXU4UmVXZ05hdF9lRzE2MnVXdnVrWGEyMGRsOFlQcENKT3hxc1pXczJ1ZGN1LWFKN3NGVnJsX0VpM3BqTDBqMjFMR2h2VkpMdmh6TzRTbHVNS3dLSzRzQ0U5ekNmTWhmT0o5UWxsckFhNnBGalVkcU1ZZjZROFVPTkFpUDI3U3c?oc=5",
+     "publisher": "LinkedIn",
+     "publishedAt": "2026-12-10T06:54:06.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "HDFC Bank shares in focus as Macquarie flags management churn",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdnJ3ZVRmNkRFRHd4aWNRS3VXRkVGeldOdG9QUklxSFhJY0lYRmo3THJYeFdyX2ZCWjVZYjZ0UGY4UWNZUW9JQm5HWV83WXcxakJydWQ4SzI1WXhRcW9wX2xUYS04MEZNbWZ1SnlqamxtNGFndV9PY1lDd0dOYXRXcTlLQlJrM3RDRi1ITEs2MzJDVFlnQ1o4cWQ2a0QzNGFpUTltdTRQVWp3bzBLZUhuSFd3bGtOcXgxZXdlOWNCMThodnpN0gHLAUFVX3lxTE5sVDZOOWlaRGItTnlIeFNFUHc5Y1Y5SFU5YkFiZi1oNHNQNGEyakZMZm5heDE1SWpYdFdEMUVkdWVpTXM2bGpYdjVjRnBSa3lRMzNiWUZHYWdKcFRCLVFOUDAyb3U3MmdONmpSSElZNUxLbVNqNVFxbHJNU19ITUhpNnhWSExiY19Kd19KNEFoZXk4a1hKcHlnNTFjMjhROWoxeEE1NkdHRlNvT2hqRUZIbkJFMl9NNkdOMUNuUFJkQ3VWWjZ6OW1YNjd3?oc=5",
+     "publisher": "BusinessLine",
+     "publishedAt": "2026-12-10T05:30:57.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "HDFC Bank shares slips 1% as early gains fade",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUDNHWjRKbzlrM3oyc3VkQnpnTUYzMDhPNU5USmF1TUJyckVrM0NoVkxJUWhtMG1Ba2tTa2ZiTXJxOG1Ib042ckJoWFpHYkNHaW9qc3BBWi1JMXIzbUQxT2dSYTJJYmoyWklBWFJhaUlHNzVIRjQzRXNDSjEtNXlrMXNnRFpLai12R1lpWHY5dTdYbVl1RmZyUklYOGxvQ3ZNV19n?oc=5",
+     "publisher": "TradingView",
+     "publishedAt": "2026-12-09T07:09:00.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "HDFC Bank Stock Price Slips as Senior Executive Rakesh Singh Resigns After 15 Years Amid Leadership Changes",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdlN6Nkp2Z2lkdzBRSE55VFlEQVRIRy1EckpJbEtxNE5kSmpTWEl3WjZTenZpbm1GZlBJTXk0Y01JVTJPTWo0SEVrTnNhTVJqQXdSOXo1cGxYOGp3ZGZ1WS1VUDJBNVNoeUpjRGtFZnRiNzcyNkN2MWRlMDRZQ2xiV3BDc0ppR0Z0alpMajNCT0g3WDZsb3FocWhkZHJ5QmluQnNySnVBNVdRdzF1Sl9iRWtzcjNtdUh5aEd0SVRDeURtRHdJemJydmNDZU9OZXVBY2FYVHlTcm94Nndp?oc=5",
+     "publisher": "Kotak Neo",
+     "publishedAt": "2026-12-09T05:12:35.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "HDFC Bank Limited (HDB) Stock Price, Quote, News & Analysis | Seeking Alpha",
+     "url": "https://seekingalpha.com/symbol/HDB",
+     "publisher": "seekingalpha.com",
+     "publishedAt": "2026-12-08T17:00:00.000Z",
+     "source": "tavily",
+     "snippet": "# HDB- HDFC Bank Limited Stock Price & Overview\n## HDB Company Profile\nPhone Number\n\n91 22 6652 1000\n\nWebsite\n\nwww.hdfc.bank.in\n\n## HDB Revenue\n\n## HDB Earnings Per Share\n\n## Earnings Estimates\n\n## Earnings Revisions\n\nRating:\n\nFY1 Up Revisions\n\n1\n\nFY1 Down Revisions\n\n1\n\n50% Down5",
+     "text": "# HDB- HDFC Bank Limited Stock Price & Overview\n## HDB Company Profile\nPhone Number\n\n91 22 6652 1000\n\nWebsite\n\nwww.hdfc.bank.in\n\n## HDB Revenue\n\n## HDB Earnings Per Share\n\n## Earnings Estimates\n\n## Earnings Revisions\n\nRating:\n\nFY1 Up Revisions\n\n1\n\nFY1 Down Revisions\n\n1\n\n50% Down50% Up\n\n## HDB Valuation\n\nRating:\n\nP/E Non-GAAP (FWD)\n\n22.45\n\nP/E GAAP (TTM)\n\n17.32\n\nPrice/Book (TTM)\n\n2.28\n\nEV/Sales (TTM)\n\n\\-\n\nEV/EBITDA (TTM)\n\n\\-\n\n## HDB Growth\n\nRating:\n\nRevenue (YoY)\n\n10.20%\n\nRevenue 3 Year (CAGR)\n\n29.77%\n\nEPS Diluted (YoY)\n\n14.90%\n\nEPS Diluted 3 Year (CAGR)\n\n7.88%\n\nLevered FCF (YoY)\n\n\\-\n\n## HDB Profitability\n\nRating:\n\nGross Profit Margin\n\n\\-\n\nEBIT Margin\n\n\\-\n\nNet Income Margin\n\n26.53%\n\nReturn on Common Equity (TTM)\n\n11.45%\n\nReturn on Assets\n\n1.55% [...] \n## HDFC Bank Limited (HDB) Frequently Asked Questions\n- 4 analysts have issued ratings. Wall Street analysts rate HDB as Bullish on average, for a Wall Street consensus of buy.View HDB’s ratings here. 2 Seeking Alpha authors also rated the stock, and their ratings often outperform those of Wall Street analysts. Here are their ratings on HDB\n- HDFC Bank Limited is currently listed on NYSE under HDB. One share of HDB stock can currently be purchased for approximately $27.74.\n- HDFC Bank Limited’s current P/E Non-GAAP (TTM) sector relative grade is D-. With Seeking Alpha Premium, you can easily view each stock's full value grade, which takes into account key metrics such as P/E ratio, Price/Book, Price/Sales and Enterprise Value to EBITDA.See more detailed value information.\n- HDFC Bank Limited is listed on the NYSE as (NYSE:HDB). [...] \n- HDFC Bank Limited's stock symbol is HDB and currently trades under NYSE. It’s current price per share is approximately $27.74.\n- 4 Wall Street analysts have issued ratings. Currently, 3 anal"
+    },
+    {
+     "title": "HDFC Bank Limited (HDB) latest stock news and headlines",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwYXhwVUxQUzZQLWZwNkxrbEF2NDlNUUozV1VIMUxUcTB5Wng2NFBwVHlZZS1WclBKWlFCR08yQXJpRGI3OUZyY0NHRktGckJ1TkQ5NVlOUQ?oc=5",
+     "publisher": "Yahoo Finance UK",
+     "publishedAt": "2026-12-08T04:41:30.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "ICICI Bank Shares Rank Among Top 10 MSCI Emerging Markets Index Constituents Alongside HDFC Bank",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOE9EVEFiNHFjNmY0S3UzWFFVYzFxSms3U3c3a0hGNHFtY09BQ0ZIb2M3bVRySUY1cDhUWTlvUXZfRDdPTWxOSUJvTjhKdGhNNEFveE8yMUNmZkV0dmJDWHh6LXVZOUszcl9xd2lPQWh4V2lReHEwUkZyZXVJSFB4aFNkQjlRQmxNQ3Z4UzRHOHBoQ1RCMjRYaFVuTkZodjZTczd1b192eHFHR3Bxd1pRTC11TDFzZmllZGNkRFA0TTdBV0M3ZWtiU1IybEJtb0Q3eVlyUTNB?oc=5",
+     "publisher": "Kotak Neo",
+     "publishedAt": "2026-12-07T09:57:14.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "HDFC Bank Share Price, Stock Price Today - NSE/BSE Live",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xVWhRc1lydXNhZjJSREw0VlJKSTRIbUxQejRMLXlrbDFla2F6azZJd1l5eUUyM3hYaVlLT1hvNjdlMU5rVWQzUTh3azUzaF9nUlNMSjk5MTBrN3pyVXgwaEpScnR4RU02SDVXVGs3Tm9QQQ?oc=5",
+     "publisher": "NDTV Profit",
+     "publishedAt": "2026-12-04T08:00:00.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "HDFC Bank shares gain 0.22% as Bank Nifty struggles ahead of RBI policy",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWXJoNHoybnJkRk40azlSeDlDRXNaYmJldVN2WDFkc29iVnhBdTZoSXU0dmhnUE1jalQ4YlRWT2pvWWNzZGlBNVlrcGNMUTlPeDVHQU9naUltVXZTQUpma1U0RVJGUllDRkpUVldnZVJxU1pkQUk4TTJRVTFkNUZhT0RmdGZ0dXpaT29rU2xYeV8ydnBKaGx3YmNRWDZ2eG1FVnJkaVBSVGw1bS1NemxqeXJ1a3BlTmRTYW9qbDF5R3FaNm03Qmc?oc=5",
+     "publisher": "TradingView",
+     "publishedAt": "2026-12-03T05:51:00.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "HDFC Bank shares climbs 1.1% as Bank Nifty rebounds ahead of RBI policy",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUWd2TmdjM3gyQjlwNmlDd1kxbzlJWTJBZGo0UDBjVzZnSHE3WHJYbmlSdk1fcEVrbXNKOXZKS0ZScjlLeVByT01RRWI3U0ZVcC1KOEtycjM3a2hPMTdCWnlueU04blB3NjJyZnQ5d09Fb2VIdi1naldGT3F3Y0YzTzRjQ1VOeEgxaWlERDNsTnJEdnVCWHkwTFozRl9rZXJRSGgzUzMybFdwcFZCXzk2SE1NSFRFaVpmNnFLNVRlUzY2M09NNmJHWC1ObTZwM0FQdnRuNlBDbGp4ejFsQ1h6LW9B0gHoAUFVX3lxTE8xNXVxSVNDX2dKQXNqTk5jaXplY3NpRV9SRnYweXBUU2VDaFkzRmhjTkt3OUx3R0ZER1g1bUNJTUtZQmJLUlp0aG9yZzhxaFljNGZiWWRGTGhiOHhWWFhwazItWnhIQmVJb1lyS2hOMlQ1T3h3R2xrYjI1UUxTa2ZGNndyTTZwWGQ1bTRKaDIzc0NNT1FFNUItR0o1Ri1xc3dudDRXdmI1OXl2X3Z0MnAxdFBRNTY5Xy1qeno5Z1VrOUVKb2dqdzhrSFIyQVNBMU5qNFF2czNET04xbjJyTzZMMTUxMkd0M1I?oc=5",
+     "publisher": "BusinessLine",
+     "publishedAt": "2026-11-30T08:00:00.000Z",
+     "source": "google-news",
+     "snippet": null
+    },
+    {
+     "title": "HDFC Bank Share Price Rallies Nearly 25% in November, Reclaims India's Second-Largest Market Cap Spot",
+     "url": "https://www.kotakneo.com/news/stocks/hdfc-bank-regains-indias-second-largest-market-cap-position-in-november-on-strong-fundamentals",
+     "publisher": "kotakneo.com",
+     "publishedAt": "2026-11-27T07:54:14.000Z",
+     "source": "tavily",
+     "snippet": "Add Preferred News SourceAdd Preferred News SourceHDFC Bank Regains India's Second-Largest Market Cap Position as Shares Rally Nearly 25% in November on Strong Fundamentals\n\nHDFC Bank shares gained around 25% in November, their best monthly return since May 2009, overtaking Bhart",
+     "text": "Add Preferred News SourceAdd Preferred News SourceHDFC Bank Regains India's Second-Largest Market Cap Position as Shares Rally Nearly 25% in November on Strong Fundamentals\n\nHDFC Bank shares gained around 25% in November, their best monthly return since May 2009, overtaking Bharti Airtel in market value. Read more about the rally.\n\nHDFC Bank shares have risen 24.86% or nearly 25% in November so far, their biggest monthly gain since May 2009, when the stock climbed 31.28%. The rally has also helped the lender reclaim its position as India's second-largest listed company by market capitalisation, pushing Bharti Airtel to third place. Strong foreign investor buying, reasonable valuations and healthy loan and deposit growth have supported the HDFC Bank share price. [...] \n\n# Why Has the HDFC Bank Share Price Rallied?\nValuation is one factor behind the recent movement in the stock. HDFC Bank was trading at around two times its standalone book value, close to its lowest valuation in a decade. The bank's gross non-performing assets (NPAs) stood at 1.11% during the period.\n\nData compiled by Business Today from Bloomberg shows that the bank's November performance is its strongest in more than 17 years. HDFC Bank shares had previously gained 21.74% in November 2020 and 16.23% in April 2020.\n\nThere was also some relief on the management front. The Reserve Bank of India (RBI) approved Anup Bagchi's appointment as MD and CEO, bringing an end to uncertainty following the chairman's exit and the outgoing CEO's decision not to seek another term. [...] The bank's latest business figures have added to investor confidence. Deposits grew 18.8% year-on-year (YoY) in Q2 FY27, while gross advances increased 16.3%.\n\nForeign investor buying has provided another push. FPIs have invested ₹1,45,30"
+    },
+    {
+     "title": "HDFC Bank Ltd share price | About HDFC Bank | Key Insights - Screener",
+     "url": "https://www.screener.in/company/HDFCBANK/consolidated",
+     "publisher": "screener.in",
+     "publishedAt": "2026-11-27T05:00:00.000Z",
+     "source": "tavily",
+     "snippet": "# HDFC Bank Ltd\n## Quarterly Results\nConsolidated Figures in Rs. Crores / View Standalone\n| Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 | Jun 2026 | Sep 2026 |  |\n|---|---|---|---|---|---|---|---|---|---|-",
+     "text": "# HDFC Bank Ltd\n## Quarterly Results\nConsolidated Figures in Rs. Crores / View Standalone\n| Sep 2023 | Dec 2023 | Mar 2024 | Jun 2024 | Sep 2024 | Dec 2024 | Mar 2025 | Jun 2025 | Sep 2025 | Dec 2025 | Mar 2026 | Jun 2026 | Sep 2026 |  |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n|  | 17,312 | 17,718 | 18,013 | 17,188 | 18,627 | 18,340 | 19,285 | 17,090 | 20,364 | 20,691 | 21,074 | 20,383 | 21,537 |\n| EPS in Rs | 11.09 | 11.37 | 11.60 | 10.83 | 11.68 | 11.54 | 12.31 | 10.60 | 12.76 | 12.87 | 13.22 | 12.50 | 13.43 |\n| Gross NPA % |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| Net NPA % |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| Raw PDF |  |  |  |  |  |  |  |  |  |  |  |  |  | [...] \n## Documents\n### Announcements\n- Announcement under Regulation 30 (LODR)-Change in Management - CFO Srinivasan Vaidyanathan superannuated Nov 30, 2026; Puneet Sharma becomes HDFC Bank CFO from Dec 1.\n- Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS - HDFC Bank allots 11,94,520 equity shares under ESOP/RSU on Nov 30, 2026; paid-up capital rises to 15,43,50,18,266 shares.\n- Newspaper Publication Regarding Special Window For Transfer And Dematerialisation Of Physical Shares Of HDFC Bank Limited [...] \n- Announcement under Regulation 30 (LODR)-Change in Directorate - HDFC Bank reappoints Harsh Kumar Bhanwala as Independent Director for 5 years from Jan 25, 2027.\n- Shareholder Meeting / Postal Ballot-Outcome of Postal\\_Ballot - HDFC Bank shareholders approve re-appointment of Lily Vadera as Independent Director via postal ballot with 99.092% votes in favour."
+    },
+    {
+     "title": "Up 25.3% in November, HDFC Bank reclaims No. 2 spot: What's behind the comeback?",
+     "url": "https://www.youtube.com/watch?v=aXElpukkL1k",
+     "publisher": "youtube.com",
+     "publishedAt": "2026-11-27T00:00:00.000Z",
+     "source": "tavily",
+     "snippet": "# Up 25.3% in November, HDFC Bank reclaims No. 2 spot: What's behind the comeback?\nHDFC Bank shares have surged 25.3% in November, helping the lender reclaim India's No. 2 spot by market capitalisation. Renewed foreign investor buying, easing leadership concerns and expectations ",
+     "text": "# Up 25.3% in November, HDFC Bank reclaims No. 2 spot: What's behind the comeback?\nHDFC Bank shares have surged 25.3% in November, helping the lender reclaim India's No. 2 spot by market capitalisation. Renewed foreign investor buying, easing leadership concerns and expectations of improving margins are driving the rally. But can the comeback last? Here's what is fuelling the surge and what investors are watching next.\n\n#hdfcbank #hdfcbankshareprice #bankingstocks #investing #stockmarketnews\n\nImportant Playlists \nNational News:    • Nation  \n\nBusiness News:    • Business  \n\nWorld News:    • World  \n\nBS Decoded:    • BS Decoded [...] \n## Transcript\nHDFC bank shares have surged 25.3% in November through 26th November lifting the lender above Bharti Aertil to become India's second most valuable listed company. Its market capitalization now stands at 13.38 lakh cr rupees behind only Reliance Industries. The stock is on course for its strongest monthly gain [music] since 2009. So what has brought investors back and can the recovery last? Analysts point to renewed foreign buying in financial stocks as a major factor. Foreign portfolio investors have invested a net 1.42 lakh crore rupees in Indian equities in November so far. That figure covers the wider market. But analysts say HDFC Bank is benefiting from investors renewed interest in banking stocks. [...] The merger put [music] pressure on margins and slowed growth. Investors are now looking for improvement in net interest margins, a measure of net interest income relative to the bank's assets. Samir [music] Savant of Mir Asset Sher Khan expects margins to improve over the medium-term. That is an expectation supporting sentiment rather than evidence that the post merger challenges [music] are fully resolved. Baki has acknow"
+    },
+    {
+     "title": "Why HDFC Bank (HDB) is Standing Strong Amid Market Turmoil",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-hdfc-bank-hdb-standing-041924130.html",
+     "publisher": "finance.yahoo.com",
+     "publishedAt": "2026-11-23T04:19:24.000Z",
+     "source": "tavily",
+     "snippet": "# Why HDFC Bank (HDB) is Standing Strong Amid Market Turmoil\nHDFC Bank Limited (NYSE:HDB) is one of the 10 Stocks Showing Remarkable Resilience in a Volatile Market.\n\nIndia-based HDFC Bank ended last week's trading session strong, having gained 6.15 percent week-on-week, despite ",
+     "text": "# Why HDFC Bank (HDB) is Standing Strong Amid Market Turmoil\nHDFC Bank Limited (NYSE:HDB) is one of the 10 Stocks Showing Remarkable Resilience in a Volatile Market.\n\nIndia-based HDFC Bank ended last week's trading session strong, having gained 6.15 percent week-on-week, despite turmoil in the US markets, which saw the tech-heavy Nasdaq wipe out all its gains for the year.\n\nOn Friday alone, the bank grew 4.5 percent to end at $27.42, tracking the rally in Indian equities, which notched a fourth straight week of gains, thanks to investor funds fleeing technology stocks toward other global equity markets to reduce their exposure to ongoing concerns surrounding the AI boom.\n\nPhoto by Tima Miroshnichenko on Pexels [...] \n\nThe gains also marked a reversal in Indian shares' recent underperformance against their emerging-market peers, which had been weighed down by the country's limited exposure to the AI boom and elevated crude oil prices.\n\nAdditionally, HDFC Bank Limited's (NYSE:HDB) rally was supported by its strong earnings performance in the third quarter of the year, with net profits jumping 5 percent to 195.1 billion rupees from 186 billion rupees in the same period last year.\n\nRevenues ended at 484.5 billion rupees, higher by 5 percent than the 459 billion rupees in the prior year. [...] Net interest income grew by 9.7 percent to 346.2 billion rupees from 315.5 billion rupees in the comparable period. Net interest margin was at 3.16 percent of total assets and 3.32 percent based on interest-earning assets.\n\nHDFC Bank Limited (NYSE:HDB) is one of the largest privately owned banks in India by assets and market capitalization.\n\nAs of September 2026, the company operates 9,706 branches and 20,881 ATMs across 4,177 cities."
+    },
+    {
+     "title": "HDFC Bank Limited (HDFCBANK.NS) Stock Price, News, Quote & History - Yahoo Finance",
+     "url": "https://ca.finance.yahoo.com/quote/HDFCBANK.NS",
+     "publisher": "ca.finance.yahoo.com",
+     "publishedAt": "2026-11-17T09:00:00.000Z",
+     "source": "tavily",
+     "snippet": "# HDFC Bank Limited (HDFCBANK.NS) Stock Price, News, Quote & History - Yahoo Finance\n## Default key statistics\n| Field | Value |\n| --- | --- |\n| Most recent quarter | 2026-09-30 |\n| Earnings quarterly growth | 21.30% |\n| Net income to common | 801,021,296,640 |\n| Trailing eps | 4",
+     "text": "# HDFC Bank Limited (HDFCBANK.NS) Stock Price, News, Quote & History - Yahoo Finance\n## Default key statistics\n| Field | Value |\n| --- | --- |\n| Most recent quarter | 2026-09-30 |\n| Earnings quarterly growth | 21.30% |\n| Net income to common | 801,021,296,640 |\n| Trailing eps | 45.75 |\n| Forward eps | 61.28 |\n| Peg ratio | 0.89 |\n| Last split factor | 2:1 |\n| Last split date | 2025-08-26 |\n| Enterprise to revenue | 5.30 |\n| 52 week change | -19.89% |\n| Sand p52 week change | 12.00% |\n| Last dividend value | 13.00 |\n| Last dividend date | 2026-06-19 | [...] \n## Earnings\n| Date | Actual | Estimate | Fiscal quarter | Calendar quarter | Difference | Surprise pct | Period end date | Reported date |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 4Q2025 | 12.1 | 10.5 | 3Q2026 | 4Q2025 | 1.6 | 15.21 | 2025-12-31 | 2026-01-17 |\n| 1Q2026 | 12.4 | 12.4 | 4Q2026 | 1Q2026 | 0.1 | 0.81 | 2026-03-31 | 2026-04-18 |\n| 2Q2026 | 12.35 | 12.52 | 1Q2027 | 2Q2026 | -0.17 | -1.32 | 2026-06-30 | 2026-07-18 |\n| 3Q2026 | 12.63 | 12.49 | 2Q2027 | 3Q2026 | 0.14 | 1.09 | 2026-09-30 | 2026-10-17 | [...] \n| Date | Fiscal quarter | Revenue | Earnings | Profit margin |\n| --- | --- | --- | --- | --- |\n| 4Q2025 | 3Q2026 | 458,688,400,000 | 186,537,500,000 | 40.67% |\n| 1Q2026 | 4Q2026 | 462,804,500,000 | 192,210,500,000 | 41.53% |\n| 2Q2026 | 1Q2027 | 463,555,500,000 | 190,597,200,000 | 41.12% |\n| 3Q2026 | 2Q2027 | 484,502,000,000 | 195,099,600,000 | 40.27% |"
+    }
+   ],
+   "sources": [
+    {
+     "source": "google-news",
+     "ok": true,
+     "count": 15,
+     "ms": 858
+    },
+    {
+     "source": "tavily",
+     "ok": true,
+     "count": 8,
+     "ms": 6749
+    }
+   ],
+   "aliases": [
+    "HDFC Bank",
+    "HDFCBANK"
+   ]
+  },
+  "status": "ok",
+  "provider": "yahoo",
+  "fetchedAt": "2026-12-12T04:46:20.303Z",
+  "asOf": "2026-12-11T13:16:55.000Z"
+ }
+}

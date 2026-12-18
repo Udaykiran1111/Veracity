@@ -1,0 +1,55 @@
+{"ts":"2026-12-11T20:26:04.933Z","level":"warn","event":"universe.list_fallback","message":"nifty50.csv: file not found; using the bundled best-effort nifty50 list","file":"nifty50.csv"}
+{"ts":"2026-12-11T20:26:04.935Z","level":"warn","event":"universe.list_fallback","message":"niftynext50.csv: file not found; using the bundled best-effort niftynext50 list","file":"niftynext50.csv"}
+{"ts":"2026-12-11T20:26:04.935Z","level":"warn","event":"universe.list_fallback","message":"sp500.csv: file not found; using the bundled best-effort sp500 list","file":"sp500.csv"}
+    LOG {"ts":"2026-12-11T20:26:08.823Z","level":"info","event":"llm.attempt","tier":"gemini","model":"gemini-2.5-flash","attempt":1,"outcome":"ok","ms":2396}
+
+====================================================================================================
+RELIANCE.NS  (82 evidence items: 80 ok, 0 unavailable, 2 n/m|n/a|n/c; isBank=false; 3816 ms)
+inputs: {"stats":"ok","about":"ok","fundamentals":"ok","income":"ok","balance":"ok","cashflow":"ok","chart":"ok","peers":"ok","news":"partial"}
+SECTIONS: profile=ok(5/5)  quote=ok(9/9)  valuation=partial(8/9)  profitability=ok(12/12)  growth=partial(4/5)  leverage=ok(5/5)  liquidity=ok(4/4)  cashflow=ok(6/6)  dividends=ok(3/3)  ownership=ok(3/3)  momentum=ok(7/7)  peers=ok(4/4)  news=ok(10/10)
+
+RULES (DRAFT)
+  ID  rule                                               value        signal  eff.w   evidence id
+  V1  P/E relative to industry peers                               -  not comparable  0.080  valuation.pe_vs_peers
+  V2  P/E (absolute, wide band)                               21.172             0  0.040  valuation.pe_ttm
+  V3  Free-cash-flow yield (TTM FCF / market cap)               0.68            -1  0.080  valuation.fcf_yield
+  P0  Trailing earnings per share is positive                  60.68             0  0.057  valuation.eps_ttm
+  P1  Net profit margin (TTM)                                  6.848             0  0.057  profitability.net_margin
+  P2  Return on equity (TTM)                                   8.759             0  0.057  profitability.roe
+  P3  Operating margin change vs previous fiscal year          -0.18             0  0.029  profitability.operating_margin_change_pp
+  G1  Revenue growth, latest fiscal year vs previous            9.59            +1  0.060  growth.revenue_yoy
+  G2  Net income growth, latest fiscal year vs previous        15.98            +1  0.060  growth.net_income_yoy
+  G3  Revenue CAGR over 3 fiscal years                             -  not comparable  0.030  growth.revenue_cagr_3y
+  L1  Net debt / EBITDA                                        0.598            +1  0.040  leverage.net_debt_to_ebitda
+  L2  Debt / equity                                             0.44            +1  0.020  leverage.debt_to_equity
+  L3  Interest coverage (operating income / interest exp        5.05            +1  0.040  leverage.interest_coverage
+  Q1  Current ratio                                            1.135             0  0.033  liquidity.current_ratio
+  Q2  Cash / total debt                                        0.697             0  0.017  liquidity.cash_to_debt
+  C1  Free-cash-flow margin                                     6.55             0  0.075  cashflow.fcf_margin
+  C2  Cash conversion (operating cash flow / net income)       2.378            +1  0.075  cashflow.cash_conversion
+  M1  Price vs 200-day average                                 -2.92             0  0.067  momentum.price_vs_sma200_pct
+  M2  Price return, last 12 months                            -17.23            -1  0.033  momentum.return_12m
+  N1  Headline tone                                            0.143             0  0.050  news.tone
+CATEGORY SCORES: valuation=-0.67  profitability=0  growth=1  leverage=1  liquidity=0  cashflow=0.5  momentum=-0.33  news=0
+
+DRAFT VERDICT: HOLD   score=0.16   confidence=0.66 (High) = completeness 0.89 x agreement 0.75
+
+NARRATIVE: status=ok  answered by gemini:gemini-2.5-flash  generations=1  claims=9 rejected=0
+  1. Reliance operates in the energy sector within the oil and gas refining and marketing industry in India and has 419,911 full-time employees.
+     evidence: profile.sector, profile.industry, profile.country, profile.employees
+  2. The trailing twelve-month P/E ratio is 21.172x, while the forward P/E is 17.524x and the price to book ratio stands at 1.841x.
+     evidence: valuation.pe_ttm, valuation.forward_pe, valuation.price_to_book
+  3. A P/E comparison against peers is not comparable because peers are matched only at the industry and sector level rather than the exact same industry.
+     evidence: valuation.pe_vs_peers, peers.match_level
+  4. The company reported a gross margin of 32% and a net profit margin of 6.85% over the trailing twelve months.
+     evidence: profitability.gross_margin, profitability.net_margin
+  5. Revenue for the fiscal year reached INR 10.57 lakh crore alongside a net income of INR 80775 crore.
+     evidence: profitability.revenue_fy, profitability.net_income_fy
+  6. Revenue grew by 9.59% and net income grew by 15.98% in the latest fiscal year compared to the previous period.
+     evidence: growth.revenue_yoy, growth.net_income_yoy
+  7. Revenue CAGR over 3 fiscal years is not comparable due to discontinued operations within the 3-year window.
+     evidence: growth.revenue_cagr_3y
+  8. Total debt at the end of the fiscal year was INR 3.98 lakh crore with a debt to equity ratio of 0.44x.
+     evidence: leverage.total_debt, leverage.debt_to_equity
+  9. A headline from livemint.com reported why Reliance Industries shares plunged 3 percent with ₹64,800 crore wiped out in a day.
+     evidence: news.headline_1

@@ -1,0 +1,37 @@
+# Render Blueprint for the Python (FastAPI) backend. Variable NAMES only: set the values in the Render dashboard (sync: false).
+# What each variable does: README, section "Environment variables".
+# No Dockerfile; no database is required (Postgres only holds the optional embeddings table).
+services:
+  - type: web
+    name: veracity-backend
+    runtime: python
+    rootDir: backend
+    plan: free
+    region: oregon
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips="*"
+    healthCheckPath: /healthz
+    autoDeploy: false
+    envVars:
+      - key: NODE_ENV              # (name kept from the Node backend) production => refuses unsafe settings (TLS override, wildcard CORS)
+        value: production
+      - key: PYTHON_VERSION
+        value: "3.13.11"
+      - key: CORS_ORIGINS          # exact frontend origin(s), comma-separated, e.g. https://veracity.vercel.app
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: TAVILY_API_KEY
+        sync: false
+      - key: DATABASE_URL          # optional: Neon connection string (?sslmode=require), only for the embeddings table
+        sync: false
+      - key: NEWS_GOOGLE_RSS
+        value: "true"
+      - key: CACHE_TTL_MULTIPLIER  # longer caches: fewer Yahoo calls from a shared cloud IP
+        value: "3"
+      - key: QUOTE_POLL_MULTIPLIER # slower live-quote polling
+        value: "2"
+      - key: YAHOO_RPS
+        value: "4"
